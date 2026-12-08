@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 9: 6 assumed, 1 computed, 1 derived, 1 withdrawn |
 | Questions | 7 open or proposed, of 8 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 0: none |
+| Iterations | 1: 1 running |
 | Sources | 18: 3 fulltext, 1 abstract, 3 extract, 11 not read |
 | Open tasks | 8, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
@@ -45,7 +45,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0001](../iterations/I-0001.md) · running · Gate of the dessert engine for SMASH under V2, and reproduction of the parent branch · on Q-0003
 
 ## What waits for a decision or for someone outside
 

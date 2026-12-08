@@ -20,9 +20,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 ## What is happening now
 
 - No iteration has been closed yet.
+- Under way: [I-0001](iterations/I-0001.md) Gate of the dessert engine for SMASH under V2, and reproduction of the parent branch · running · on the branch `version/0.1`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do the sources confirm every number the master prompt states, and where do they differ?
   - Needs: data
-  - To be worked on the branch `version/0.1`
+  - To be worked on the branch `version/0.2`
 
 ## What has been overturned
 
