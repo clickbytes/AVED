@@ -21,6 +21,7 @@ Paweł Potępa
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
 | [D-0002](../decisions/D-0002.md) | The refutation condition of the resident at a given axion mass, fixed before any computation | 2026-12-08 |
 | [D-0003](../decisions/D-0003.md) | Iterations of version 0.1 to 0.3, and the bootstrap commit on main | 2026-12-08 |
+| [D-0004](../decisions/D-0004.md) | FOUNDATION for the SMASH resident is read as criticality of the flattest valley (V2), not of the Higgs alone (F1); inflation is the HHSI branch | 2026-12-08 |
 
 ## 2. Claims and their evidence
 
@@ -28,11 +29,13 @@ Every claim of this paper is listed here with its type, its status, whether it w
 
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
-| [C-0001](../claims/C-0001.md) | Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1) | assumption | assumed | known | found |
+| [C-0001](../claims/C-0001.md) | Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1) | assumption | withdrawn | known | found |
 | [C-0002](../claims/C-0002.md) | Assumed: the desert holds one resident of the class scalar with a vacuum value, the SMASH field sigma | assumption | assumed | known | found in part |
 | [C-0003](../claims/C-0003.md) | Assumed: the axion mass is set by the Peccei-Quinn scale through the QCD topological susceptibility, with v_sigma = f_A | assumption | assumed | known | not compared |
 | [C-0004](../claims/C-0004.md) | Assumed: the resident's mass and its threshold jump in the Higgs quartic take the forms printed by SMASH | assumption | assumed | known | not compared |
 | [C-0005](../claims/C-0005.md) | Assumed: the top-mass definition is an explicit scenario switch, with the Monte Carlo mass read as the pole mass as the default | assumption | assumed | known | found in part |
+| [C-0006](../claims/C-0006.md) | Assumed: with the SMASH field present, FOUNDATION is the tangency of the flattest-valley quartic, min over mu of (lambda_H - lambda_Hsigma^2/lambda_sigma) = 0 (V2) | assumption | assumed | unknown | not compared |
+| [C-0007](../claims/C-0007.md) | Assumed: SMASH inflation runs in the HHSI branch, with a negative Higgs-sigma portal lambda_Hsigma < 0 | assumption | assumed | known | not compared |
 
 ## 3. What is open
 
@@ -47,3 +50,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
 | [Q-0006](../questions/Q-0006.md) | Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? | open | data | The relation between A_s, r, n_s and (λ_σ, ξ_σ) for each branch, read in S-0002 with its equation numbers. Closed either way: "the CMB fixes λ_σ given ξ_σ in [a, b]" or "the CMB fixes λ_σ". |
 | [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
+| [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |

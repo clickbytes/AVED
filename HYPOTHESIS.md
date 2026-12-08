@@ -10,13 +10,14 @@ This file holds the current formulation and nothing else: no number that a recor
 
 **Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003).
 
-Three independent meters, the top-quark mass (through the desert's transfer D, given λ(M_Pl) = 0), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in inflation), pin one resident of the class "scalar with a vacuum value" to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass.
+Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class "scalar with a vacuum value", the SMASH field σ, to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass (D-0004).
 
-Unknowns: v_σ, λ_σ, λ_Hσ, and possibly ξ_σ (Q-0006). Derived: the resident's mass M_σ and the threshold jump δλ, in the forms printed by SMASH (C-0004), not in recalled ones.
+Unknowns: v_σ, λ_σ, λ_Hσ (negative), ξ_σ (Q-0006). Conditions: V2, the amplitude A_s, the axion abundance; one parameter stays free, ξ_σ, read through r. Derived: the resident's mass M_σ and the threshold δ = λ_Hσ²/λ_σ, in the forms printed by SMASH (C-0004), not in recalled ones. Every prediction is shown under both renormalisation prescriptions of inflation until Q-0008 is closed.
 
 ## What is assumed
 
-- C-0001: λ(M_Pl) = 0 (FOUNDATION F1).
+- C-0006: FOUNDATION as V2, min over μ of λ̃_H = λ_H − λ_Hσ²/λ_σ is zero (replaces C-0001, F1, withdrawn by D-0004).
+- C-0007: inflation in the HHSI branch, λ_Hσ < 0.
 - C-0002: one resident, the SMASH field σ.
 - C-0003: m_A(f_A) from the QCD topological susceptibility, with v_σ = f_A.
 - C-0004: the forms of M_σ and δλ printed by SMASH.
@@ -29,6 +30,8 @@ D-0002, fixed before any computation: for each axion mass, the λ_Hσ predicted 
 ## What is meant by the words
 
 - **The desert**: the range of energies between the top-quark mass and the reduced Planck scale, in which no particle has been observed.
+- **V1 / V2**: FOUNDATION as min λ_H = 0 (V1) or as min of the flattest-valley quartic λ̃_H = 0 (V2); identical in the Standard Model.
+- **Prescription I / II**: the renormalisation scale during inflation, μ = φ (I) or μ = φ/Ω (II).
 - **D**: the transfer to λ(M_Pl) from everything beyond the Standard Model; "empty" means |D| < B = 0.0019 (DESSERT).
 - **Meter**: a measured quantity that, through stated assumptions, fixes one unknown of the resident.
 - **Compton line**: the resident's mass M_σ, read as a place between m_t and M_Pl.
@@ -41,4 +44,6 @@ D-0002, fixed before any computation: for each axion mass, the λ_Hσ predicted 
 3. Q-0007: does SMASH's λ_σ put the resident below DESSERT P10's window?
 4. Q-0003: the gate, question of iteration 0.1.
 5. Q-0004: the map (0.2). Q-0005: the decision table (0.3).
-6. Q-0001: the formulation, the author's decision on the pull request of `version/0.1`.
+6. Q-0008: prescription I or II, which decides whether the closure sits in tension with n_s.
+7. T-0003: the parent programme's V2 runs (S0, S0b) brought in and reproduced.
+8. Q-0001: the formulation, the author's decision on the pull request of `version/0.1`.

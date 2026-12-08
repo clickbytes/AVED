@@ -32,7 +32,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
 
-**Blocked by:** Q-0003, Q-0006, Q-0007
+**Blocked by:** Q-0003, Q-0006, Q-0007, Q-0008
 
 **Blocks:** Q-0005
 
@@ -63,6 +63,14 @@ Generated from the question records in `questions/`: where the thinking forks, w
 **Blocks:** Q-0004
 
 **What would close it.** The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of Q-0003 covers that range.
+
+## Q-0008 · Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0008.md)
+
+**Blocks:** Q-0004
+
+**What would close it.** The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full text. Closed by "I", "II", or "undecided, both maps kept".
 
 ## Settled
 
