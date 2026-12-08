@@ -34,7 +34,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0003](../claims/C-0003.md) | Assumed: the axion mass is set by the Peccei-Quinn scale through the QCD topological susceptibility, with v_sigma = f_A | assumption | assumed | known | not compared |
 | [C-0004](../claims/C-0004.md) | Assumed: the resident's mass and its threshold jump in the Higgs quartic take the forms printed by SMASH | assumption | assumed | known | not compared |
 | [C-0005](../claims/C-0005.md) | Assumed: the top-mass definition is an explicit scenario switch, with the Monte Carlo mass read as the pole mass as the default | assumption | assumed | known | found in part |
-| [C-0006](../claims/C-0006.md) | Assumed: with the SMASH field present, FOUNDATION is the tangency of the flattest-valley quartic, min over mu of (lambda_H - lambda_Hsigma^2/lambda_sigma) = 0 (V2) | assumption | assumed | unknown | not compared |
+| [C-0006](../claims/C-0006.md) | Assumed: with the SMASH field present, FOUNDATION is the tangency of the flattest-valley quartic, min over mu of (lambda_H - lambda_Hsigma^2/lambda_sigma) = 0 (V2) | assumption | assumed | unknown | found in part |
 | [C-0007](../claims/C-0007.md) | Assumed: SMASH inflation runs in the HHSI branch, with a negative Higgs-sigma portal lambda_Hsigma < 0 | assumption | assumed | known | not compared |
 
 ## 3. What is open
