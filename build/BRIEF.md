@@ -13,7 +13,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 0: none |
 | Sources | 16: 1 fulltext, 2 extract, 13 not read |
-| Open tasks | 3, of which 3 wait for a decision or for someone outside |
+| Open tasks | 9, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
@@ -51,6 +51,7 @@ None.
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
 - [T-0002](../tasks/T-0002.md) · blocked · needs person · Track the boilerplate issue on the failing first release run (research-boilerplate#6)
 - [T-0003](../tasks/T-0003.md) · blocked · needs person · Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08
+- [T-0009](../tasks/T-0009.md) · decide · needs author · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II)
 
 ## Latest released changes
 
