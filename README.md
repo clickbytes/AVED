@@ -5,7 +5,11 @@ This is a research compendium. What the project knows is held in records, one fi
 
 ## What the project proposes
 
-The statement of the hypothesis is not written yet.
+**Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003).
+
+Three independent meters, the top-quark mass (through the desert's transfer D, given λ(M_Pl) = 0), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in inflation), pin one resident of the class "scalar with a vacuum value" to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass.
+
+Unknowns: v_σ, λ_σ, λ_Hσ, and possibly ξ_σ (Q-0006). Derived: the resident's mass M_σ and the threshold jump δλ, in the forms printed by SMASH (C-0004), not in recalled ones.
 
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
@@ -16,8 +20,8 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 ## What is happening now
 
 - No iteration has been closed yet.
-- Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
-  - Needs: author
+- Recommended next: [Q-0002](questions/Q-0002.md) Do the sources confirm every number the master prompt states, and where do they differ?
+  - Needs: data
   - To be worked on the branch `version/0.1`
 
 ## What has been overturned
@@ -26,13 +30,23 @@ Nothing has been refuted yet.
 
 ## What stands
 
-No claim is recorded yet.
+5 claims stand: 5 assumed.
+
+No claim is derived yet.
+
+- [C-0001](claims/C-0001.md) · assumption, assumed · The Higgs quartic coupling, run with the Standard Model and whatever lives in the desert, is zero at the reduced Planck scale: λ(M_Pl) = 0.
+- [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
+- [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
+- [C-0004](claims/C-0004.md) · assumption, assumed · The radial mode of σ has the mass M_σ = √(2λ_σ) v_σ, and integrating it out at M_σ shifts the Higgs quartic of the low-energy theory by the tree-level threshold δλ (to be taken in the exact form and normalisation printed in S-0002, compare…
+- [C-0005](claims/C-0005.md) · assumption, assumed · The top meter is evaluated under three switches: (A) the Monte Carlo mass read as the pole mass, the default; (A′) the same with an extra 0.5 GeV of interpretation uncertainty; (B) the MS-bar mass from the cross section converted to the po…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
+| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0006 Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
+| person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6) |
 
 ## Recent versions
 

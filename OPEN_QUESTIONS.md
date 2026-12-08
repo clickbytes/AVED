@@ -10,6 +10,60 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
+## Q-0002 · Do the sources confirm every number the master prompt states, and where do they differ?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0002.md)
+
+**Blocks:** Q-0003
+
+**What would close it.** Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (in a task or the iteration's method) and a report to the author (⛔ of step 2).
+
+## Q-0003 · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0003.md)
+
+**Blocked by:** Q-0002
+
+**Blocks:** Q-0004
+
+**What would close it.** A plan, committed before the run, naming: the SMASH figures or equations reproduced (from S-0002), the convention map between SMASH's couplings and the engine's (C-0004), the inputs, the seed, and a tolerance for each number. The run either meets every tolerance (pass) or not (fail, recorded with what failed). The engine is not changed here; a defect found in it becomes an issue in clickbytes/dessert.
+
+## Q-0004 · Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
+
+**Blocked by:** Q-0003, Q-0006, Q-0007
+
+**Blocks:** Q-0005
+
+**What would close it.** A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002.
+
+## Q-0005 · Which future measurement decides which part of the map, and against what sealed prediction?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0005.md)
+
+**Blocked by:** Q-0004
+
+**What would close it.** Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements.
+
+## Q-0006 · Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0006.md)
+
+**Blocks:** Q-0004, Q-0007
+
+**What would close it.** The relation between A_s, r, n_s and (λ_σ, ξ_σ) for each branch, read in S-0002 with its equation numbers. Closed either way: "the CMB fixes λ_σ given ξ_σ in [a, b]" or "the CMB fixes λ_σ".
+
+## Q-0007 · Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0007.md)
+
+**Blocked by:** Q-0006
+
+**Blocks:** Q-0004
+
+**What would close it.** The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of Q-0003 covers that range.
+
 ## Settled
 
 None yet.

@@ -18,7 +18,7 @@ Nothing.
 
 ## Blocked
 
-Nothing.
+- [T-0002](tasks/T-0002.md) · Track the boilerplate issue on the failing first release run (research-boilerplate#6) · needs person · raised in 0.1.0
 
 ## Closed
 

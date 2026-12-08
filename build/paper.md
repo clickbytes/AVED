@@ -19,6 +19,8 @@ Paweł Potępa
 | Id | Decision | Date |
 | --- | --- | --- |
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
+| [D-0002](../decisions/D-0002.md) | The refutation condition of the resident at a given axion mass, fixed before any computation | 2026-12-08 |
+| [D-0003](../decisions/D-0003.md) | Iterations of version 0.1 to 0.3, and the bootstrap commit on main | 2026-12-08 |
 
 ## 2. Claims and their evidence
 
@@ -26,7 +28,11 @@ Every claim of this paper is listed here with its type, its status, whether it w
 
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
-| | No claim is recorded yet. | | | | |
+| [C-0001](../claims/C-0001.md) | Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1) | assumption | assumed | known | found |
+| [C-0002](../claims/C-0002.md) | Assumed: the desert holds one resident of the class scalar with a vacuum value, the SMASH field sigma | assumption | assumed | known | found in part |
+| [C-0003](../claims/C-0003.md) | Assumed: the axion mass is set by the Peccei-Quinn scale through the QCD topological susceptibility, with v_sigma = f_A | assumption | assumed | known | not compared |
+| [C-0004](../claims/C-0004.md) | Assumed: the resident's mass and its threshold jump in the Higgs quartic take the forms printed by SMASH | assumption | assumed | known | not compared |
+| [C-0005](../claims/C-0005.md) | Assumed: the top-mass definition is an explicit scenario switch, with the Monte Carlo mass read as the pole mass as the default | assumption | assumed | known | found in part |
 
 ## 3. What is open
 
@@ -35,3 +41,9 @@ The questions this work has not settled, each with what would close it and what 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0002](../questions/Q-0002.md) | Do the sources confirm every number the master prompt states, and where do they differ? | open | data | Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (… |
+| [Q-0003](../questions/Q-0003.md) | Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | open | data | A plan, committed before the run, naming: the SMASH figures or equations reproduced (from S-0002), the convention map between SMASH's couplings and the engine's (C-0004), the inputs, the seed, and a tolerance for each n… |
+| [Q-0004](../questions/Q-0004.md) | Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not? | proposed | data | A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002. |
+| [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
+| [Q-0006](../questions/Q-0006.md) | Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? | open | data | The relation between A_s, r, n_s and (λ_σ, ξ_σ) for each branch, read in S-0002 with its equation numbers. Closed either way: "the CMB fixes λ_σ given ξ_σ in [a, b]" or "the CMB fixes λ_σ". |
+| [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |

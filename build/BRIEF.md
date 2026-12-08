@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 0: none |
-| Questions | 1 open or proposed, of 1 |
-| Decisions | 1 in force, 0 superseded |
+| Claims | 5: 5 assumed |
+| Questions | 7 open or proposed, of 7 |
+| Decisions | 3 in force, 0 superseded |
 | Iterations | 0: none |
-| Sources | 0: none |
-| Open tasks | 1, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 1 neutral |
+| Sources | 15: 2 extract, 13 not read |
+| Open tasks | 2, of which 2 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
 
@@ -22,13 +22,23 @@ Nothing yet.
 
 ## What stands
 
-Nothing yet.
+- [C-0001](../claims/C-0001.md) · assumption, assumed · The Higgs quartic coupling, run with the Standard Model and whatever lives in the desert, is zero at the reduced Planck scale: λ(M_Pl) = 0. This is FOUNDATION F1 of the clickbytes projects. With it, D = −λ_SM(M_Pl), so the top mass becomes a meter for the des…
+- [C-0002](../claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and a vector-like quark…
+- [C-0003](../claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one). So a measured axion mass fixes v_σ.
+- [C-0004](../claims/C-0004.md) · assumption, assumed · The radial mode of σ has the mass M_σ = √(2λ_σ) v_σ, and integrating it out at M_σ shifts the Higgs quartic of the low-energy theory by the tree-level threshold δλ (to be taken in the exact form and normalisation printed in S-0002, compared with S-0012). The…
+- [C-0005](../claims/C-0005.md) · assumption, assumed · The top meter is evaluated under three switches: (A) the Monte Carlo mass read as the pole mass, the default; (A′) the same with an extra 0.5 GeV of interpretation uncertainty; (B) the MS-bar mass from the cross section converted to the pole mass. No result o…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0002](../questions/Q-0002.md) | Do the sources confirm every number the master prompt states, and where do they differ? | open | data | Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (… |
+| [Q-0003](../questions/Q-0003.md) | Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | open | data | A plan, committed before the run, naming: the SMASH figures or equations reproduced (from S-0002), the convention map between SMASH's couplings and the engine's (C-0004), the inputs, the seed, and a tolerance for each n… |
+| [Q-0004](../questions/Q-0004.md) | Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not? | proposed | data | A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002. |
+| [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
+| [Q-0006](../questions/Q-0006.md) | Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? | open | data | The relation between A_s, r, n_s and (λ_σ, ξ_σ) for each branch, read in S-0002 with its equation numbers. Closed either way: "the CMB fixes λ_σ given ξ_σ in [a, b]" or "the CMB fixes λ_σ". |
+| [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
 
 ## Iterations under way
 
@@ -37,6 +47,7 @@ None.
 ## What waits for a decision or for someone outside
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
+- [T-0002](../tasks/T-0002.md) · blocked · needs person · Track the boilerplate issue on the failing first release run (research-boilerplate#6)
 
 ## Latest released changes
 

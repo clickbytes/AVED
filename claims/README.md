@@ -6,4 +6,8 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
-| | No claim is recorded yet. | | | | |
+| [C-0001](../claims/C-0001.md) | Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1) | assumption | assumed | known | found |
+| [C-0002](../claims/C-0002.md) | Assumed: the desert holds one resident of the class scalar with a vacuum value, the SMASH field sigma | assumption | assumed | known | found in part |
+| [C-0003](../claims/C-0003.md) | Assumed: the axion mass is set by the Peccei-Quinn scale through the QCD topological susceptibility, with v_sigma = f_A | assumption | assumed | known | not compared |
+| [C-0004](../claims/C-0004.md) | Assumed: the resident's mass and its threshold jump in the Higgs quartic take the forms printed by SMASH | assumption | assumed | known | not compared |
+| [C-0005](../claims/C-0005.md) | Assumed: the top-mass definition is an explicit scenario switch, with the Monte Carlo mass read as the pole mass as the default | assumption | assumed | known | found in part |
