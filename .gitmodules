@@ -1,0 +1,6 @@
+[submodule "related/dessert"]
+	path = related/dessert
+	url = https://github.com/clickbytes/dessert.git
+[submodule "related/theory-of-objectivity"]
+	path = related/theory-of-objectivity
+	url = https://github.com/clickbytes/THEORY-OF-OBJECTIVITY.git
