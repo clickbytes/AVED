@@ -19,6 +19,7 @@ Nothing.
 ## Blocked
 
 - [T-0002](tasks/T-0002.md) · Track the boilerplate issue on the failing first release run (research-boilerplate#6) · needs person · raised in 0.1.0
+- [T-0003](tasks/T-0003.md) · Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08 · needs person · raised in 0.1.0
 
 ## Closed
 

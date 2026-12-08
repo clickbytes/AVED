@@ -7,9 +7,9 @@ This is a research compendium. What the project knows is held in records, one fi
 
 **Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003).
 
-Three independent meters, the top-quark mass (through the desert's transfer D, given λ(M_Pl) = 0), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in inflation), pin one resident of the class "scalar with a vacuum value" to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass.
+Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class "scalar with a vacuum value", the SMASH field σ, to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass (D-0004).
 
-Unknowns: v_σ, λ_σ, λ_Hσ, and possibly ξ_σ (Q-0006). Derived: the resident's mass M_σ and the threshold jump δλ, in the forms printed by SMASH (C-0004), not in recalled ones.
+Unknowns: v_σ, λ_σ, λ_Hσ (negative), ξ_σ (Q-0006). Conditions: V2, the amplitude A_s, the axion abundance; one parameter stays free, ξ_σ, read through r. Derived: the resident's mass M_σ and the threshold δ = λ_Hσ²/λ_σ, in the forms printed by SMASH (C-0004), not in recalled ones. Every prediction is shown under both renormalisation prescriptions of inflation until Q-0008 is closed.
 
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
@@ -26,27 +26,28 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What has been overturned
 
-Nothing has been refuted yet.
+- [C-0001](claims/C-0001.md) · withdrawn · Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1)
 
 ## What stands
 
-5 claims stand: 5 assumed.
+6 claims stand: 6 assumed.
 
 No claim is derived yet.
 
-- [C-0001](claims/C-0001.md) · assumption, assumed · The Higgs quartic coupling, run with the Standard Model and whatever lives in the desert, is zero at the reduced Planck scale: λ(M_Pl) = 0.
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
 - [C-0004](claims/C-0004.md) · assumption, assumed · The radial mode of σ has the mass M_σ = √(2λ_σ) v_σ, and integrating it out at M_σ shifts the Higgs quartic of the low-energy theory by the tree-level threshold δλ (to be taken in the exact form and normalisation printed in S-0002, compare…
 - [C-0005](claims/C-0005.md) · assumption, assumed · The top meter is evaluated under three switches: (A) the Monte Carlo mass read as the pole mass, the default; (A′) the same with an extra 0.5 GeV of interpretation uncertainty; (B) the MS-bar mass from the cross section converted to the po…
+- [C-0006](claims/C-0006.md) · assumption, assumed · With the SMASH field σ in the desert, FOUNDATION is the tangency condition for the flattest direction of the potential: min over μ of λ̃_H(μ) = λ_H(μ) − λ_Hσ(μ)²/λ_σ(μ) is zero, with λ̃_H run in the theory valid at each scale (the Standard…
+- [C-0007](claims/C-0007.md) · assumption, assumed · SMASH inflation, if the SMASH field is the resident, runs in the HHSI branch: the Higgs-σ portal coupling is negative, λ_Hσ < 0, and the inflaton is a mixture of the Higgs and the modulus of σ along the valley.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0006 Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? |
+| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0006 Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
-| person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6) |
+| person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6)<br>T-0003 Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08 |
 
 ## Recent versions
 

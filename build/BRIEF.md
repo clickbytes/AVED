@@ -8,25 +8,26 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 5: 5 assumed |
-| Questions | 7 open or proposed, of 7 |
-| Decisions | 3 in force, 0 superseded |
+| Claims | 7: 6 assumed, 1 withdrawn |
+| Questions | 8 open or proposed, of 8 |
+| Decisions | 4 in force, 0 superseded |
 | Iterations | 0: none |
-| Sources | 15: 2 extract, 13 not read |
-| Open tasks | 2, of which 2 wait for a decision or for someone outside |
+| Sources | 16: 1 fulltext, 2 extract, 13 not read |
+| Open tasks | 3, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
 
-Nothing yet.
+- [C-0001](../claims/C-0001.md) · withdrawn · Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1)
 
 ## What stands
 
-- [C-0001](../claims/C-0001.md) · assumption, assumed · The Higgs quartic coupling, run with the Standard Model and whatever lives in the desert, is zero at the reduced Planck scale: λ(M_Pl) = 0. This is FOUNDATION F1 of the clickbytes projects. With it, D = −λ_SM(M_Pl), so the top mass becomes a meter for the des…
 - [C-0002](../claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and a vector-like quark…
 - [C-0003](../claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one). So a measured axion mass fixes v_σ.
 - [C-0004](../claims/C-0004.md) · assumption, assumed · The radial mode of σ has the mass M_σ = √(2λ_σ) v_σ, and integrating it out at M_σ shifts the Higgs quartic of the low-energy theory by the tree-level threshold δλ (to be taken in the exact form and normalisation printed in S-0002, compared with S-0012). The…
 - [C-0005](../claims/C-0005.md) · assumption, assumed · The top meter is evaluated under three switches: (A) the Monte Carlo mass read as the pole mass, the default; (A′) the same with an extra 0.5 GeV of interpretation uncertainty; (B) the MS-bar mass from the cross section converted to the pole mass. No result o…
+- [C-0006](../claims/C-0006.md) · assumption, assumed · With the SMASH field σ in the desert, FOUNDATION is the tangency condition for the flattest direction of the potential: min over μ of λ̃_H(μ) = λ_H(μ) − λ_Hσ(μ)²/λ_σ(μ) is zero, with λ̃_H run in the theory valid at each scale (the Standard Model below the rad…
+- [C-0007](../claims/C-0007.md) · assumption, assumed · SMASH inflation, if the SMASH field is the resident, runs in the HHSI branch: the Higgs-σ portal coupling is negative, λ_Hσ < 0, and the inflaton is a mixture of the Higgs and the modulus of σ along the valley. The HSI branch (λ_Hσ > 0, inflation by σ alone)…
 
 ## Open questions
 
@@ -39,6 +40,7 @@ Nothing yet.
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
 | [Q-0006](../questions/Q-0006.md) | Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? | open | data | The relation between A_s, r, n_s and (λ_σ, ξ_σ) for each branch, read in S-0002 with its equation numbers. Closed either way: "the CMB fixes λ_σ given ξ_σ in [a, b]" or "the CMB fixes λ_σ". |
 | [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
+| [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 
 ## Iterations under way
 
@@ -48,6 +50,7 @@ None.
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
 - [T-0002](../tasks/T-0002.md) · blocked · needs person · Track the boilerplate issue on the failing first release run (research-boilerplate#6)
+- [T-0003](../tasks/T-0003.md) · blocked · needs person · Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08
 
 ## Latest released changes
 
