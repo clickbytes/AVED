@@ -8,11 +8,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 7: 6 assumed, 1 withdrawn |
-| Questions | 8 open or proposed, of 8 |
+| Claims | 9: 6 assumed, 1 computed, 1 derived, 1 withdrawn |
+| Questions | 7 open or proposed, of 8 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 0: none |
-| Sources | 16: 1 fulltext, 2 extract, 13 not read |
+| Sources | 16: 2 fulltext, 2 extract, 12 not read |
 | Open tasks | 9, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
@@ -28,6 +28,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0005](../claims/C-0005.md) · assumption, assumed · The top meter is evaluated under three switches: (A) the Monte Carlo mass read as the pole mass, the default; (A′) the same with an extra 0.5 GeV of interpretation uncertainty; (B) the MS-bar mass from the cross section converted to the pole mass. No result o…
 - [C-0006](../claims/C-0006.md) · assumption, assumed · With the SMASH field σ in the desert, FOUNDATION is the tangency condition for the flattest direction of the potential: min over μ of λ̃_H(μ) = λ_H(μ) − λ_Hσ(μ)²/λ_σ(μ) is zero, with λ̃_H run in the theory valid at each scale (the Standard Model below the rad…
 - [C-0007](../claims/C-0007.md) · assumption, assumed · SMASH inflation, if the SMASH field is the resident, runs in the HHSI branch: the Higgs-σ portal coupling is negative, λ_Hσ < 0, and the inflaton is a mixture of the Higgs and the modulus of σ along the valley. The HSI branch (λ_Hσ > 0, inflation by σ alone)…
+- [C-0008](../claims/C-0008.md) · theorem, derived · With λ_H, λ_σ > 0, λ̃_H = λ_H(1 − Θ) and λ̃_σ = λ_σ(1 − Θ), where Θ = λ_Hσ²/(λ_H λ_σ). So the V2 condition min_μ λ̃_H(μ) = 0 (C-0006) is the same as min_μ λ̃_σ(μ) = 0 and max_μ Θ(μ) = 1: the couplings touch, at one scale μ*, the boundary of SMASH's sufficient…
+- [C-0009](../claims/C-0009.md) · computation, computed · In the HHSI branch, with the leading high-temperature thermal mass of σ (1610.01639 eq. deltaT), the negative portal lowers the thermal mass by |λ_Hσ|/3 · T², so thermal Peccei-Quinn restoration needs the right-handed neutrino and KSVZ Yukawas above a floor,…
 
 ## Open questions
 
@@ -38,7 +40,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0003](../questions/Q-0003.md) | Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | open | data | A plan, committed before the run, naming: the SMASH figures or equations reproduced (from S-0002), the convention map between SMASH's couplings and the engine's (C-0004), the inputs, the seed, and a tolerance for each n… |
 | [Q-0004](../questions/Q-0004.md) | Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not? | proposed | data | A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002. |
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
-| [Q-0006](../questions/Q-0006.md) | Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? | open | data | The relation between A_s, r, n_s and (λ_σ, ξ_σ) for each branch, read in S-0002 with its equation numbers. Closed either way: "the CMB fixes λ_σ given ξ_σ in [a, b]" or "the CMB fixes λ_σ". |
 | [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 

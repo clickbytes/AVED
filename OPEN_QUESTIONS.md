@@ -46,14 +46,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements.
 
-## Q-0006 · Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma?
-
-**Status:** open · **Needs:** data · [record](questions/Q-0006.md)
-
-**Blocks:** Q-0004, Q-0007
-
-**What would close it.** The relation between A_s, r, n_s and (λ_σ, ξ_σ) for each branch, read in S-0002 with its equation numbers. Closed either way: "the CMB fixes λ_σ given ξ_σ in [a, b]" or "the CMB fixes λ_σ".
-
 ## Q-0007 · Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?
 
 **Status:** open · **Needs:** data · [record](questions/Q-0007.md)
@@ -74,4 +66,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 ## Settled
 
-None yet.
+- [Q-0006](questions/Q-0006.md) · Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? · answered by C-0008
