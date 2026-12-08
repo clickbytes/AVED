@@ -8,12 +8,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 9: 6 assumed, 1 computed, 1 derived, 1 withdrawn |
-| Questions | 7 open or proposed, of 8 |
+| Claims | 12: 6 assumed, 1 reproduced, 3 computed, 1 derived, 1 withdrawn |
+| Questions | 6 open or proposed, of 8 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 1: 1 running |
+| Iterations | 1: 1 closed |
 | Sources | 19: 3 fulltext, 1 abstract, 4 extract, 11 not read |
-| Open tasks | 8, of which 4 wait for a decision or for someone outside |
+| Open tasks | 7, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
@@ -30,6 +30,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0007](../claims/C-0007.md) · assumption, assumed · SMASH inflation, if the SMASH field is the resident, runs in the HHSI branch: the Higgs-σ portal coupling is negative, λ_Hσ < 0, and the inflaton is a mixture of the Higgs and the modulus of σ along the valley. The HSI branch (λ_Hσ > 0, inflation by σ alone)…
 - [C-0008](../claims/C-0008.md) · theorem, derived · With λ_H, λ_σ > 0, λ̃_H = λ_H(1 − Θ) and λ̃_σ = λ_σ(1 − Θ), where Θ = λ_Hσ²/(λ_H λ_σ). So the V2 condition min_μ λ̃_H(μ) = 0 (C-0006) is the same as min_μ λ̃_σ(μ) = 0 and max_μ Θ(μ) = 1: the couplings touch, at one scale μ*, the boundary of SMASH's sufficient…
 - [C-0009](../claims/C-0009.md) · computation, computed · In the HHSI branch, with the leading high-temperature thermal mass of σ (1610.01639 eq. deltaT), the negative portal lowers the thermal mass by |λ_Hσ|/3 · T², so thermal Peccei-Quinn restoration needs the right-handed neutrino and KSVZ Yukawas above a floor,…
+- [C-0010](../claims/C-0010.md) · computation, reproduced · With the dessert engine at 4e3de7d (three-loop Standard Model running, tree-level jump δ at m_ρ) and the parent's one-loop portal and λ_σ running above m_ρ, at inputs P7 row A (m_t 172.60, m_h 125.20, α_s 0.1180, m_W 80.3692 GeV), on the grid 300 GeV to 30 M̄…
+- [C-0011](../claims/C-0011.md) · computation, computed · At SMASH's inputs (m_t = 172.38, m_h = 125.09 GeV, α_s(m_Z) = 0.1185, m_W = 80.385 GeV) the dessert engine at 4e3de7d (Buttazzo et al. matching, three-loop running) puts the Standard Model instability scale, where λ first turns negative, at Λ_I = 1.48 × 10¹¹…
+- [C-0012](../claims/C-0012.md) · computation, computed · Under V2, with A_s = 2.1 × 10⁻⁹ at N = 55, inputs P7 row A and the self-consistency m_ρ = √(2λ_σ(m_ρ)) f_A, the iteration from m_ρ = 10⁶ GeV converges (|Δ ln m_ρ| < 10⁻³) in 4–6 steps for both prescriptions, ξ ∈ {0.05, 0.1, 1} and f_A ∈ {3, 7, 12} × 10¹⁰ GeV.…
 
 ## Open questions
 
@@ -37,7 +40,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0002](../questions/Q-0002.md) | Do the sources confirm every number the master prompt states, and where do they differ? | open | data | Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (… |
-| [Q-0003](../questions/Q-0003.md) | Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | open | data | A plan, committed before the run, naming: the SMASH figures or equations reproduced (from S-0002), the convention map between SMASH's couplings and the engine's (C-0004), the inputs, the seed, and a tolerance for each n… |
 | [Q-0004](../questions/Q-0004.md) | Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not? | proposed | data | A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002. |
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
 | [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
@@ -45,7 +47,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0001](../iterations/I-0001.md) · running · Gate of the dessert engine for SMASH under V2, and reproduction of the parent branch · on Q-0003
+None.
 
 ## What waits for a decision or for someone outside
 

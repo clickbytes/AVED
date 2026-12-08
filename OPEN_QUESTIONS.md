@@ -18,16 +18,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (in a task or the iteration's method) and a report to the author (⛔ of step 2).
 
-## Q-0003 · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?
-
-**Status:** open · **Needs:** data · [record](questions/Q-0003.md)
-
-**Blocked by:** Q-0002
-
-**Blocks:** Q-0004
-
-**What would close it.** A plan, committed before the run, naming: the SMASH figures or equations reproduced (from S-0002), the convention map between SMASH's couplings and the engine's (C-0004), the inputs, the seed, and a tolerance for each number. The run either meets every tolerance (pass) or not (fail, recorded with what failed). The engine is not changed here; a defect found in it becomes an issue in clickbytes/dessert.
-
 ## Q-0004 · Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
@@ -66,4 +56,5 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 ## Settled
 
+- [Q-0003](questions/Q-0003.md) · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? · answered by C-0010, C-0011
 - [Q-0006](questions/Q-0006.md) · Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? · answered by C-0008

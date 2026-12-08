@@ -19,8 +19,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- No iteration has been closed yet.
-- Under way: [I-0001](iterations/I-0001.md) Gate of the dessert engine for SMASH under V2, and reproduction of the parent branch · running · on the branch `version/0.1`
+- Last closed iteration: [I-0001](iterations/I-0001.md) Gate of the dessert engine for SMASH under V2, and reproduction of the parent branch
+  - Question: [Q-0003](questions/Q-0003.md) Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?
+  - Decision: Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints.
+  - Direction of its changes: neutral
 - Recommended next: [Q-0002](questions/Q-0002.md) Do the sources confirm every number the master prompt states, and where do they differ?
   - Needs: data
   - To be worked on the branch `version/0.2`
@@ -31,7 +33,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-8 claims stand: 6 assumed, 1 computed, 1 derived.
+11 claims stand: 6 assumed, 1 reproduced, 3 computed, 1 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -41,12 +43,15 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0007](claims/C-0007.md) · assumption, assumed · SMASH inflation, if the SMASH field is the resident, runs in the HHSI branch: the Higgs-σ portal coupling is negative, λ_Hσ < 0, and the inflaton is a mixture of the Higgs and the modulus of σ along the valley.
 - [C-0008](claims/C-0008.md) · theorem, derived · With λ_H, λ_σ > 0, λ̃_H = λ_H(1 − Θ) and λ̃_σ = λ_σ(1 − Θ), where Θ = λ_Hσ²/(λ_H λ_σ).
 - [C-0009](claims/C-0009.md) · computation, computed · In the HHSI branch, with the leading high-temperature thermal mass of σ (1610.01639 eq.
+- [C-0010](claims/C-0010.md) · computation, reproduced · With the dessert engine at 4e3de7d (three-loop Standard Model running, tree-level jump δ at m_ρ) and the parent's one-loop portal and λ_σ running above m_ρ, at inputs P7 row A (m_t 172.60, m_h 125.20, α_s 0.1180, m_W 80.3692 GeV), on the g…
+- [C-0011](claims/C-0011.md) · computation, computed · At SMASH's inputs (m_t = 172.38, m_h = 125.09 GeV, α_s(m_Z) = 0.1185, m_W = 80.385 GeV) the dessert engine at 4e3de7d (Buttazzo et al.
+- [C-0012](claims/C-0012.md) · computation, computed · Under V2, with A_s = 2.1 × 10⁻⁹ at N = 55, inputs P7 row A and the self-consistency m_ρ = √(2λ_σ(m_ρ)) f_A, the iteration from m_ρ = 10⁶ GeV converges (|Δ ln m_ρ| < 10⁻³) in 4–6 steps for both prescriptions, ξ ∈ {0.05, 0.1, 1} and f_A ∈ {3…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0006 Iteration 0.1: gate of the dessert engine against SMASH, inflation limits, reproduction of V1, V2 and the m_rho fixed point under a plan frozen before the run<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0008 Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table |
+| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0008 Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0009 Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) |
 | person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6)<br>T-0003 Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08 |
 

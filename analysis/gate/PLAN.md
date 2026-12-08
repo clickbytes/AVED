@@ -49,3 +49,7 @@ G1 is expected to be at risk: DESSERT's matching and three-loop running differ f
 - G1 fails, G1b passes: the engine's Λ_I differs from SMASH's by more than half a decade; maps in 0.2 carry the engine's Standard Model running as an explicit choice, and SMASH's printed scan regions cannot be overlaid without conversion. Q-0003 answered "fail on Λ_I".
 - G2 fails: the inflation code is not accepted; F1 and R4 are not reported as results.
 - R1 or R2 fail: the parent's numbers are not reproduced; D-0004's numbers are withdrawn as unreproduced.
+
+## Amendment 1 (2026-12-09, after the run)
+
+The run above was made with the planned code (`run.py` calling `dessert.extended.run`), about 40 minutes. Its results stand as recorded. For later iterations `analysis/fastrun.py` replaces `extended.run` for profiles with one tree-level jump: the same `sm.beta` and `matching.start`, one shared Standard Model trajectory, all (m_ρ, δ) pairs in one array, RK4 with one step per grid interval and a node at m_ρ. It agrees with `extended.run` to 10⁻⁶ in every coupling and gives the same δ₀** to 2 × 10⁻⁴ (`tests/test_fastrun.py`); one δ₀** takes about 4 s instead of about 4 minutes, and 40 values of m_ρ take 7 s. No tolerance or gate of this plan is changed by it.

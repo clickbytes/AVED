@@ -12,7 +12,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Work the project can do unaided
 
 - [T-0004](tasks/T-0004.md) · Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables · needs data · raised in 0.1.0
-- [T-0006](tasks/T-0006.md) · Iteration 0.1: gate of the dessert engine against SMASH, inflation limits, reproduction of V1, V2 and the m_rho fixed point under a plan frozen before the run · needs data · raised in 0.1.0
 - [T-0007](tasks/T-0007.md) · S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008) · needs data · raised in 0.1.0
 - [T-0008](tasks/T-0008.md) · Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table · needs data · raised in 0.1.0
 
@@ -27,4 +26,4 @@ Nothing.
 
 ## Closed
 
-1 done.
+2 done.
