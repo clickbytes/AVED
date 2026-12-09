@@ -72,11 +72,11 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-0007), in which the scale is not chosen by hand. If neither fixes it, both rows stay in the map as a theoretical uncertainty.
 
-## Q-0013 · Which ingredients of the SMASH world does each observable need, and what does removing the most hypothetical ones change?
+## Q-0015 · Does V2 bound the Yukawa couplings of the right-handed neutrinos, and is the bound compatible with leptogenesis in SMASH?
 
-**Status:** proposed · **Needs:** data · [record](questions/Q-0013.md)
+**Status:** proposed · **Needs:** data · [record](questions/Q-0015.md)
 
-**What would close it.** A sensitivity table with one row per ingredient switched alone and one column per observable, each cell computed or marked "no effect by construction", written as a plan with its rows fixed before the runs; and for the cells that are equal across rows, the statement that the observable cannot tell those worlds apart.
+**What would close it.** The valley minimum as a function of the jump beyond 0.13 for y4 = 0.01, with a grid fine enough to tell a pole of the Higgs quartic from a genuine absence of roots; then SMASH's leptogenesis condition (S-0002, its section on the Yukawas, not read for this) in the same variable.
 
 ## Settled
 
@@ -84,4 +84,5 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0006](questions/Q-0006.md) · Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? · answered by C-0008
 - [Q-0009](questions/Q-0009.md) · Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? · answered by C-0015
 - [Q-0011](questions/Q-0011.md) · Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)? · answered by C-0041
+- [Q-0013](questions/Q-0013.md) · Which ingredients of the SMASH world does each observable need, and what does removing the most hypothetical ones change? · answered by C-0044, C-0045
 - [Q-0014](questions/Q-0014.md) · Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there? · answered by D-0005, C-0038, C-0039, C-0040, C-0041

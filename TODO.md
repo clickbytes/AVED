@@ -17,7 +17,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0008](tasks/T-0008.md) · Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table · needs data · raised in 0.1.0
 - [T-0013](tasks/T-0013.md) · Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run) · needs data · raised in 0.2.0
 - [T-0014](tasks/T-0014.md) · After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 · needs data · raised in 0.2.0
-- [T-0017](tasks/T-0017.md) · Plan iteration 0.3 from the exploratory results C-0020 to C-0026: gates written before the run · needs data · raised in 0.2.0
+- [T-0019](tasks/T-0019.md) · Propagate the KSVZ quark's change of the strong coupling to mu*, n_s and r with a threshold in the engine's running · needs data · raised in 0.6.0
 
 ## Work that needs someone or something outside
 
@@ -29,4 +29,4 @@ Nothing.
 
 ## Closed
 
-8 done.
+9 done.
