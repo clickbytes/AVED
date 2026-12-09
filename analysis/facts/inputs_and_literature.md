@@ -1,5 +1,7 @@
 # Inputs and literature facts
 
+> Quoted passages are the words of their authors, cited where they appear; they are not covered by this repository's CC0 dedication.
+
 Compiled 2026-12-09 by a literature-reading pass. Every number below carries a source identifier, the place in the source and the reading level actually reached.
 
 Reading levels used:
