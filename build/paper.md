@@ -48,6 +48,9 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0017](../claims/C-0017.md) | At sourced inputs with their uncertainties the V2 threshold at m_rho = 1e6 GeV is 0.071 (+0.012, -0.013), its slopes agree with C-0014 within 3 percent, and the touching scale spreads over 1.45 decades | computation | computed | unknown | not compared |
 | [C-0018](../claims/C-0018.md) | The gap between the engine's Lambda_I and SMASH's 6.5e12 GeV equals a shift of the top Yukawa at M_t by -0.43 percent, or 0.69 GeV of top mass | computation | computed | unknown | found in part |
 | [C-0019](../claims/C-0019.md) | At the central inputs the observables of prescription II do not depend on the portal at all, those of prescription I depend on it steeply and are largest where V2 is saturated | computation | computed | unknown | not compared |
+| [C-0020](../claims/C-0020.md) | The end of inflation chosen by the inherited inflation code is spurious when the valley quartic touches zero at small fields: at M_t 172.06, alpha_s 0.1189 it picks phi = 0.01 M instead of 2.3 M, which shifts n_s by 0.003 and r by 7 to 20 percent | computation | computed | unknown | not compared |
+| [C-0021](../claims/C-0021.md) | SMASH's expression for the number of e-folds gives N = 56.1 to 57.1 at the fixed points, not 55, raising n_s by 0.0007 to 0.0012, and a smooth quartic raises prescription I by a further 0.001 to 0.002 | computation | computed | unknown | found in part |
+| [C-0022](../claims/C-0022.md) | Under prescription II n_s and r are those of plain non-minimal quartic inflation and do not depend on V2, the inputs or f_A; under prescription I with V2 saturated r = 0.026 with sigma 0.004 from the inputs alone, and n_s and r do not depend on f_A | computation | computed | unknown | not compared |
 
 ## 3. What is open
 

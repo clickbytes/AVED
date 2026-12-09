@@ -1,0 +1,66 @@
+"""Corrected inflation setup (analysis/v03/efolds.py): plateau end of inflation, smooth quartic, N from SMASH's expression."""
+import sys
+import unittest
+import warnings
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+try:
+    import numpy as np  # noqa: F401
+    import pytest
+    import scipy  # noqa: F401
+except ImportError as e:
+    raise unittest.SkipTest(f"analyses need numpy, scipy and pytest: {e}")
+if not (ROOT / "related" / "dessert" / "src" / "dessert").is_dir():
+    raise unittest.SkipTest("analyses need the engine clone related/dessert")
+sys.path.insert(0, str(ROOT / "analysis"))
+sys.path.insert(0, str(ROOT / "analysis" / "v03"))
+warnings.filterwarnings("ignore")
+ef = pytest.importorskip("efolds")
+import fastrun as fr  # noqa: E402
+
+G = fr.extended_grid(300 * fr.MBAR)
+
+
+def _fast(mt=172.60, mh=125.13, als=0.1180):
+    return fr.Fast((mt, mh, als, 80.3625), mus=G)
+
+
+def test_parent_end_of_inflation_is_spurious_at_the_corner():
+    f = _fast(172.06, als=0.1189)
+    a = ef.fixed_point(f, "II", 0.1, smooth=True, end="parent")
+    b = ef.fixed_point(f, "II", 0.1, smooth=True)
+    assert a["phi_end"] < 0.1 and 2.0 < b["phi_end"] < 2.6
+    assert a["n_s"] - b["n_s"] > 0.002
+
+
+def test_prescription_II_does_not_depend_on_inputs_portal_or_fa():
+    ref = ef.fixed_point(_fast(), "II", 0.1, smooth=True)
+    for q in (ef.fixed_point(_fast(172.06, als=0.1189), "II", 0.1, smooth=True),
+              ef.fixed_point(_fast(), "II", 0.1, s=1.4, smooth=True),
+              ef.fixed_point(_fast(), "II", 0.1, fa=1.2e11, smooth=True)):
+        assert q["n_s"] == pytest.approx(ref["n_s"], abs=2e-4) and q["r"] == pytest.approx(ref["r"], rel=0.01)
+    assert ref["n_s"] == pytest.approx(0.9653, abs=5e-4) and ref["r"] == pytest.approx(0.0088, abs=3e-4)
+
+
+def test_N_from_smash_expression():
+    assert ef.C == pytest.approx(61.5, abs=0.1)
+    q = ef.fixed_point(_fast(), "I", 0.1, smooth=True)
+    n55 = ef.fixed_point(_fast(), "I", 0.1, mode="n55")
+    assert 56.5 < q["N"] < 57.3
+    assert 0.0005 < q["n_s"] - n55["n_s"] < 0.003
+
+
+def test_smooth_quartic_removes_the_isolated_jump():
+    f = _fast()
+    lin = ef.fixed_point(f, "I", 0.1, s=1.4, mode="n55")
+    smo = ef.fixed_point(f, "I", 0.1, s=1.4, mode="n55", smooth=True)
+    nb = ef.fixed_point(f, "I", 0.1, s=1.43, mode="n55")
+    assert lin["n_s"] - nb["n_s"] > 0.01 and abs(smo["n_s"] - nb["n_s"]) < 0.002
+
+
+def test_prescription_I_depends_on_the_inputs():
+    lo, hi = ef.fixed_point(_fast(172.33), "I", 0.1, smooth=True), ef.fixed_point(_fast(172.87), "I", 0.1, smooth=True)
+    assert lo["r"] - hi["r"] > 0.003
+    a, b = ef.fixed_point(_fast(als=0.1189), "I", 0.1, smooth=True), ef.fixed_point(_fast(als=0.1171), "I", 0.1, smooth=True)
+    assert a["r"] - b["r"] > 0.005

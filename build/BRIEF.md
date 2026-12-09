@@ -8,12 +8,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 19: 6 assumed, 1 reproduced, 9 computed, 2 derived, 1 withdrawn |
+| Claims | 22: 6 assumed, 1 reproduced, 12 computed, 2 derived, 1 withdrawn |
 | Questions | 9 open or proposed, of 12 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 2: 2 closed |
 | Sources | 19: 3 fulltext, 1 abstract, 4 extract, 11 not read |
-| Open tasks | 11, of which 4 wait for a decision or for someone outside |
+| Open tasks | 10, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 7 against, 2 for, 7 neutral |
 
 ## What has been overturned
@@ -40,6 +40,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0017](../claims/C-0017.md) · computation, computed · Gate A2 of I-0002, passed. With M_t = 172.60 ± 0.27 GeV, M_h = 125.13 ± 0.11 GeV, α_s(M_Z) = 0.1180 ± 0.0009 (Gaussian, uncorrelated, 2000 draws, seed 20261210; values as read from the PDG 2026 summary tables, `analysis/facts/inputs_and_literature.md`) and M_…
 - [C-0018](../claims/C-0018.md) · computation, computed · Diagnostic G1' of I-0002 (no tolerance). At SMASH's inputs (M_t 172.38, M_h 125.09, α_s 0.1185, M_W 80.385) the engine gives Λ_I = 1.48 × 10¹¹ GeV where SMASH prints 6.5 × 10¹² GeV (C-0011). The definition is the same (the zero of the running Higgs quartic).…
 - [C-0019](../claims/C-0019.md) · computation, computed · At the central inputs (M_t 172.60, M_h 125.13, α_s 0.1180), f_A = 7 × 10¹⁰ GeV, N = 55, extended grid, with the threshold set to δ = s · δ₀**(m_ρ) and the fixed point m_ρ = √(2λ₀) f_A re-solved for each s: (a) for s < 1 (0.5 and 0.8 tried) the portal does not…
+- [C-0020](../claims/C-0020.md) · computation, computed · `inflation_xi.model` (inherited from the parent, used for C-0012, C-0015 and C-0019) takes as the end of inflation the first field value from the smallest field where slow roll holds. When the valley quartic touches zero near μ* and μ* lies inside the field r…
+- [C-0021](../claims/C-0021.md) · computation, computed · (a) With N taken from SMASH's expression for the number of e-folds (arXiv:1610.01639, eq. Reheatquart, l. 757 to 768: instant reheating into radiation, k = 0.05 Mpc⁻¹, Planck 2018 cosmology), N = C + ½ ln(V_k/M̄⁴) − ¼ ln(V_end/M̄⁴) with C = 61.51, the fixed p…
+- [C-0022](../claims/C-0022.md) · computation, computed · In the corrected setup of C-0020 and C-0021, at f_A = 7 × 10¹⁰ GeV unless stated: (a) Prescription II: n_s and r are exactly those of non-minimally coupled quartic inflation with a constant quartic (0.9650 0.0140, 0.9653 0.0088, 0.9655 0.0052, 0.9656 0.0039 f…
 
 ## Open questions
 
