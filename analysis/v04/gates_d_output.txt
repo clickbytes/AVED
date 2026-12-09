@@ -1,0 +1,22 @@
+D1: 40 points, 40 computed, 40 with a shift above 0.003; surviving share from +0.019 to +0.273; shift from 0.0054 to 0.0193
+D3: running at the Jordan scale -0.00063 to -0.00027, at the Einstein scale -0.00063 to -0.00060; largest difference 0.00034; largest distance from -2/N^2 0.00035
+D2: 300 points, 297 computed, 3 left out (3 refused by V2); n_s from 0.9648 to 0.9857; r from 0.0043 to 0.0617
+    smallest r / low edge: 0.996; points with n_s >= 0.9725: 184, their smallest r 0.0065; share with r > 0.036: 3.7%
+    r > 0.036: n_s 0.9800 r 0.0510 at M_t 171.60 alpha_s 0.1188 xi 0.103 alpha 0.11
+    r > 0.036: n_s 0.9752 r 0.0368 at M_t 171.86 alpha_s 0.1184 xi 0.048 alpha 0.09
+    r > 0.036: n_s 0.9821 r 0.0383 at M_t 171.77 alpha_s 0.1186 xi 0.157 alpha 0.22
+    r > 0.036: n_s 0.9832 r 0.0440 at M_t 171.55 alpha_s 0.1180 xi 0.234 alpha 0.32
+    r > 0.036: n_s 0.9839 r 0.0473 at M_t 172.52 alpha_s 0.1203 xi 0.495 alpha 0.11
+    r > 0.036: n_s 0.9853 r 0.0366 at M_t 172.13 alpha_s 0.1181 xi 0.708 alpha 0.11
+    r > 0.036: n_s 0.9826 r 0.0533 at M_t 171.72 alpha_s 0.1185 xi 0.335 alpha 0.09
+    r > 0.036: n_s 0.9735 r 0.0395 at M_t 172.15 alpha_s 0.1189 xi 0.037 alpha 0.01
+    r > 0.036: n_s 0.9807 r 0.0380 at M_t 172.02 alpha_s 0.1200 xi 0.111 alpha 0.39
+    r > 0.036: n_s 0.9818 r 0.0617 at M_t 172.05 alpha_s 0.1202 xi 0.605 alpha 0.29
+    r > 0.036: n_s 0.9838 r 0.0375 at M_t 172.21 alpha_s 0.1192 xi 0.267 alpha 0.24
+D4: 40 profiles, 40 computed, 149 values; tilt over (2/L - 0.0204) from 0.9688 to 1.0117; mu* from 2.75e+12 to 3.28e+17
+    L =  6.0: 40 profiles, ratio 0.9688 to 1.0018, mean 0.9954
+    L =  8.0: 39 profiles, ratio 0.9813 to 1.0038, mean 0.9968
+    L = 10.0: 37 profiles, ratio 0.9960 to 1.0069, mean 0.9997
+    L = 12.0: 33 profiles, ratio 0.9999 to 1.0117, mean 1.0036
+
+gates: D1 FAIL, D2a PASS, D2b PASS, D2c PASS, D2d PASS, D3 PASS, D4 FAIL
