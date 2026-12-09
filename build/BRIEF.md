@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 45: 6 assumed, 1 reproduced, 32 computed, 2 derived, 2 refuted, 2 withdrawn |
 | Questions | 9 open or proposed, of 15 |
 | Decisions | 6 in force, 0 superseded |
-| Iterations | 6: 6 closed |
+| Iterations | 7: 1 running, 6 closed |
 | Sources | 29: 5 fulltext, 3 abstract, 10 extract, 11 not read |
 | Open tasks | 10, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 19 against, 12 for, 18 neutral |
@@ -83,7 +83,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0007](../iterations/I-0007.md) · running · Does V2 bound the Yukawa couplings of the right-handed neutrinos, and is the bound compatible with leptogenesis in SMASH? · on Q-0015
 
 ## What waits for a decision or for someone outside
 

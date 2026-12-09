@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.6.0**, released 2026-12-09.
+**Version 0.7.0**, in progress, draft: this is not a release. The last released version is 0.6.0, on 2026-12-09.
 
 ## What is happening now
 
@@ -23,9 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0005](questions/Q-0005.md) Which future measurement decides which part of the map, and against what sealed prediction?
   - Decision: The hypothesis is unchanged.
   - Direction of its changes: against
+- Under way: [I-0007](iterations/I-0007.md) Does V2 bound the Yukawa couplings of the right-handed neutrinos, and is the bound compatible with leptogenesis in SMASH? · running · on the branch `version/0.7`
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
-  - To be worked on the branch `version/0.7`
+  - To be worked on the branch `version/0.8`
 
 ## What has been overturned
 
