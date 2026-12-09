@@ -39,13 +39,14 @@ D-0002, fixed before any computation: for each axion mass, the λ_Hσ predicted 
 
 ## What remains
 
-1. Q-0012: the share of the running that the inflaton feels, between the Einstein scale (none) and the Jordan scale (all). Given the share, the chain from V2 to (n_s, r) is a result (C-0034 to C-0037); the share itself is fixed by no calculation inside the model, only by a measurement of r (C-0033) or by a principle about the ultraviolet.
-2. The literature in full, and one printed number of S-0024 reproduced with the closed form (T-0012, T-0016); the family of scales of arXiv:2305.16208 in place of this project's interpolation.
-3. N from the reheating history, a likelihood comparison with the data, and the sealed predictions (T-0017).
-4. Q-0011: whether the portal is large enough for the threshold (working answer: yes, C-0028; waiting for the equations with their symbols).
-5. Q-0013: which ingredient each observable needs (the permutation table). Q-0010: what the scalar is.
-6. Q-0002, Q-0007: the numbers of the master prompt against the sources.
-7. T-0013 (one-loop matching), T-0014 (refit with the two-loop portal, source records), T-0007 (the valley in two fields: checks the single-field approximation, not the share).
-8. Q-0001: the formulation, the author's decision.
+1. Q-0012: the share of the running that the inflaton feels, between the Einstein scale (none) and the Jordan scale (all). Given the share, the chain from V2 to (n_s, r) is a result (C-0034 to C-0037) and its expressions reproduce printed numbers of the literature (C-0038, C-0039); the share itself is fixed by no calculation inside the model, and the literature says the same (S-0026).
+2. N from the reheating history, a likelihood comparison with the data, and the sealed predictions (T-0017).
+3. Q-0013: which ingredient each observable needs (the permutation table). Q-0010: what the scalar is.
+4. Q-0002, Q-0007: the numbers of the master prompt against the sources.
+5. T-0013 (one-loop matching), T-0014 (refit with the two-loop portal, source records), T-0007 (the valley in two fields: checks the single-field approximation, not the share).
+6. The unread parts of arXiv:1505.07476 and arXiv:2305.16208 (named in S-0022 and S-0025).
+7. Q-0001: the formulation, the author's decision.
+
+What is and is not new is recorded in D-0005: the mathematics of the chain is published; V2 on the valley and what it fixes are this project's.
 
 Names: "prescription I" in this file is the Jordan scale (mu = phi) and "prescription II" the Einstein scale (mu = phi/Omega); the literature numbers them the other way (S-0024).
