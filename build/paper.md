@@ -26,6 +26,7 @@ Paweł Potępa
 | [D-0006](../decisions/D-0006.md) | The predictions of the V2 valley for n_s and r are sealed as of December 2026, with what would refute them | 2026-12-09 |
 | [D-0007](../decisions/D-0007.md) | The second falsifier of the seal of December 2026 (n_s above 0.986) holds only for small neutrino Yukawas; an addendum states the corrected one | 2026-12-09 |
 | [D-0008](../decisions/D-0008.md) | State at the close of the programme's first series (versions 0.1 to 0.10): what is a result, what was overturned, what stays open | 2026-12-09 |
+| [D-0010](../decisions/D-0010.md) | H-001 v1 One tangency point is the formulation of AVED; the V2 three-meters draft is its operational programme | 2026-12-09 |
 
 ## 2. Claims and their evidence
 
@@ -94,7 +95,6 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0002](../questions/Q-0002.md) | Do the sources confirm every number the master prompt states, and where do they differ? | open | data | Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (… |
 | [Q-0004](../questions/Q-0004.md) | Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not? | proposed | data | A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002. |
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |

@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 54: 6 assumed, 1 reproduced, 40 computed, 2 derived, 3 refuted, 2 withdrawn |
-| Questions | 9 open or proposed, of 20 |
-| Decisions | 8 in force, 0 superseded |
+| Questions | 8 open or proposed, of 20 |
+| Decisions | 9 in force, 1 superseded |
 | Iterations | 11: 11 closed |
 | Sources | 31: 5 fulltext, 5 abstract, 12 extract, 9 not read |
-| Open tasks | 8, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 24 against, 15 for, 25 neutral |
+| Open tasks | 11, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 24 against, 15 for, 30 neutral |
 
 ## What has been overturned
 
@@ -23,6 +23,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0029](../claims/C-0029.md) · refuted · With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck masses
 - [C-0032](../claims/C-0032.md) · refuted · At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it
 - [C-0045](../claims/C-0045.md) · refuted · The KSVZ quark in the running of the strong coupling shifts the Higgs quartic at 10^15 GeV by as much as 0.4 to 4.3 standard errors of alpha_s, for a quark mass of 10^10 to 10^6 GeV (one-loop estimate)
+- [D-0009](../decisions/D-0009.md) · superseded by D-0010 · The H-001 summary is recorded as the author's loose sketch v0 for T-0001 and Q-0001, and as nothing more: not adopted, not approved, not the formulation
 
 ## What stands
 
@@ -80,7 +81,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0002](../questions/Q-0002.md) | Do the sources confirm every number the master prompt states, and where do they differ? | open | data | Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (… |
 | [Q-0004](../questions/Q-0004.md) | Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not? | proposed | data | A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002. |
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
@@ -96,10 +96,10 @@ None.
 
 ## What waits for a decision or for someone outside
 
-- [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
 - [T-0002](../tasks/T-0002.md) · blocked · needs person · Track the boilerplate issue on the failing first release run (research-boilerplate#6)
 - [T-0009](../tasks/T-0009.md) · decide · needs author · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II)
 - [T-0011](../tasks/T-0011.md) · decide · needs data · Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository
+- [T-0024](../tasks/T-0024.md) · decide · needs data · The parts of the H-001 prompt that need its full text: reproducing its outside numbers (L1), the place of pi in c0, the axion window with pi^2/3, the register of worlds, the notes for the other projects
 
 ## Latest released changes
 
