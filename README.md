@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.2.0**, released 2026-12-09.
+**Version 0.3.0**, in progress, draft: this is not a release. The last released version is 0.2.0, on 2026-12-09.
 
 ## What is happening now
 
@@ -23,9 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0009](questions/Q-0009.md) Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?
   - Decision: The map of 0.3 is built on prescription II as the row that is safe from the grid and from trans-Planckian running, with prescription I kept as a second row marked "couplings read above M̄_P" (Q-0012).
   - Direction of its changes: against
-- Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
+- Under way: [I-0003](iterations/I-0003.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? · running · on the branch `version/0.3`
+- Recommended next: [Q-0008](questions/Q-0008.md) Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?
   - Needs: data
-  - To be worked on the branch `version/0.3`
+  - To be worked on the branch `version/0.4`
 
 ## What has been overturned
 
