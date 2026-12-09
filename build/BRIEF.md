@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 57: 6 assumed, 2 reproduced, 42 computed, 2 derived, 3 refuted, 2 withdrawn |
+| Claims | 58: 6 assumed, 2 reproduced, 42 computed, 3 derived, 3 refuted, 2 withdrawn |
 | Questions | 8 open or proposed, of 20 |
 | Decisions | 9 in force, 1 superseded |
-| Iterations | 13: 1 running, 12 closed |
+| Iterations | 13: 13 closed |
 | Sources | 32: 6 fulltext, 5 abstract, 12 extract, 9 not read |
 | Open tasks | 12, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 24 against, 16 for, 31 neutral |
+| Changes, by the way each cut | 24 against, 17 for, 31 neutral |
 
 ## What has been overturned
 
@@ -79,6 +79,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0055](../claims/C-0055.md) · computation, reproduced · With the inputs of the prompt (M_t 172.60, m_h 125.20, alpha_s 0.1180, M_W 80.3692), AVED's engine (`analysis/fastrun.py`, three-loop Standard Model running of dessert with the one-loop valley above m_rho) and AVED's inflation code with the same choices as th…
 - [C-0056](../claims/C-0056.md) · computation, computed · `analysis/gate/inflation_xi.py::model` and the outside `valley/inflation.py` take the valley quartic as a linear interpolation in ln mu between the 361 grid nodes and compute eta from second differences; the second derivative of a piecewise-linear function is…
 - [C-0057](../claims/C-0057.md) · computation, computed · (1) At the Jordan pivot of section 3.2 the closed form of the tilt 2/L - c0, L = ln(mu_piv/mu*), is 0.1754 to 0.1733 with c0 = 0.0204 and 0.1736 to 0.1715 with c0 = 0.0222, against the numerical beta_eff 0.1788 to 0.1767: 1.9 % and 2.9 % below it. (2) With AV…
+- [C-0058](../claims/C-0058.md) · theorem, derived · Under assumptions (A) single valley, (B) smooth beta functions, (C) a non-degenerate tangency and (D) a fixed minimising face, stated in `proofs/C-0058.md`: (i) the valley quartic f = m g, with m the quantity FOUNDATION sets to zero and g smooth and positive…
 
 ## Open questions
 
@@ -95,7 +96,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0013](../iterations/I-0013.md) · running · Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? · on Q-0010
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -106,7 +107,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.12.0 (2026-12-09)**
+**0.13.0 (2026-12-09)**
 
-- [for] Iteration I-0012 (Q-0002): the numbers computed outside for the H-001 prompt (V2: delta0** and mu* at three m_rho; n_s, r and beta_eff along xi at m_rho 1e6) reproduce in AVED's own model to every digit printed, all gates passed (C-0055). AVED's central inputs move them by at most 0.0001 in n_s and 2 % in r; 2/L - c0 is 2 to 3 % below the numerical tilt (C-0057).
-- [neutral] Found on the way: the linear interpolation of the quartic between grid nodes, shared by the outside code and AVED's gate inflation code, gives an isolated spike in n_s (1.0133 for 0.9802 at one point); a smooth quartic removes it (C-0056). No sealed number uses that code.
+- [for] Iteration I-0013 (Q-0010): the 2 of the tilt 2/L - c0 is the order of a non-degenerate zero, and to first order in L the resident reaches n_s and r only through mu* and c0, under four stated assumptions (C-0058, with a proof); the general condition V3 contains V1 and V2 (checked on 2000 random matrices). The conjecture of the formulation now rests on one unproved assumption: that the inflaton follows the valley (T-0007).

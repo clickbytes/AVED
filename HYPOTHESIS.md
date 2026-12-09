@@ -67,7 +67,7 @@ D-0002, fixed before any computation: for each axion mass, the λ_Hσ predicted 
 5. Q-0010: what the scalar is. Q-0002, Q-0007: the numbers of the master prompt against the sources.
 6. T-0013 (one-loop matching), T-0014 (refit with the two-loop portal, source records), T-0007 (the valley in two fields: checks the single-field approximation, not the share).
 7. The outside numbers of the H-001 prompt: sections 3.1 and 3.2 reproduced (C-0055); 3.3 to 3.5 and a node artifact of the old inflation code to re-scan (T-0024, T-0025).
-8. T-0022 (the conjecture and its proof), T-0024 (the outside numbers and the two predecessors, which stand between the thesis and a claim of novelty), T-0021 (notation).
+8. The conjecture is a theorem under four stated assumptions, to first order in L (C-0058); its assumption that the inflaton follows the valley is T-0007. T-0022 (the triplet), T-0024 (the outside numbers and the two predecessors, which stand between the thesis and a claim of novelty), T-0021 (notation).
 
 What is and is not new is recorded in D-0005: the mathematics of the chain is published; V2 on the valley and what it fixes are this project's.
 
