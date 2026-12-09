@@ -83,3 +83,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0015](questions/Q-0015.md) · Does V2 bound the Yukawa couplings of the right-handed neutrinos, and is the bound compatible with leptogenesis in SMASH? · answered by C-0046, C-0047, C-0048
 - [Q-0016](questions/Q-0016.md) · Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do? · answered by C-0049
 - [Q-0017](questions/Q-0017.md) · Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? · answered by C-0050
+- [Q-0018](questions/Q-0018.md) · Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)? · answered by C-0051

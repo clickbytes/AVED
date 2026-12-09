@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.10.0 (2026-12-09)
+
+- [against] Iteration I-0010 (Q-0018): the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's is not a difference of definition. The one-loop lambda_eff = 0 moves the scale up by 0.79 decades and leaves 0.85; C-0011 stands and the gap lies in SMASH's running or matching (C-0051). It entered from a parallel branch and was renumbered from I-0009, Q-0017, C-0050, which had been taken.
+- [neutral] D-0008: the state at the close of the first series, in one record: results, what was overturned, what stays open, what waits for the author. No new computation.
 ## 0.9.0 (2026-12-09)
 
 - [for] Iteration I-0009: when alpha_s or the KSVZ quark change the running, n_s and r at the Jordan scale follow mu* alone, and the forward model holds on those profiles (C-0050). This accounts for the failed prediction of 0.8: the quark lowers mu* where a larger alpha_s raises it.

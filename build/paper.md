@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.9.0** · a research programme, not peer reviewed
+**Version 0.10.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -25,6 +25,7 @@ Paweł Potępa
 | [D-0005](../decisions/D-0005.md) | What in the chain from V2 to (n_s, r) is published and what is this project's | 2026-12-09 |
 | [D-0006](../decisions/D-0006.md) | The predictions of the V2 valley for n_s and r are sealed as of December 2026, with what would refute them | 2026-12-09 |
 | [D-0007](../decisions/D-0007.md) | The second falsifier of the seal of December 2026 (n_s above 0.986) holds only for small neutrino Yukawas; an addendum states the corrected one | 2026-12-09 |
+| [D-0008](../decisions/D-0008.md) | State at the close of the programme's first series (versions 0.1 to 0.10): what is a result, what was overturned, what stays open | 2026-12-09 |
 
 ## 2. Claims and their evidence
 
@@ -82,6 +83,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0048](../claims/C-0048.md) | V2 allows a lightest right-handed neutrino of at most 0.4 to 3.1 x 10^8 GeV for a hierarchical spectrum inside the axion window, below the 5 x 10^8 GeV of vanilla leptogenesis; a ratio M_2/M_1 of 1.2 to 2.4 is enough by SMASH's own estimate | computation | computed | unknown | found in part |
 | [C-0049](../claims/C-0049.md) | With the KSVZ quark in the engine's running above its mass, the V2 jump falls by 0.0001 to 0.006 and r at the Jordan scale by 1.4 % to 4.3 %, a quarter or less of the change from one standard error of alpha_s; the Einstein scale does not move | computation | computed | unknown | not compared |
 | [C-0050](../claims/C-0050.md) | When alpha_s or the KSVZ quark change the running, n_s and r at the Jordan scale follow mu* alone; along the neutrino Yukawas the constant of the tilt falls and changes sign, and the forward model's two numbers no longer give the sky | computation | computed | unknown | not compared |
+| [C-0051](../claims/C-0051.md) | The 1.6-decade gap between the dessert engine's Standard Model instability scale (1.5e11 GeV) and SMASH's 6.5e12 GeV is not a difference of definition: both use lambda = 0, and the lambda_eff = 0 scale closes only 0.79 decades | computation | computed | unknown | found in part |
 
 ## 3. What is open
 

@@ -15,17 +15,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.9.0**, released 2026-12-09.
+**Version 0.10.0**, released 2026-12-09.
 
 ## What is happening now
 
-- Last closed iteration: [I-0009](iterations/I-0009.md) Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves?
-  - Question: [Q-0017](questions/Q-0017.md) Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves?
-  - Decision: The hypothesis is unchanged; no prediction and no falsifier changes.
-  - Direction of its changes: neutral
+- Last closed iteration: [I-0010](iterations/I-0010.md) The instability scale at SMASH's inputs: lambda = 0 against lambda_eff = 0
+  - Question: [Q-0018](questions/Q-0018.md) Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)?
+  - Decision: C-0051 recorded; Q-0018 answered (no).
+  - Direction of its changes: against
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
-  - To be worked on the branch `version/0.10`
+  - To be worked on the branch `version/0.11`
 
 ## What has been overturned
 
@@ -37,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-45 claims stand: 6 assumed, 1 reproduced, 36 computed, 2 derived.
+46 claims stand: 6 assumed, 1 reproduced, 37 computed, 2 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -84,6 +84,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0048](claims/C-0048.md) · computation, computed · From the definitions with v_sigma = f_A (M_i = Y_ii f_A/sqrt 2, lambda_sigma = m_rho^2/(2 f_A^2)): sum M_i^4 = 2 pi^2 y4 m_rho^2 f_A^2.
 - [C-0049](claims/C-0049.md) · computation, computed · With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the…
 - [C-0050](claims/C-0050.md) · computation, computed · The forward model of C-0034 (the sky from mu* and the constant c0 of the tilt d ln f/dL = 2/L - c0) evaluated on profiles rebuilt from the recorded solutions of I-0007 and I-0008, Jordan scale, xi = 0.1 and 1.
+- [C-0051](claims/C-0051.md) · computation, computed · SMASH (1610.01639 section 5, figure 5) defines its instability scale as the scale where the Standard Model quartic crosses zero, from the tree-level potential with two-loop running: the definition the engine uses in C-0011.
 
 ## What is open, and who has to move it
 
@@ -97,13 +98,13 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.10.0 | 2026-12-09 | [I-0010](iterations/I-0010.md) | Q-0018 Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)? | C-0051 recorded; Q-0018 answered (no). | no | against | [v0.10.0](https://github.com/clickbytes/AVED/tree/v0.10.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-09 | [I-0009](iterations/I-0009.md) | Q-0017 Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? | The hypothesis is unchanged; no prediction and no falsifier changes. | no | neutral | [v0.9.0](https://github.com/clickbytes/AVED/tree/v0.9.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.9.0) |
 | 0.8.0 | 2026-12-09 | [I-0008](iterations/I-0008.md) | Q-0016 Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do? | The hypothesis is unchanged. | no | neutral | [v0.8.0](https://github.com/clickbytes/AVED/tree/v0.8.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.8.0) |
 | 0.7.0 | 2026-12-09 | [I-0007](iterations/I-0007.md) | Q-0015 Does V2 bound the Yukawa couplings of the right-handed neutrinos, and is the bound compatible with leptogenesis in SMASH? | The hypothesis is unchanged. | no | against | [v0.7.0](https://github.com/clickbytes/AVED/tree/v0.7.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.7.0) |
 | 0.6.0 | 2026-12-09 | [I-0006](iterations/I-0006.md) | Q-0005 Which future measurement decides which part of the map, and against what sealed prediction? | The hypothesis is unchanged. | no | against | [v0.6.0](https://github.com/clickbytes/AVED/tree/v0.6.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.6.0) |
-| 0.5.0 | 2026-12-09 | [I-0005](iterations/I-0005.md) | Q-0014 Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there? | The hypothesis is unchanged. | no | against | [v0.5.0](https://github.com/clickbytes/AVED/tree/v0.5.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.5.0) |
 
-The 5 newest of 9. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 10. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
