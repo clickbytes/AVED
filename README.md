@@ -15,16 +15,15 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.3.0**, in progress, draft: this is not a release. The last released version is 0.2.0, on 2026-12-09.
+**Version 0.3.0**, released 2026-12-09.
 
 ## What is happening now
 
-- Last closed iteration: [I-0002](iterations/I-0002.md) Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?
-  - Question: [Q-0009](questions/Q-0009.md) Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?
-  - Decision: The map of 0.3 is built on prescription II as the row that is safe from the grid and from trans-Planckian running, with prescription I kept as a second row marked "couplings read above M̄_P" (Q-0012).
-  - Direction of its changes: against
-- Under way: [I-0003](iterations/I-0003.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? · running · on the branch `version/0.3`
-- Recommended next: [Q-0008](questions/Q-0008.md) Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?
+- Last closed iteration: [I-0003](iterations/I-0003.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
+  - Question: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
+  - Decision: The hypothesis is unchanged (no decision with `formulation: changed`).
+  - Direction of its changes: for
+- Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
   - To be worked on the branch `version/0.4`
 
@@ -76,6 +75,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.3.0 | 2026-12-09 | [I-0003](iterations/I-0003.md) | Q-0012 Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | The hypothesis is unchanged (no decision with `formulation: changed`). | no | for | [v0.3.0](https://github.com/clickbytes/AVED/tree/v0.3.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.3.0) |
 | 0.2.0 | 2026-12-09 | [I-0002](iterations/I-0002.md) | Q-0009 Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? | The map of 0.3 is built on prescription II as the row that is safe from the grid and from trans-Planckian running, with prescription I kept as a second row marked "couplings read above M̄_P" (Q-0012). | no | against | [v0.2.0](https://github.com/clickbytes/AVED/tree/v0.2.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-09 | [I-0001](iterations/I-0001.md) | Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints. | yes | against | [v0.1.0](https://github.com/clickbytes/AVED/tree/v0.1.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.1.0) |
 

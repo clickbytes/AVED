@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 28: 6 assumed, 1 reproduced, 18 computed, 2 derived, 1 withdrawn |
 | Questions | 9 open or proposed, of 12 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 3: 1 running, 2 closed |
+| Iterations | 3: 3 closed |
 | Sources | 22: 3 fulltext, 2 abstract, 6 extract, 11 not read |
 | Open tasks | 12, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 9 against, 5 for, 11 neutral |
@@ -66,7 +66,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0003](../iterations/I-0003.md) · running · Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? · on Q-0012
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -77,13 +77,15 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.2.0 (2026-12-09)**
+**0.3.0 (2026-12-09)**
 
-- [against] Gate A4 failed: the two-loop running of the portal, neglected so far, raises the V2 threshold by 2.8 to 3.6 % and lowers log10 mu* by 0.09 to 0.11 (C-0016); the prediction that it would pass was wrong. The constants of C-0014 are good to about 5 % until the refit (T-0014) and the one-loop matching (T-0013; gate A3 not run).
-- [against] Gate K: at one corner of the input uncertainties the prescription-I fixed points of the default grid were an artefact of the grid end; corrected there, r is 0.041 to 0.056 (C-0015).
-- [for] Gate K: the prescription-II numbers do not depend on the grid at all, and the prescription-I numbers at the central inputs are not grid artefacts (C-0015); Q-0009 answered, its remainder is Q-0012. Gate A1: the mixing angle of C-0013 confirmed by diagonalisation. Gate A2: the slopes of the threshold in M_t, M_h, alpha_s confirmed within 3 % at sourced inputs; the touching scale spreads over 1.45 decades (C-0017).
-- [neutral] The 1.6 decades between the engine's Lambda_I and SMASH's are a shift of the top Yukawa by 0.43 %, or 0.69 GeV of top mass, the size of a matching-order difference (C-0018); C-0011 stays a discrepancy.
-- [neutral] Iteration 0.2 opened on Q-0009 with the prediction written first (I-0002) and the work split among agents (T-0010); facts files from the SMASH source and from the literature (`analysis/facts/`); the plan of the gates frozen before any run (`analysis/v02/PLAN.md`): A1, K, A2, A4, G1', and A3 not run for want of a sourced one-loop matching formula.
-- [against] A handoff report of another assistant integrated as a secondary source (`reviews/`): it opens the question whether the portal of the fixed points is too small for the threshold to act (Q-0011), names a published V1-type alternative with Higgs-direction inflation that was not examined (T-0011, for the author), and reports that one KSVZ quark does not unify the gauge couplings at one loop (not recorded as a claim here). Its checks of C-0013 and of the slopes of C-0014 agree with the records; the missing S0 files arrived with it (T-0003 done).
-- [neutral] Closure formulas: under V2, lam_Hsigma = -sqrt(delta/2) m_rho/f_A and the scalar-Higgs mixing is sqrt(2 delta) v/m_rho (C-0013, derived); in the engine delta0** = 0.0696 + 0.0110 log10(m_rho/1e6 GeV), with slopes in M_t, M_h, alpha_s, and log10 mu* = 15.38 - 0.54 log10(m_rho/1e6 GeV) (C-0014, exploratory fit).
-- [against] Exploratory scan: prescription I (mu = phi) reads the running at 24-31 M_P, at the end of the RG grid; its n_s and r jump with the inputs (Q-0009). V2 does not single out the Peccei-Quinn field: any heavy singlet with this portal meets it (Q-0010). An earlier mixing angle was too small by a factor 2.
+- [for] The portal is large enough for the threshold to act, in the sense of Ballesteros and Tamarit: the scale that grows as the portal vanishes is 12 to 50 times under the instability scale at the V2 fixed points, and the portal is 140 to 2600 times above the value at which it would fail (C-0028; conditional on the definition of the scale, whose symbols were lost in the text read: S-0022, T-0012). Q-0011 working answer: large enough.
+- [neutral] The log-slope of the V2 valley quartic at the inflationary scales (0.17 to 0.22 per e-fold) is 5 to 7 times the largest loop slope plotted in the published work that raises n_s towards ACT with a running quartic (arXiv:2504.06002, delta up to 3 %): the effect is known, the determined large running is what V2 adds (C-0027, S-0020).
+- [neutral] SMASH's own inflation analysis is tree-level with a constant quartic (l. 755): its prediction is what prescription II gives here; the running of prescription I is an extension that SMASH leaves to "a more detailed analysis", and V2 forces the model into the regime where that analysis is not optional: the valley quartic is a 96 to 98 % cancellation at the inflationary scales (C-0025). Q-0012 corrected: the earlier note that SMASH uses prescription I was too strong.
+- [neutral] The general effect (one-loop running of the quartic raising n_s towards ACT) is published (arXiv:2504.06002, S-0020, abstract level); what V2 would add is the fixed shape and the one-number prediction (T-0016 to confirm).
+- [for] With the bound r < 0.032 and the n_s of ACT with DESI, prescription I with V2 leaves xi between 0.04 and 0.15 and r between 0.026 and 0.031; prescription II is 3.3 sigma below ACT with DESI DR2 at every xi (C-0026).
+- [against] A defect in the inherited inflation code: the end of inflation is spurious when the valley quartic touches zero at small fields, which affected one corner of C-0015 (n_s by 0.003, r by up to 20 %); erratum in C-0015, centre and the other corners unaffected (C-0020).
+- [for] Under prescription I with V2 saturated the three inputs enter through one number and the prediction is r = 0.027 +- 0.005 and n_s = 0.978 +- 0.001, which a measurement of r below 0.02 would refute (1 % of 2000 draws) and the bound r < 0.032 already cuts 14 % of (C-0023). The failure of gate A4 is harmless for these (C-0024).
+- [against] Under prescription II the CMB cannot see V2 at all: n_s and r are those of plain non-minimal quartic inflation for every input, portal and f_A (C-0022). The axion mass does not predict n_s or r under either prescription; xi does.
+- [neutral] N from SMASH's own expression is 56.1 to 57.1, not 55 (+0.0007 to +0.0012 in n_s); a smooth quartic adds 0.001 to 0.002 under prescription I (C-0021).
+- [neutral] V2 on/off: under prescription II n_s and r do not depend on the portal at all (V2 fixes only m_rho there); under prescription I they do, steeply, and the V2 value is the edge of the allowed family where n_s and r are largest (C-0019). The plan of the test had the sign of the allowed side wrong and was amended (below the V2 threshold there is no inflation). SMASH's own scale is the field value up to 30 M_P (prescription I, unargued: Q-0012); its expression for N points to 56 to 56.6, not 55 (T-0015).

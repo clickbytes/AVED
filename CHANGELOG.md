@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.3.0 (2026-12-09)
+
 - [for] The portal is large enough for the threshold to act, in the sense of Ballesteros and Tamarit: the scale that grows as the portal vanishes is 12 to 50 times under the instability scale at the V2 fixed points, and the portal is 140 to 2600 times above the value at which it would fail (C-0028; conditional on the definition of the scale, whose symbols were lost in the text read: S-0022, T-0012). Q-0011 working answer: large enough.
 - [neutral] The log-slope of the V2 valley quartic at the inflationary scales (0.17 to 0.22 per e-fold) is 5 to 7 times the largest loop slope plotted in the published work that raises n_s towards ACT with a running quartic (arXiv:2504.06002, delta up to 3 %): the effect is known, the determined large running is what V2 adds (C-0027, S-0020).
 - [neutral] SMASH's own inflation analysis is tree-level with a constant quartic (l. 755): its prediction is what prescription II gives here; the running of prescription I is an extension that SMASH leaves to "a more detailed analysis", and V2 forces the model into the regime where that analysis is not optional: the valley quartic is a 96 to 98 % cancellation at the inflationary scales (C-0025). Q-0012 corrected: the earlier note that SMASH uses prescription I was too strong.
