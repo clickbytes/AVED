@@ -44,7 +44,11 @@ def model_alpha(xi, lamfun, alpha):
     if len(s) == 0:
         return None
     k = cand[s[0]]
-    return dict(n_s=float(1 - 6 * eps[k] + 2 * eta[k]), r=float(16 * eps[k]), lam0=float(A_s * 24 * math.pi ** 2 * M ** 4 * eps[k] / U[k]), phi=float(phi[k] / M))
+    ns = 1 - 6 * eps + 2 * eta
+    up, dn = int(np.argmin(np.abs(N - (N[k] + 2)))), int(np.argmin(np.abs(N - (N[k] - 2))))
+    run = -(ns[up] - ns[dn]) / (N[up] - N[dn])                 # dn_s/dln k, as a difference over four e-folds around the pivot
+    tilt = float(np.gradient(np.log(f), np.log(phi))[k])       # s = dln(quartic)/dln(phi) at the pivot
+    return dict(run=float(run), s=tilt, N=float(N[k]), n_s=float(1 - 6 * eps[k] + 2 * eta[k]), r=float(16 * eps[k]), lam0=float(A_s * 24 * math.pi ** 2 * M ** 4 * eps[k] / U[k]), phi=float(phi[k] / M))
 
 
 def point(args):

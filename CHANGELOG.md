@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [for] Whatever the scale between the Einstein and the Jordan one, the V2 valley fills a wedge of the (n_s, r) plane: at the n_s of ACT it needs r above 0.007, and nothing lies above n_s = 0.986 or r = 0.034. A falsifier that does not wait for Q-0012 (C-0031).
+- [against] The running of the spectral index is the plateau value (-0.0004 to -0.0006) at every scale and cannot serve as the third observable; n_s and r fix (scale, xi) and test nothing by themselves (C-0031).
+
 - [neutral] In the interpolating scale mu = phi / Omega^alpha the n_s of ACT with lensing fixes a curve in (alpha, xi), not a point, and r along it runs from 0.027 to 0.008; the pure Einstein scale is 2.5 to 2.8 sigma low for every xi, the pure Jordan scale is more than 2 sigma high from xi = 0.2 (C-0030).
 
 - [against] The Planck test: with the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears (0 to 2 % survives; 15 to 18 % with the cut at 10 reduced Planck masses). Inflation ends at 2.3 to 2.5 reduced Planck masses, so the prediction r = 0.027, n_s = 0.978 is made entirely by running read above the Planck mass (C-0029). It does not refute it; it makes Q-0012 the whole question.

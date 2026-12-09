@@ -161,3 +161,15 @@ def test_alpha_family_ends_equal_the_two_scales():
     b = ef.fixed_point(_fast(), "II", 0.1, smooth=True)
     assert abs(jordan["n_s"] - a["n_s"]) < 5e-4 and abs(jordan["r"] / a["r"] - 1) < 0.02
     assert abs(einstein["n_s"] - b["n_s"]) < 5e-4 and abs(einstein["r"] / b["r"] - 1) < 0.02
+
+
+def test_family_edge_and_running_of_the_index():
+    sys.path.insert(0, str(ROOT / "analysis" / "explore"))
+    import alpha_scan as al
+    _, _, e = al.point((1.0, 1.0))
+    _, _, m = al.point((0.8, 1.0))
+    _, _, j = al.point((0.0, 0.0605))
+    assert abs(e["run"] / (-2 / e["N"] ** 2) - 1) < 0.10            # the plateau value of the running
+    assert abs(j["run"] - e["run"]) < 1e-4                          # the running does not tell the scales apart
+    assert 0.9735 < m["n_s"] < 0.9765 and 0.0065 < m["r"] < 0.0085  # the low edge in r at the n_s of ACT
+    assert 0.003 < e["r"] < 0.005 and j["s"] > 0.15 and m["s"] < 0.05

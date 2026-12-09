@@ -59,6 +59,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0028](../claims/C-0028.md) | At the V2 fixed points the scale of Ballesteros and Tamarit below which the threshold works is 12 to 50 times under the instability scale, and the portal is 140 to 2600 times above the value at which it would fail | computation | computed | unknown | found in part |
 | [C-0029](../claims/C-0029.md) | With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck masses | computation | computed | unknown | found in part |
 | [C-0030](../claims/C-0030.md) | In the family mu = phi / Omega^alpha the n_s of the data fixes only a line in (alpha, xi), the r bound removes nothing, and the pure Einstein scale is 2.5 to 2.8 sigma below the ACT and SPT sets for every xi | computation | computed | unknown | not compared |
+| [C-0031](../claims/C-0031.md) | The V2 valley fills a wedge of the (n_s, r) plane whatever the scale: at the n_s of ACT it needs r above 0.007 and a tilt of the quartic above 0.04, and the running of n_s cannot tell the scales apart | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
