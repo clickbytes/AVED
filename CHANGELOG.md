@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.14.0 (2026-12-09)
+
 - [neutral] Iteration I-0014 (Q-0005): the running of the spectral index across the wedge is -0.00064 to -0.00037, the two readings differ by at most 0.00024, and ACT DR6 is 1.3 sigma above every point (C-0059). The running tests the whole chain and does not decide between the readings; r remains the decider. Second addendum to the seal: `sealed/ADDENDUM-2026-12-b.md`.
 ## 0.13.0 (2026-12-09)
 

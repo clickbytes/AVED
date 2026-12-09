@@ -36,7 +36,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.14.0**, in progress, draft: this is not a release. The last released version is 0.13.0, on 2026-12-09.
+**Version 0.14.0**, released 2026-12-09.
 
 ## What is happening now
 
@@ -128,13 +128,13 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.14.0 | 2026-12-09 | [I-0014](iterations/I-0014.md) | Q-0005 Which future measurement decides which part of the map, and against what sealed prediction? | Q-0005 gets one more row: the running is a test of the whole chain, not a decider between its readings; r remains the decider (C-0054). | no | neutral | [v0.14.0](https://github.com/clickbytes/AVED/tree/v0.14.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.14.0) |
 | 0.13.0 | 2026-12-09 | [I-0013](iterations/I-0013.md) | Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | The conjecture of the formulation is reduced to its assumptions: under (A) to (D) of C-0058 it is a theorem to first order in L. | no | for | [v0.13.0](https://github.com/clickbytes/AVED/tree/v0.13.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.13.0) |
 | 0.12.0 | 2026-12-09 | [I-0012](iterations/I-0012.md) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ? | The outside numbers of sections 3.1 and 3.2 are adopted as reproduced (C-0055); sections 3.3 to 3.5 stay L1 (T-0024). | no | for | [v0.12.0](https://github.com/clickbytes/AVED/tree/v0.12.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.12.0) |
 | 0.11.0 | 2026-12-09 | [I-0011](iterations/I-0011.md) | Q-0019 Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each? | The hypothesis is unchanged; no prediction or falsifier of the project changes, and the seal (`sealed/PREDICTIONS-2026-12.md`) keeps its hash. | yes | neutral | [v0.11.0](https://github.com/clickbytes/AVED/tree/v0.11.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-09 | [I-0010](iterations/I-0010.md) | Q-0018 Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)? | C-0051 recorded; Q-0018 answered (no). | no | against | [v0.10.0](https://github.com/clickbytes/AVED/tree/v0.10.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.10.0) |
-| 0.9.0 | 2026-12-09 | [I-0009](iterations/I-0009.md) | Q-0017 Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? | The hypothesis is unchanged; no prediction and no falsifier changes. | no | neutral | [v0.9.0](https://github.com/clickbytes/AVED/tree/v0.9.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.9.0) |
 
-The 5 newest of 13. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 14. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

@@ -7,9 +7,10 @@ The seal is the SHA-256 below together with the commit that added the file. On 2
 | --- | --- | --- | --- | --- |
 | PREDICTIONS-2026-12.md | 2026-12-09 | 15be2049beb5f26ecafc28f7c89803836dad608d | 98560bd870c464f6ff47fd0d0123dbdcb1ff3c18f9bdcca5d25fd811fde68ad6 | `analysis/v06/seal.py` (I-0006) |
 | ADDENDUM-2026-12.md | 2026-12-09 | 6168b07d518950d298683feb2f6ae01393c3aa8b | e4cc4f7838a8b513474c7e27395870d1b03ce6bdd6eee0ce6ff9c6ed755fd554 | `analysis/v07/addendum.py` (I-0007) |
+| ADDENDUM-2026-12-b.md | 2026-12-09 | 55acea01096d4b8033925e0c2539c9cf3c67942e | 4373ab5dcb1dac1d45251e17268e2d48e1c169cf8b28bcfc30d105f16135a978 | `analysis/v14/addendum.py` (I-0014) |
 
 `tests/test_v06_seal.py` checks that the file still has this hash and that the generator still writes the same bytes from the same result files.
-`tests/test_v07_yukawa.py` does the same for the addendum.
+`tests/test_v07_yukawa.py` does the same for the addendum, and `tests/test_v14_running.py` for the second addendum.
 
 ## Known after sealing
 
