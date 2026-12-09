@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.10.0** · a research programme, not peer reviewed
+**Version 0.11.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -26,6 +26,7 @@ Paweł Potępa
 | [D-0006](../decisions/D-0006.md) | The predictions of the V2 valley for n_s and r are sealed as of December 2026, with what would refute them | 2026-12-09 |
 | [D-0007](../decisions/D-0007.md) | The second falsifier of the seal of December 2026 (n_s above 0.986) holds only for small neutrino Yukawas; an addendum states the corrected one | 2026-12-09 |
 | [D-0008](../decisions/D-0008.md) | State at the close of the programme's first series (versions 0.1 to 0.10): what is a result, what was overturned, what stays open | 2026-12-09 |
+| [D-0010](../decisions/D-0010.md) | H-001 v1 One tangency point is the formulation of AVED; the V2 three-meters draft is its operational programme | 2026-12-09 |
 
 ## 2. Claims and their evidence
 
@@ -84,6 +85,9 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0049](../claims/C-0049.md) | With the KSVZ quark in the engine's running above its mass, the V2 jump falls by 0.0001 to 0.006 and r at the Jordan scale by 1.4 % to 4.3 %, a quarter or less of the change from one standard error of alpha_s; the Einstein scale does not move | computation | computed | unknown | not compared |
 | [C-0050](../claims/C-0050.md) | When alpha_s or the KSVZ quark change the running, n_s and r at the Jordan scale follow mu* alone; along the neutrino Yukawas the constant of the tilt falls and changes sign, and the forward model's two numbers no longer give the sky | computation | computed | unknown | not compared |
 | [C-0051](../claims/C-0051.md) | The 1.6-decade gap between the dessert engine's Standard Model instability scale (1.5e11 GeV) and SMASH's 6.5e12 GeV is not a difference of definition: both use lambda = 0, and the lambda_eff = 0 scale closes only 0.79 decades | computation | computed | unknown | found in part |
+| [C-0052](../claims/C-0052.md) | In the V2 chain the Jordan branch (alpha = 0) gives n_s 0.9702 to 0.9855 and r 0.0256 to 0.0345 and the Einstein branch (alpha = 1) gives n_s 0.9644 to 0.9653 and r 0.0040 to 0.0209, and the spread of c0 (0.0204 read, 0.0222 derived) moves n_s by at most 0.0002 and r only at the Jordan end, by -0.5 % to -3.0 % | computation | computed | unknown | not compared |
+| [C-0053](../claims/C-0053.md) | Against seven data sets read in the papers the Einstein branch is 0 to 1.5 sigma from the CMB without BAO and 2.9 to 3.4 sigma in n_s from every set with DESI, while the Jordan branch is at most 1.2 sigma from all of them; in the joint reading with the BICEP/Keck bound the Einstein branch is beyond Delta chi-squared = 4 of the Jordan branch for every set with DESI and for none without it, except that Planck PR3 alone puts the Jordan branch beyond | computation | computed | unknown | found in part |
+| [C-0054](../claims/C-0054.md) | The kill lines of the two frame branches: the Einstein branch dies in n_s above 0.9653 + k sigma (0.9728 at k = 3 and sigma = 0.0025), which only data with DESI cross; the Jordan branch cannot be killed by an n_s below 0.9612 to 0.9627 and dies in r only if the 95 % limit falls below 0.0256; the present limit r < 0.036 kills neither | computation | computed | unknown | found in part |
 
 ## 3. What is open
 
@@ -91,7 +95,6 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0002](../questions/Q-0002.md) | Do the sources confirm every number the master prompt states, and where do they differ? | open | data | Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (… |
 | [Q-0004](../questions/Q-0004.md) | Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not? | proposed | data | A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002. |
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
@@ -99,3 +102,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
+| [Q-0020](../questions/Q-0020.md) | Is the share alpha of the running that the inflaton feels a physical parameter (a different action) or a leak of convention (the same action with another prescription for the field-dependent cutoff or the renormalisation scale)? | proposed | author | A reading of the literature on the quantum (in)equivalence of the Jordan and Einstein frames, stating for each observable whether it is invariant, and a statement of which prescription of the field-dependent scale each… |

@@ -40,12 +40,12 @@ def test_share_of_refusals_is_recorded():
 
 
 def test_old_scale_labels_are_qualified_everywhere():
-    """Package A: a file that says "prescription I/II" also names the Jordan scale, except generated files, frozen plans and outputs, and reviews."""
+    """Package A: a file that says "prescription I/II" also names the Jordan scale, except generated files, frozen plans and outputs, reviews, and outside code kept unchanged (analysis/outside)."""
     import re
     import subprocess
     files = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.split()
     pat = re.compile(r"prescription (I|II)\b|prescriptions I and II", re.I)
-    skip = ("related/", "external/", "reviews/", "build/", "tests/golden")
+    skip = ("related/", "external/", "reviews/", "analysis/outside/", "build/", "tests/golden")
     frozen = {"analysis/v02/PLAN.md", "analysis/v02/output.txt", "analysis/v03/PLAN_onoff.md"}
     gen = {"README.md", "OPEN_QUESTIONS.md", "TODO.md", "VERSIONS.md", "claims/README.md"}
     bad = []

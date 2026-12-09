@@ -6,9 +6,9 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Needs a decision
 
-- [T-0001](tasks/T-0001.md) · Write the first formulation of the hypothesis and choose the question of the first iteration · needs author · raised in 0.1.0
 - [T-0009](tasks/T-0009.md) · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) · needs author · raised in 0.1.0
 - [T-0011](tasks/T-0011.md) · Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository · needs data · raised in 0.2.0
+- [T-0024](tasks/T-0024.md) · The parts of the H-001 prompt that need its full text: reproducing its outside numbers (L1), the place of pi in c0, the axion window with pi^2/3, the register of worlds, the notes for the other projects · needs data · raised in 0.11.0
 
 ## Work the project can do unaided
 
@@ -16,6 +16,9 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0007](tasks/T-0007.md) · S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008) · needs data · raised in 0.1.0
 - [T-0013](tasks/T-0013.md) · Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run) · needs data · raised in 0.2.0
 - [T-0014](tasks/T-0014.md) · After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 · needs data · raised in 0.2.0
+- [T-0021](tasks/T-0021.md) · The three name collisions of the H-001 summary (L, mu*, alpha): find where this repository uses each symbol for two things, and fix the notation once · needs data · raised in 0.11.0
+- [T-0022](tasks/T-0022.md) · Is the 2 of 2/L universal? A proof record for the tangency argument, and the triplet (V3) as a test: the code for it is not in this repository · needs data · raised in 0.11.0
+- [T-0023](tasks/T-0023.md) · The running of the spectral index across the wedge as an addendum to the seal: the numbers are in the numerical model, they are not in the seal · needs data · raised in 0.11.0
 
 ## Work that needs someone or something outside
 
@@ -27,4 +30,4 @@ Nothing.
 
 ## Closed
 
-12 done.
+13 done.

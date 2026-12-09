@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.10.0** · a research programme, not peer reviewed
+**Version 0.11.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 51: 6 assumed, 1 reproduced, 37 computed, 2 derived, 3 refuted, 2 withdrawn |
-| Questions | 8 open or proposed, of 18 |
-| Decisions | 8 in force, 0 superseded |
-| Iterations | 10: 10 closed |
-| Sources | 30: 5 fulltext, 4 abstract, 11 extract, 10 not read |
-| Open tasks | 8, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 24 against, 15 for, 24 neutral |
+| Claims | 54: 6 assumed, 1 reproduced, 40 computed, 2 derived, 3 refuted, 2 withdrawn |
+| Questions | 8 open or proposed, of 20 |
+| Decisions | 9 in force, 1 superseded |
+| Iterations | 11: 11 closed |
+| Sources | 31: 5 fulltext, 5 abstract, 12 extract, 9 not read |
+| Open tasks | 11, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 24 against, 15 for, 30 neutral |
 
 ## What has been overturned
 
@@ -23,6 +23,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0029](../claims/C-0029.md) · refuted · With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck masses
 - [C-0032](../claims/C-0032.md) · refuted · At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it
 - [C-0045](../claims/C-0045.md) · refuted · The KSVZ quark in the running of the strong coupling shifts the Higgs quartic at 10^15 GeV by as much as 0.4 to 4.3 standard errors of alpha_s, for a quark mass of 10^10 to 10^6 GeV (one-loop estimate)
+- [D-0009](../decisions/D-0009.md) · superseded by D-0010 · The H-001 summary is recorded as the author's loose sketch v0 for T-0001 and Q-0001, and as nothing more: not adopted, not approved, not the formulation
 
 ## What stands
 
@@ -72,12 +73,14 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0049](../claims/C-0049.md) · computation, computed · With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the numerical model othe…
 - [C-0050](../claims/C-0050.md) · computation, computed · The forward model of C-0034 (the sky from mu* and the constant c0 of the tilt d ln f/dL = 2/L - c0) evaluated on profiles rebuilt from the recorded solutions of I-0007 and I-0008, Jordan scale, xi = 0.1 and 1. (1) With alpha_s moved by one standard error eith…
 - [C-0051](../claims/C-0051.md) · computation, computed · SMASH (1610.01639 section 5, figure 5) defines its instability scale as the scale where the Standard Model quartic crosses zero, from the tree-level potential with two-loop running: the definition the engine uses in C-0011. With the engine (three loops, Butta…
+- [C-0052](../claims/C-0052.md) · computation, computed · With the forward model unchanged (`analysis/explore/forward.py`, tested in C-0034), central inputs M_t = 172.60, M_h = 125.13, alpha_s = 0.1180, f_A = 7 x 10^10 GeV, the constant in N corrected by -0.5255 (g = 124.5, as in the seal), xi on the seal's eleven v…
+- [C-0053](../claims/C-0053.md) · computation, computed · Data sets as printed (n_s, 1-sigma): Planck PR3 0.9649 +- 0.0044 (arXiv:2512.05108, Table 3); P-ACT 0.9709 +- 0.0038 and P-ACT-LB (DESI DR1) 0.974 +- 0.003 (arXiv:2503.14452, sections VIII and I); P-ACT-LB2 (DESI DR2) 0.9752 +- 0.0030 (arXiv:2503.14454, text…
+- [C-0054](../claims/C-0054.md) · computation, computed · Kill lines, with the ranges of C-0052 (union over both c0). In n_s: the Einstein branch is killed by a measured n_s above 0.9653 + k sigma: 0.9703 (k = 2) and 0.9728 (k = 3) at sigma = 0.0025, 0.9713 and 0.9743 at sigma = 0.0030. The Jordan branch is killed b…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0002](../questions/Q-0002.md) | Do the sources confirm every number the master prompt states, and where do they differ? | open | data | Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (… |
 | [Q-0004](../questions/Q-0004.md) | Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not? | proposed | data | A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002. |
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
@@ -85,6 +88,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
+| [Q-0020](../questions/Q-0020.md) | Is the share alpha of the running that the inflaton feels a physical parameter (a different action) or a leak of convention (the same action with another prescription for the field-dependent cutoff or the renormalisation scale)? | proposed | author | A reading of the literature on the quantum (in)equivalence of the Jordan and Einstein frames, stating for each observable whether it is invariant, and a statement of which prescription of the field-dependent scale each… |
 
 ## Iterations under way
 
@@ -92,14 +96,18 @@ None.
 
 ## What waits for a decision or for someone outside
 
-- [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
 - [T-0002](../tasks/T-0002.md) · blocked · needs person · Track the boilerplate issue on the failing first release run (research-boilerplate#6)
 - [T-0009](../tasks/T-0009.md) · decide · needs author · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II)
 - [T-0011](../tasks/T-0011.md) · decide · needs data · Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository
+- [T-0024](../tasks/T-0024.md) · decide · needs data · The parts of the H-001 prompt that need its full text: reproducing its outside numbers (L1), the place of pi in c0, the axion window with pi^2/3, the register of worlds, the notes for the other projects
 
 ## Latest released changes
 
-**0.10.0 (2026-12-09)**
+**0.11.0 (2026-12-09)**
 
-- [against] Iteration I-0010 (Q-0018): the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's is not a difference of definition. The one-loop lambda_eff = 0 moves the scale up by 0.79 decades and leaves 0.85; C-0011 stands and the gap lies in SMASH's running or matching (C-0051). It entered from a parallel branch and was renumbered from I-0009, Q-0017, C-0050, which had been taken.
-- [neutral] D-0008: the state at the close of the first series, in one record: results, what was overturned, what stays open, what waits for the author. No new computation.
+- [neutral] The author adopted H-001 v1, "One tangency point", as the formulation of the hypothesis (D-0010, formulation changed; Q-0001 answered, T-0001 done): a thesis, four assumptions that are assumptions and not claims, a conjecture (T-0022), what decides and a list of falsifiers. The V2 three-meters draft stays as the operational programme. Novelty is not claimed until Gildener-Weinberg and Froggatt-Nielsen are read.
+- [neutral] The full prompt that T-0024 waited for is saved, with its outside code under `analysis/outside/`, untrusted; its outside numbers stay L1 until reproduced. Two data values in exploratory scripts and records (P-ACT-LB 0.9743 +- 0.0034, SPT+DESI 0.9726 +- 0.0028) are not printed in the papers: erratum notes added.
+- [neutral] Integration of a summary of a prompt by another assistant, with hypothesis H-001 "The edge has one shape" (five parts): saved whole, kept as the author's loose sketch v0 and not adopted; the formulation is unchanged and Q-0001 stays open (D-0009). Opened: the notation (T-0021), the proof that the 2 of 2/L is universal (T-0022), the running of the spectral index as a second addendum to the seal (T-0023), and what needs the full prompt, with two predecessors the novelty verdict D-0005 does not cite (T-0024).
+- [neutral] A missing factor 2 in the n_s expression was found to be in a spoken summary and not in the repository; the code, `closed_form.py` and C-0033 are right to six digits against a finite difference. A test now guards it.
+- [neutral] The sketch's most important test, whether the effect hangs on running above the Planck mass, had been run before (C-0035): at the Jordan scale 2 % to 24 % of the n_s shift survives a freeze at the Planck mass, so that reading rests on it. The Einstein scale does not.
+- [neutral] Iteration I-0011 (Q-0019): the data with DESI allow the Jordan branch of the V2 chain (alpha = 0, n_s 0.9702 to 0.9855) and put the Einstein branch (alpha = 1, n_s 0.9644 to 0.9653) 2.9 to 3.4 sigma away in n_s (four sets: P-ACT-LB, P-ACT-LB2, CMB-SPA + DESI, CMB-SPA + lensing + DESI); the CMB without BAO (CMB-SPA 0.9693 +- 0.0029) leaves both within 1.5 sigma. The split is the one between the data sets, not a measurement of the frame (C-0053). Kill lines for both branches in n_s and in r, none of the n_s lines for the Jordan branch reachable by the present data (C-0054); the c0 spread (0.0204, 0.0222) moves n_s by at most 0.0002 (C-0052). Two values given in the task prompt for the data were not found in the papers and are not used; the prediction of I-0011 misjudged Planck PR3 in the joint reading and the size of the c0 effect on r, and wrongly said that arXiv:2503.14454 prints no n_s (all recorded in the iteration). The hypothesis is unchanged. Opens Q-0020: is alpha a parameter of the action or a convention?
