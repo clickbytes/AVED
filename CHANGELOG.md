@@ -6,6 +6,7 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Iteration I-0014 (Q-0005): the running of the spectral index across the wedge is -0.00064 to -0.00037, the two readings differ by at most 0.00024, and ACT DR6 is 1.3 sigma above every point (C-0059). The running tests the whole chain and does not decide between the readings; r remains the decider. Second addendum to the seal: `sealed/ADDENDUM-2026-12-b.md`.
 ## 0.13.0 (2026-12-09)
 
 - [for] Iteration I-0013 (Q-0010): the 2 of the tilt 2/L - c0 is the order of a non-degenerate zero, and to first order in L the resident reaches n_s and r only through mu* and c0, under four stated assumptions (C-0058, with a proof); the general condition V3 contains V1 and V2 (checked on 2000 random matrices). The conjecture of the formulation now rests on one unproved assumption: that the inflaton follows the valley (T-0007).

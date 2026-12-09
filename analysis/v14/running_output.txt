@@ -1,0 +1,28 @@
+G1 xi 0.05: method -0.000656, numerical -0.000659  PASS
+G1 xi 0.3: method -0.000628, numerical -0.000635  PASS
+G1 xi 1.0: method -0.000623, numerical -0.000631  PASS
+G2 alpha 0.0 xi 0.05: method -0.000605, numerical -0.000606  PASS
+G2 alpha 0.0 xi 0.3: method -0.000446, numerical -0.000447  PASS
+G2 alpha 0.0 xi 1.0: method -0.000368, numerical -0.000369  PASS
+G2 alpha 1.0 xi 0.05: method -0.000627, numerical -0.000627  PASS
+G2 alpha 1.0 xi 0.3: method -0.000612, numerical -0.000614  PASS
+G2 alpha 1.0 xi 1.0: method -0.000611, numerical -0.000612  PASS
+gates: G1 PASS, G2 PASS
+c0 0.0204: Jordan (alpha 0)   alpha_run -0.00064 to -0.00037  (11 points); from ACT -1.31 to -1.26 sigma
+c0 0.0204: Einstein (alpha 1) alpha_run -0.00064 to -0.00061  (11 points); from ACT -1.32 to -1.31 sigma
+c0 0.0204: wedge              alpha_run -0.00064 to -0.00037  (121 points); from ACT -1.32 to -1.26 sigma
+c0 0.0222: Jordan (alpha 0)   alpha_run -0.00064 to -0.00037  (11 points); from ACT -1.31 to -1.26 sigma
+c0 0.0222: Einstein (alpha 1) alpha_run -0.00064 to -0.00061  (11 points); from ACT -1.32 to -1.31 sigma
+c0 0.0222: wedge              alpha_run -0.00064 to -0.00037  (121 points); from ACT -1.32 to -1.26 sigma
+points without a result: 0; largest |n_s(check) - n_s(forward)| 4.3e-11
+  xi 0.030: Jordan -0.00064 (n_s 0.9702)  Einstein -0.00064 (n_s 0.9644)  difference +0.00000
+  xi 0.043: Jordan -0.00062 (n_s 0.9724)  Einstein -0.00063 (n_s 0.9646)  difference +0.00001
+  xi 0.060: Jordan -0.00059 (n_s 0.9747)  Einstein -0.00062 (n_s 0.9648)  difference +0.00003
+  xi 0.086: Jordan -0.00056 (n_s 0.9770)  Einstein -0.00062 (n_s 0.9650)  difference +0.00006
+  xi 0.122: Jordan -0.00053 (n_s 0.9791)  Einstein -0.00062 (n_s 0.9651)  difference +0.00008
+  xi 0.173: Jordan -0.00050 (n_s 0.9810)  Einstein -0.00061 (n_s 0.9651)  difference +0.00012
+  xi 0.246: Jordan -0.00046 (n_s 0.9825)  Einstein -0.00061 (n_s 0.9652)  difference +0.00015
+  xi 0.349: Jordan -0.00043 (n_s 0.9837)  Einstein -0.00061 (n_s 0.9652)  difference +0.00018
+  xi 0.496: Jordan -0.00041 (n_s 0.9845)  Einstein -0.00061 (n_s 0.9652)  difference +0.00020
+  xi 0.704: Jordan -0.00038 (n_s 0.9851)  Einstein -0.00061 (n_s 0.9652)  difference +0.00023
+  xi 1.000: Jordan -0.00037 (n_s 0.9855)  Einstein -0.00061 (n_s 0.9653)  difference +0.00024
