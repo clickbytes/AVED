@@ -36,7 +36,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.13.0**, released 2026-12-09.
+**Version 0.14.0**, in progress, draft: this is not a release. The last released version is 0.13.0, on 2026-12-09.
 
 ## What is happening now
 
@@ -44,9 +44,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0010](questions/Q-0010.md) Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?
   - Decision: The conjecture of the formulation is reduced to its assumptions: under (A) to (D) of C-0058 it is a theorem to first order in L.
   - Direction of its changes: for
+- Under way: [I-0014](iterations/I-0014.md) Which future measurement decides which part of the map, and against what sealed prediction? · running · on the branch `version/0.14`
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
-  - To be worked on the branch `version/0.14`
+  - To be worked on the branch `version/0.15`
 
 ## What has been overturned
 
