@@ -2,16 +2,16 @@
 
 # Brief
 
-**Version 0.8.0** · a research programme, not peer reviewed
+**Version 0.9.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 49: 6 assumed, 1 reproduced, 35 computed, 2 derived, 3 refuted, 2 withdrawn |
-| Questions | 8 open or proposed, of 16 |
+| Questions | 9 open or proposed, of 17 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 8: 8 closed |
+| Iterations | 9: 1 running, 8 closed |
 | Sources | 30: 5 fulltext, 4 abstract, 10 extract, 11 not read |
 | Open tasks | 8, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 22 against, 14 for, 21 neutral |
@@ -83,10 +83,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
+| [Q-0017](../questions/Q-0017.md) | Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? | proposed | data | The forward model evaluated on those changed profiles with their own mu*, with c0 fixed and with c0 measured on each, against the numerical values already recorded. |
 
 ## Iterations under way
 
-None.
+- [I-0009](../iterations/I-0009.md) · running · Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? · on Q-0017
 
 ## What waits for a decision or for someone outside
 
