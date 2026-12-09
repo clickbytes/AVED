@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.3.0** · a research programme, not peer reviewed
+**Version 0.4.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 28: 6 assumed, 1 reproduced, 18 computed, 2 derived, 1 withdrawn |
 | Questions | 9 open or proposed, of 12 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 3: 3 closed |
+| Iterations | 4: 1 running, 3 closed |
 | Sources | 22: 3 fulltext, 2 abstract, 6 extract, 11 not read |
 | Open tasks | 12, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 9 against, 5 for, 11 neutral |
@@ -66,7 +66,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0004](../iterations/I-0004.md) · running · Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? · on Q-0012
 
 ## What waits for a decision or for someone outside
 
