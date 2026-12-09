@@ -33,7 +33,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-11 claims stand: 6 assumed, 1 reproduced, 3 computed, 1 derived.
+13 claims stand: 6 assumed, 1 reproduced, 4 computed, 2 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -46,6 +46,8 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0010](claims/C-0010.md) · computation, reproduced · With the dessert engine at 4e3de7d (three-loop Standard Model running, tree-level jump δ at m_ρ) and the parent's one-loop portal and λ_σ running above m_ρ, at inputs P7 row A (m_t 172.60, m_h 125.20, α_s 0.1180, m_W 80.3692 GeV), on the g…
 - [C-0011](claims/C-0011.md) · computation, computed · At SMASH's inputs (m_t = 172.38, m_h = 125.09 GeV, α_s(m_Z) = 0.1185, m_W = 80.385 GeV) the dessert engine at 4e3de7d (Buttazzo et al.
 - [C-0012](claims/C-0012.md) · computation, computed · Under V2, with A_s = 2.1 × 10⁻⁹ at N = 55, inputs P7 row A and the self-consistency m_ρ = √(2λ_σ(m_ρ)) f_A, the iteration from m_ρ = 10⁶ GeV converges (|Δ ln m_ρ| < 10⁻³) in 4–6 steps for both prescriptions, ξ ∈ {0.05, 0.1, 1} and f_A ∈ {3…
+- [C-0013](claims/C-0013.md) · theorem, derived · With SMASH's tree-level potential and the definitions of C-0004 (δ = λ_Hσ²/λ_σ, m_ρ = √(2λ_σ) f_A, f_A = v_σ), all at the scale m_ρ: λ_Hσ² = δ m_ρ²/(2 f_A²), so in the HHSI branch λ_Hσ = −√(δ/2) · m_ρ/f_A; and the mixing angle between ρ an…
+- [C-0014](claims/C-0014.md) · computation, computed · In the dessert engine at 4e3de7d with the one-loop portal running of C-0010, for m_ρ between 10⁴ and 10⁸ GeV at M_t = 172.57 GeV, M_h = 125.20 GeV, α_s = 0.1180: δ₀** = 0.0696 + 0.0110 · log₁₀(m_ρ/10⁶ GeV) within 0.001, and the scale where…
 
 ## What is open, and who has to move it
 

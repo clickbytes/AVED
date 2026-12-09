@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 12: 6 assumed, 1 reproduced, 3 computed, 1 derived, 1 withdrawn |
+| Claims | 14: 6 assumed, 1 reproduced, 4 computed, 2 derived, 1 withdrawn |
 | Questions | 8 open or proposed, of 10 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 1: 1 closed |
 | Sources | 19: 3 fulltext, 1 abstract, 4 extract, 11 not read |
 | Open tasks | 7, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 3 against, 1 for, 3 neutral |
+| Changes, by the way each cut | 4 against, 1 for, 4 neutral |
 
 ## What has been overturned
 
@@ -33,6 +33,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0010](../claims/C-0010.md) · computation, reproduced · With the dessert engine at 4e3de7d (three-loop Standard Model running, tree-level jump δ at m_ρ) and the parent's one-loop portal and λ_σ running above m_ρ, at inputs P7 row A (m_t 172.60, m_h 125.20, α_s 0.1180, m_W 80.3692 GeV), on the grid 300 GeV to 30 M̄…
 - [C-0011](../claims/C-0011.md) · computation, computed · At SMASH's inputs (m_t = 172.38, m_h = 125.09 GeV, α_s(m_Z) = 0.1185, m_W = 80.385 GeV) the dessert engine at 4e3de7d (Buttazzo et al. matching, three-loop running) puts the Standard Model instability scale, where λ first turns negative, at Λ_I = 1.48 × 10¹¹…
 - [C-0012](../claims/C-0012.md) · computation, computed · Under V2, with A_s = 2.1 × 10⁻⁹ at N = 55, inputs P7 row A and the self-consistency m_ρ = √(2λ_σ(m_ρ)) f_A, the iteration from m_ρ = 10⁶ GeV converges (|Δ ln m_ρ| < 10⁻³) in 4–6 steps for both prescriptions, ξ ∈ {0.05, 0.1, 1} and f_A ∈ {3, 7, 12} × 10¹⁰ GeV.…
+- [C-0013](../claims/C-0013.md) · theorem, derived · With SMASH's tree-level potential and the definitions of C-0004 (δ = λ_Hσ²/λ_σ, m_ρ = √(2λ_σ) f_A, f_A = v_σ), all at the scale m_ρ: λ_Hσ² = δ m_ρ²/(2 f_A²), so in the HHSI branch λ_Hσ = −√(δ/2) · m_ρ/f_A; and the mixing angle between ρ and the Higgs is |θ| =…
+- [C-0014](../claims/C-0014.md) · computation, computed · In the dessert engine at 4e3de7d with the one-loop portal running of C-0010, for m_ρ between 10⁴ and 10⁸ GeV at M_t = 172.57 GeV, M_h = 125.20 GeV, α_s = 0.1180: δ₀** = 0.0696 + 0.0110 · log₁₀(m_ρ/10⁶ GeV) within 0.001, and the scale where the valley quartic…
 
 ## Open questions
 
