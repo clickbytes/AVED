@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.10.0**, released 2026-12-09.
+**Version 0.11.0**, in progress, draft: this is not a release. The last released version is 0.10.0, on 2026-12-09.
 
 ## What is happening now
 
@@ -23,9 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0018](questions/Q-0018.md) Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)?
   - Decision: C-0051 recorded; Q-0018 answered (no).
   - Direction of its changes: against
+- Under way: [I-0011](iterations/I-0011.md) Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each? · running · on the branch `version/0.11`
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
-  - To be worked on the branch `version/0.11`
+  - To be worked on the branch `version/0.12`
 
 ## What has been overturned
 

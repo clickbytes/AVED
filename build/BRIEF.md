@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.10.0** · a research programme, not peer reviewed
+**Version 0.11.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 51: 6 assumed, 1 reproduced, 37 computed, 2 derived, 3 refuted, 2 withdrawn |
 | Questions | 9 open or proposed, of 19 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 10: 10 closed |
+| Iterations | 11: 1 running, 10 closed |
 | Sources | 30: 5 fulltext, 4 abstract, 11 extract, 10 not read |
 | Open tasks | 8, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 24 against, 15 for, 24 neutral |
@@ -89,7 +89,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0011](../iterations/I-0011.md) · running · Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each? · on Q-0019
 
 ## What waits for a decision or for someone outside
 
