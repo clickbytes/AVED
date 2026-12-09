@@ -72,11 +72,11 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-0007), in which the scale is not chosen by hand. If neither fixes it, both rows stay in the map as a theoretical uncertainty.
 
-## Q-0019 · Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?
+## Q-0020 · Is the share alpha of the running that the inflaton feels a physical parameter (a different action) or a leak of convention (the same action with another prescription for the field-dependent cutoff or the renormalisation scale)?
 
-**Status:** proposed · **Needs:** data · [record](questions/Q-0019.md)
+**Status:** proposed · **Needs:** author · [record](questions/Q-0020.md)
 
-**What would close it.** A table of each branch against each data combination (n_s in sigma, r against the BICEP/Keck bound), with kill lines written down before the computation, the c0 spread (0.0204 read, 0.0222 derived; C-0036) as a theory band, and the data values read in the papers themselves. The question is closed when each branch has a kill line in n_s and in r, and the table says which of those lines depend on DESI.
+**What would close it.** A reading of the literature on the quantum (in)equivalence of the Jordan and Einstein frames, stating for each observable whether it is invariant, and a statement of which prescription of the field-dependent scale each of AVED's two branches corresponds to. The question is closed when alpha is shown to be a parameter of the action (and then measured) or a convention (and then fixed by requiring invariance). The proposal of SPECIAL-THEORY-OBJECTIVITY, `docs/proposal-frame.md`, takes the first step; it decides nothing.
 
 ## Settled
 
@@ -90,3 +90,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0016](questions/Q-0016.md) · Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do? · answered by C-0049
 - [Q-0017](questions/Q-0017.md) · Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? · answered by C-0050
 - [Q-0018](questions/Q-0018.md) · Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)? · answered by C-0051
+- [Q-0019](questions/Q-0019.md) · Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each? · answered by C-0052, C-0053, C-0054

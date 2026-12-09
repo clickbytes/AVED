@@ -19,11 +19,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0010](iterations/I-0010.md) The instability scale at SMASH's inputs: lambda = 0 against lambda_eff = 0
-  - Question: [Q-0018](questions/Q-0018.md) Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)?
-  - Decision: C-0051 recorded; Q-0018 answered (no).
+- Last closed iteration: [I-0011](iterations/I-0011.md) Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?
+  - Question: [Q-0019](questions/Q-0019.md) Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?
+  - Decision: The hypothesis is unchanged; no prediction or falsifier of the project changes, and the seal (`sealed/PREDICTIONS-2026-12.md`) keeps its hash.
   - Direction of its changes: against
-- Under way: [I-0011](iterations/I-0011.md) Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each? · running · on the branch `version/0.11`
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
   - To be worked on the branch `version/0.12`
@@ -38,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-46 claims stand: 6 assumed, 1 reproduced, 37 computed, 2 derived.
+49 claims stand: 6 assumed, 1 reproduced, 40 computed, 2 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -86,13 +85,16 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0049](claims/C-0049.md) · computation, computed · With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the…
 - [C-0050](claims/C-0050.md) · computation, computed · The forward model of C-0034 (the sky from mu* and the constant c0 of the tilt d ln f/dL = 2/L - c0) evaluated on profiles rebuilt from the recorded solutions of I-0007 and I-0008, Jordan scale, xi = 0.1 and 1.
 - [C-0051](claims/C-0051.md) · computation, computed · SMASH (1610.01639 section 5, figure 5) defines its instability scale as the scale where the Standard Model quartic crosses zero, from the tree-level potential with two-loop running: the definition the engine uses in C-0011.
+- [C-0052](claims/C-0052.md) · computation, computed · With the forward model unchanged (`analysis/explore/forward.py`, tested in C-0034), central inputs M_t = 172.60, M_h = 125.13, alpha_s = 0.1180, f_A = 7 x 10^10 GeV, the constant in N corrected by -0.5255 (g = 124.5, as in the seal), xi on…
+- [C-0053](claims/C-0053.md) · computation, computed · Data sets as printed (n_s, 1-sigma): Planck PR3 0.9649 +- 0.0044 (arXiv:2512.05108, Table 3); P-ACT 0.9709 +- 0.0038 and P-ACT-LB (DESI DR1) 0.974 +- 0.003 (arXiv:2503.14452, sections VIII and I); P-ACT-LB2 (DESI DR2) 0.9752 +- 0.0030 (arX…
+- [C-0054](claims/C-0054.md) · computation, computed · Kill lines, with the ranges of C-0052 (union over both c0).
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?<br>Q-0012 Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?<br>Q-0019 Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0011 Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository<br>T-0013 Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run)<br>T-0014 After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 |
-| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0009 Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) |
+| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?<br>Q-0012 Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0011 Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository<br>T-0013 Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run)<br>T-0014 After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 |
+| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>Q-0020 Is the share alpha of the running that the inflaton feels a physical parameter (a different action) or a leak of convention (the same action with another prescription for the field-dependent cutoff or the renormalisation scale)?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0009 Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) |
 | person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6) |
 
 ## Recent versions

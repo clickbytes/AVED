@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 51: 6 assumed, 1 reproduced, 37 computed, 2 derived, 3 refuted, 2 withdrawn |
-| Questions | 9 open or proposed, of 19 |
+| Claims | 54: 6 assumed, 1 reproduced, 40 computed, 2 derived, 3 refuted, 2 withdrawn |
+| Questions | 9 open or proposed, of 20 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 11: 1 running, 10 closed |
-| Sources | 30: 5 fulltext, 4 abstract, 11 extract, 10 not read |
+| Iterations | 11: 11 closed |
+| Sources | 31: 5 fulltext, 5 abstract, 12 extract, 9 not read |
 | Open tasks | 8, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 24 against, 15 for, 24 neutral |
+| Changes, by the way each cut | 25 against, 15 for, 24 neutral |
 
 ## What has been overturned
 
@@ -72,6 +72,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0049](../claims/C-0049.md) · computation, computed · With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the numerical model othe…
 - [C-0050](../claims/C-0050.md) · computation, computed · The forward model of C-0034 (the sky from mu* and the constant c0 of the tilt d ln f/dL = 2/L - c0) evaluated on profiles rebuilt from the recorded solutions of I-0007 and I-0008, Jordan scale, xi = 0.1 and 1. (1) With alpha_s moved by one standard error eith…
 - [C-0051](../claims/C-0051.md) · computation, computed · SMASH (1610.01639 section 5, figure 5) defines its instability scale as the scale where the Standard Model quartic crosses zero, from the tree-level potential with two-loop running: the definition the engine uses in C-0011. With the engine (three loops, Butta…
+- [C-0052](../claims/C-0052.md) · computation, computed · With the forward model unchanged (`analysis/explore/forward.py`, tested in C-0034), central inputs M_t = 172.60, M_h = 125.13, alpha_s = 0.1180, f_A = 7 x 10^10 GeV, the constant in N corrected by -0.5255 (g = 124.5, as in the seal), xi on the seal's eleven v…
+- [C-0053](../claims/C-0053.md) · computation, computed · Data sets as printed (n_s, 1-sigma): Planck PR3 0.9649 +- 0.0044 (arXiv:2512.05108, Table 3); P-ACT 0.9709 +- 0.0038 and P-ACT-LB (DESI DR1) 0.974 +- 0.003 (arXiv:2503.14452, sections VIII and I); P-ACT-LB2 (DESI DR2) 0.9752 +- 0.0030 (arXiv:2503.14454, text…
+- [C-0054](../claims/C-0054.md) · computation, computed · Kill lines, with the ranges of C-0052 (union over both c0). In n_s: the Einstein branch is killed by a measured n_s above 0.9653 + k sigma: 0.9703 (k = 2) and 0.9728 (k = 3) at sigma = 0.0025, 0.9713 and 0.9743 at sigma = 0.0030. The Jordan branch is killed b…
 
 ## Open questions
 
@@ -85,11 +88,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
-| [Q-0019](../questions/Q-0019.md) | Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each? | proposed | data | A table of each branch against each data combination (n_s in sigma, r against the BICEP/Keck bound), with kill lines written down before the computation, the c0 spread (0.0204 read, 0.0222 derived; C-0036) as a theory b… |
+| [Q-0020](../questions/Q-0020.md) | Is the share alpha of the running that the inflaton feels a physical parameter (a different action) or a leak of convention (the same action with another prescription for the field-dependent cutoff or the renormalisation scale)? | proposed | author | A reading of the literature on the quantum (in)equivalence of the Jordan and Einstein frames, stating for each observable whether it is invariant, and a statement of which prescription of the field-dependent scale each… |
 
 ## Iterations under way
 
-- [I-0011](../iterations/I-0011.md) · running · Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each? · on Q-0019
+None.
 
 ## What waits for a decision or for someone outside
 
