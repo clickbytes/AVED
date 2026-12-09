@@ -268,7 +268,9 @@ def self_test():
         shutil.copytree(R.ROOT, copy, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache", ".venv"))
         # The records the cycle needs are written here, so that the test holds in a project whose example is removed.
         R.write_text(os.path.join(copy, "questions", "Q-9001.md"), QUESTION_RECORD)
-        R.write_text(os.path.join(copy, "iterations", "I-9001.md"), ITERATION_RECORD)
+        # The fixture iteration belongs to the version the repository is on, so that it is the one closed.
+        R.write_text(os.path.join(copy, "iterations", "I-9001.md"),
+                     ITERATION_RECORD.replace("version: 0.1\n", "version: %s\n" % R.minor_of(_version_of(copy)), 1))
         ids = os.path.join(copy, "IDS.txt")
         R.write_text(ids, R.read_text(ids).rstrip("\n") + "\nQ-9001\nI-9001\n")
         # Start from a version in progress, whatever state this repository is in.
