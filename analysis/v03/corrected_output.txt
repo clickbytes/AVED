@@ -1,0 +1,43 @@
+A. portal family at the central inputs, xi = 0.1 (s = delta / delta0**; s = 1 is V2)
+  II s 1.0: n_s 0.9653 r 0.0088 m_rho 1.99e+06 N 56.57 end 2.23M
+  II s 1.1: n_s 0.9654 r 0.0088 m_rho 1.36e+06 N 56.55 end 2.19M
+  II s 1.2: n_s 0.9653 r 0.0088 m_rho 1.11e+06 N 56.52 end 2.18M
+  II s 1.3: n_s 0.9654 r 0.0088 m_rho 9.72e+05 N 56.56 end 2.17M
+  II s 1.4: n_s 0.9653 r 0.0088 m_rho 8.75e+05 N 56.51 end 2.17M
+  II s 1.5: n_s 0.9654 r 0.0088 m_rho 8.02e+05 N 56.56 end 2.17M
+  I  s 1.0: n_s 0.9782 r 0.0258 m_rho 2.70e+06 N 56.89 end 2.27M
+  I  s 1.1: n_s 0.9750 r 0.0177 m_rho 1.72e+06 N 56.77 end 2.21M
+  I  s 1.2: n_s 0.9732 r 0.0152 m_rho 1.35e+06 N 56.70 end 2.19M
+  I  s 1.3: n_s 0.9722 r 0.0141 m_rho 1.15e+06 N 56.68 end 2.19M
+  I  s 1.4: n_s 0.9717 r 0.0135 m_rho 1.02e+06 N 56.65 end 2.18M
+  I  s 1.5: n_s 0.9714 r 0.0132 m_rho 9.29e+05 N 56.68 end 2.18M
+
+B. inputs, prescription I and II, xi = 0.1, s = 1: central difference over +-1 sigma (M_t 0.27, M_h 0.11, alpha_s 0.0009) and over +-2 sigma
+  M_t      -2 sigma (172.0600): I n_s 0.9796 r 0.0332 m_rho 3.62e+06 | II n_s 0.9653 r 0.0088
+  M_t      -1 sigma (172.3300): I n_s 0.9790 r 0.0291 m_rho 3.14e+06 | II n_s 0.9653 r 0.0088
+  M_t      +0 sigma (172.6000): I n_s 0.9782 r 0.0258 m_rho 2.70e+06 | II n_s 0.9653 r 0.0088
+  M_t      +1 sigma (172.8700): I n_s 0.9776 r 0.0236 m_rho 2.38e+06 | II n_s 0.9653 r 0.0088
+  M_t      +2 sigma (173.1400): I n_s 0.9769 r 0.0219 m_rho 2.11e+06 | II n_s 0.9653 r 0.0088
+  M_h      -2 sigma (124.9100): I n_s 0.9780 r 0.0248 m_rho 2.55e+06 | II n_s 0.9653 r 0.0088
+  M_h      -1 sigma (125.0200): I n_s 0.9781 r 0.0253 m_rho 2.63e+06 | II n_s 0.9653 r 0.0088
+  M_h      +0 sigma (125.1300): I n_s 0.9782 r 0.0258 m_rho 2.70e+06 | II n_s 0.9653 r 0.0088
+  M_h      +1 sigma (125.2400): I n_s 0.9785 r 0.0267 m_rho 2.82e+06 | II n_s 0.9653 r 0.0088
+  M_h      +2 sigma (125.3500): I n_s 0.9786 r 0.0273 m_rho 2.91e+06 | II n_s 0.9653 r 0.0088
+  alpha_s  -2 sigma (0.1162): I n_s 0.9768 r 0.0216 m_rho 2.05e+06 | II n_s 0.9653 r 0.0088
+  alpha_s  -1 sigma (0.1171): I n_s 0.9775 r 0.0234 m_rho 2.34e+06 | II n_s 0.9653 r 0.0088
+  alpha_s  +0 sigma (0.1180): I n_s 0.9782 r 0.0258 m_rho 2.70e+06 | II n_s 0.9653 r 0.0088
+  alpha_s  +1 sigma (0.1189): I n_s 0.9791 r 0.0296 m_rho 3.19e+06 | II n_s 0.9653 r 0.0088
+  alpha_s  +2 sigma (0.1198): I n_s 0.9798 r 0.0346 m_rho 3.71e+06 | II n_s 0.9653 r 0.0088
+  linear 1-sigma effect (half of the +-1 sigma difference):
+    M_t      dr -0.0028  dn_s -0.0007
+    M_h      dr +0.0007  dn_s +0.0002
+    alpha_s  dr +0.0031  dn_s +0.0008
+    quadrature sum: sigma_r 0.0042  sigma_ns 0.0011
+
+C. f_A at V2 saturation, xi = 0.1: n_s, r, m_rho
+  f_A 3.0e+10 II: n_s 0.9653 r 0.0088 m_rho 8.87e+05
+  f_A 3.0e+10 I : n_s 0.9785 r 0.0270 m_rho 1.23e+06
+  f_A 7.0e+10 II: n_s 0.9653 r 0.0088 m_rho 1.99e+06
+  f_A 7.0e+10 I : n_s 0.9782 r 0.0258 m_rho 2.70e+06
+  f_A 1.2e+11 II: n_s 0.9653 r 0.0088 m_rho 3.29e+06
+  f_A 1.2e+11 I : n_s 0.9781 r 0.0253 m_rho 4.50e+06

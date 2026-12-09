@@ -18,6 +18,8 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0012](tasks/T-0012.md) · Read arXiv:1505.07476 (Higgs portal valleys) and arXiv:1810.00792 at full text for Q-0011 and for the novelty of V2 · needs data · raised in 0.2.0
 - [T-0013](tasks/T-0013.md) · Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run) · needs data · raised in 0.2.0
 - [T-0014](tasks/T-0014.md) · After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 · needs data · raised in 0.2.0
+- [T-0016](tasks/T-0016.md) · Read arXiv:2504.06002 (Gialamas et al.) at full text and compare its one-loop shift of n_s with the running of the V2 valley quartic (C-0022, C-0023, C-0025) · needs data · raised in 0.2.0
+- [T-0017](tasks/T-0017.md) · Plan iteration 0.3 from the exploratory results C-0020 to C-0026: gates written before the run · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 
@@ -29,4 +31,4 @@ Nothing.
 
 ## Closed
 
-4 done.
+5 done.
