@@ -134,3 +134,19 @@ def test_portal_is_far_above_the_scale_where_the_threshold_fails():
     lhs = (d / 2) ** 0.5 * m / 7e10
     assert 2e10 < LI < 6e10
     assert m / lhs ** 0.5 < 0.1 * LI and lhs / (m / LI) ** 2 > 100
+
+
+def test_freezing_the_quartic_above_the_planck_mass_removes_the_jordan_scale_shift():
+    import numpy as np
+    f = _fast()
+    q = ef.fixed_point(f, "I", 0.1, smooth=True)
+    m = q["m_rho"]
+    d = float(fr.v2(f, [m])[0])
+    lH, de, lsr, on = fr.valley(f.profiles([m], d), [m], d, f.mus)
+    lf = ef.lamfun_cubic(lH, de, lsr, on, 0, f.mus)
+    full = ef.model_smash(0.1, lf, "I")
+    cut = ef.model_smash(0.1, lambda mu: lf(np.minimum(mu, 1.22e19)), "I")
+    ein = ef.model_smash(0.1, lf, "II")
+    assert full["n_s"] - ein["n_s"] > 0.010
+    assert abs(cut["n_s"] - ein["n_s"]) < 0.001 and abs(cut["r"] / ein["r"] - 1) < 0.05
+    assert full["phi_end"] > 2 and full["phi"] / ef.M > 20

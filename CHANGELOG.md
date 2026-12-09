@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [against] The Planck test: with the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears (0 to 2 % survives; 15 to 18 % with the cut at 10 reduced Planck masses). Inflation ends at 2.3 to 2.5 reduced Planck masses, so the prediction r = 0.027, n_s = 0.978 is made entirely by running read above the Planck mass (C-0029). It does not refute it; it makes Q-0012 the whole question.
+- [neutral] Two agent prompts of another assistant kept under `reviews/` (S-0023): their numbers agree with this project's where they can be compared; the permutation of ingredients opened as Q-0013. Scale names from here on: Jordan scale (mu = phi, formerly "prescription I") and Einstein scale (mu = phi/Omega, formerly "II").
+
 ## 0.3.0 (2026-12-09)
 
 - [for] The portal is large enough for the threshold to act, in the sense of Ballesteros and Tamarit: the scale that grows as the portal vanishes is 12 to 50 times under the instability scale at the V2 fixed points, and the portal is 140 to 2600 times above the value at which it would fail (C-0028; conditional on the definition of the scale, whose symbols were lost in the text read: S-0022, T-0012). Q-0011 working answer: large enough.
