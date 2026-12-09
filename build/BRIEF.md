@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 18: 6 assumed, 1 reproduced, 8 computed, 2 derived, 1 withdrawn |
+| Claims | 19: 6 assumed, 1 reproduced, 9 computed, 2 derived, 1 withdrawn |
 | Questions | 9 open or proposed, of 12 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 2: 2 closed |
 | Sources | 19: 3 fulltext, 1 abstract, 4 extract, 11 not read |
-| Open tasks | 10, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 7 against, 2 for, 6 neutral |
+| Open tasks | 11, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 7 against, 2 for, 7 neutral |
 
 ## What has been overturned
 
@@ -39,6 +39,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0016](../claims/C-0016.md) · computation, computed · Gate A4 of I-0002, failed. With the one- and two-loop β functions of λ_Hσ and λ_σ of the SMASH appendix (arXiv:1610.01639, LaTeX l. 2466 to 2499; Yukawas of the new fermions and y_b set to zero, q = −1/3), integrated above m_ρ on the engine's Standard Model p…
 - [C-0017](../claims/C-0017.md) · computation, computed · Gate A2 of I-0002, passed. With M_t = 172.60 ± 0.27 GeV, M_h = 125.13 ± 0.11 GeV, α_s(M_Z) = 0.1180 ± 0.0009 (Gaussian, uncorrelated, 2000 draws, seed 20261210; values as read from the PDG 2026 summary tables, `analysis/facts/inputs_and_literature.md`) and M_…
 - [C-0018](../claims/C-0018.md) · computation, computed · Diagnostic G1' of I-0002 (no tolerance). At SMASH's inputs (M_t 172.38, M_h 125.09, α_s 0.1185, M_W 80.385) the engine gives Λ_I = 1.48 × 10¹¹ GeV where SMASH prints 6.5 × 10¹² GeV (C-0011). The definition is the same (the zero of the running Higgs quartic).…
+- [C-0019](../claims/C-0019.md) · computation, computed · At the central inputs (M_t 172.60, M_h 125.13, α_s 0.1180), f_A = 7 × 10¹⁰ GeV, N = 55, extended grid, with the threshold set to δ = s · δ₀**(m_ρ) and the fixed point m_ρ = √(2λ₀) f_A re-solved for each s: (a) for s < 1 (0.5 and 0.8 tried) the portal does not…
 
 ## Open questions
 

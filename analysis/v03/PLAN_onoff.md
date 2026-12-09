@@ -18,3 +18,12 @@ and not used as a comparison otherwise. Command: `python analysis/v03/onoff.py`.
 - Reading: if both prescriptions stay below 0.002 in n_s and 20 % in r, V2 has no observable content beyond the choice of m_rho, and the map must say so.
   If prescription II changes by more than that, V2 is a prediction there.
 - The gate is the tolerance above, fixed now. Outputs: `analysis/v03/onoff_output.txt`, `onoff.json`.
+
+## Amendment 1 (2026-12-09, after the first run, which is kept as it was: `onoff_output.txt` of commit with this amendment's parent)
+
+The plan said that s > 1 makes the valley quartic negative. It is the other way round, as the first run showed (no inflation at s = 0.5 and 0.8): below
+the V2 threshold the portal does not lift the Standard Model's negative quartic, so the valley quartic is negative near mu* and there is no inflation along
+the valley; above it the quartic is positive everywhere. The allowed family is s >= 1 and V2 is its lower edge. "V2 off" therefore means s > 1, and the
+reference s = 0 is a constant quartic (no portal, no Higgs instability), not a physical competitor. The gate and the tolerances are unchanged
+(0.002 in n_s, 20 % in r); the comparison added is s = 1 against s in {1.1, 1.2, 1.3, 1.4, 1.5}, with delta0**(1.0) <= 0.1 as the upper end SMASH names
+(delta of order 1e-3 to 1e-1).

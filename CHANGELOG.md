@@ -6,6 +6,7 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] V2 on/off: under prescription II n_s and r do not depend on the portal at all (V2 fixes only m_rho there); under prescription I they do, steeply, and the V2 value is the edge of the allowed family where n_s and r are largest (C-0019). The plan of the test had the sign of the allowed side wrong and was amended (below the V2 threshold there is no inflation). SMASH's own scale is the field value up to 30 M_P (prescription I, unargued: Q-0012); its expression for N points to 56 to 56.6, not 55 (T-0015).
 ## 0.2.0 (2026-12-09)
 
 - [against] Gate A4 failed: the two-loop running of the portal, neglected so far, raises the V2 threshold by 2.8 to 3.6 % and lowers log10 mu* by 0.09 to 0.11 (C-0016); the prediction that it would pass was wrong. The constants of C-0014 are good to about 5 % until the refit (T-0014) and the one-loop matching (T-0013; gate A3 not run).

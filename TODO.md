@@ -18,6 +18,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0012](tasks/T-0012.md) · Read arXiv:1505.07476 (Higgs portal valleys) and arXiv:1810.00792 at full text for Q-0011 and for the novelty of V2 · needs data · raised in 0.2.0
 - [T-0013](tasks/T-0013.md) · Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run) · needs data · raised in 0.2.0
 - [T-0014](tasks/T-0014.md) · After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 · needs data · raised in 0.2.0
+- [T-0015](tasks/T-0015.md) · Compute N from SMASH's own expression (eq. Reheatquart) in the inflation code instead of fixing N = 55 · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 
