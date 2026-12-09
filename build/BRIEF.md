@@ -10,11 +10,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- |
 | Claims | 54: 6 assumed, 1 reproduced, 40 computed, 2 derived, 3 refuted, 2 withdrawn |
 | Questions | 9 open or proposed, of 20 |
-| Decisions | 8 in force, 0 superseded |
+| Decisions | 9 in force, 0 superseded |
 | Iterations | 11: 11 closed |
 | Sources | 31: 5 fulltext, 5 abstract, 12 extract, 9 not read |
-| Open tasks | 8, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 24 against, 15 for, 25 neutral |
+| Open tasks | 12, of which 5 wait for a decision or for someone outside |
+| Changes, by the way each cut | 25 against, 15 for, 27 neutral |
 
 ## What has been overturned
 
@@ -100,6 +100,7 @@ None.
 - [T-0002](../tasks/T-0002.md) · blocked · needs person · Track the boilerplate issue on the failing first release run (research-boilerplate#6)
 - [T-0009](../tasks/T-0009.md) · decide · needs author · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II)
 - [T-0011](../tasks/T-0011.md) · decide · needs data · Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository
+- [T-0024](../tasks/T-0024.md) · decide · needs data · The parts of the H-001 prompt that need its full text: reproducing its outside numbers (L1), the place of pi in c0, the axion window with pi^2/3, the register of worlds, the notes for the other projects
 
 ## Latest released changes
 

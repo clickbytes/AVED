@@ -26,6 +26,7 @@ Paweł Potępa
 | [D-0006](../decisions/D-0006.md) | The predictions of the V2 valley for n_s and r are sealed as of December 2026, with what would refute them | 2026-12-09 |
 | [D-0007](../decisions/D-0007.md) | The second falsifier of the seal of December 2026 (n_s above 0.986) holds only for small neutrino Yukawas; an addendum states the corrected one | 2026-12-09 |
 | [D-0008](../decisions/D-0008.md) | State at the close of the programme's first series (versions 0.1 to 0.10): what is a result, what was overturned, what stays open | 2026-12-09 |
+| [D-0009](../decisions/D-0009.md) | The H-001 summary is recorded as the author's loose sketch v0 for T-0001 and Q-0001, and as nothing more: not adopted, not approved, not the formulation | 2026-12-09 |
 
 ## 2. Claims and their evidence
 
