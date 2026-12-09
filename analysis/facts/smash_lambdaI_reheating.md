@@ -1,5 +1,7 @@
 # Facts from arXiv:1610.01639 (LaTeX source) for iteration 0.2
 
+> Quoted passages are the words of their authors, cited where they appear; they are not covered by this repository's CC0 dedication.
+
 Reading level: full text of the passages quoted, by a mid-tier model, 2026-12-09; not reviewed.
 
 Source file: `external/arxiv/1610.01639/SMASHJCAP_re3vised.tex`. All line numbers refer to that file. Quotes are verbatim LaTeX (some very long lines are shortened with `[...]`). "Reader's note" marks anything not in the source.
