@@ -6,6 +6,11 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.8.0 (2026-12-09)
+
+- [against] Iteration I-0008: the estimate of 0.6 that a KSVZ quark is worth 0.4 to 4.3 standard errors of alpha_s for the predictions is refuted (C-0045). Propagated through the engine it lowers r at the Jordan scale by 1.4 % to 4.3 %, a quarter of a standard error or less and of the opposite sign; the gate that predicted the equivalence failed (C-0049).
+- [for] V2 keeps its solution with the quark at 10^6, 10^8 and 10^10 GeV, and the Einstein-scale predictions do not move. The quark is below the input errors; no falsifier of the seal changes.
+- [neutral] The quark is put into the running by a wrapper that is bit-identical to the engine without it; `related/dessert` is unchanged. T-0019 done, Q-0016 answered; T-0008 closed as a container, with what it left undone named.
 ## 0.7.0 (2026-12-09)
 
 - [against] Iteration I-0007: the range of neutrino Yukawas reported in 0.6 (y4 up to 0.004 to 0.007) was the bracket of the solver, not the end of V2's solutions; they go on to 0.013 (C-0046). The grid of the first plan could not resolve the end; a second plan did.

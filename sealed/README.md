@@ -14,3 +14,4 @@ The seal is the SHA-256 below together with the commit that added the file. On 2
 ## Known after sealing
 
 - 2026-12-09, I-0007 (D-0007): the range of the neutrino Yukawas quoted in section 4 of `PREDICTIONS-2026-12.md` was the solver's bracket, and its falsifier 2 (n_s above 0.986) holds only for y4 up to 0.004. `ADDENDUM-2026-12.md` gives the range, n_s and r along it, and the corrected falsifier. The sealed file is not edited.
+- 2026-12-09, I-0008 (C-0049): section 4 of `PREDICTIONS-2026-12.md` quotes an estimate that a KSVZ quark is worth 0.4 to 4.3 standard errors of alpha_s. Propagated through the engine it moves r at the Jordan scale by 1.4 % to 4.3 %, a quarter of a standard error or less, and nothing at the Einstein scale. The estimate overstated the effect; no falsifier changes.

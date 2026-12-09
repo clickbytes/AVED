@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 48: 6 assumed, 1 reproduced, 35 computed, 2 derived, 2 refuted, 2 withdrawn |
-| Questions | 9 open or proposed, of 16 |
+| Claims | 49: 6 assumed, 1 reproduced, 35 computed, 2 derived, 3 refuted, 2 withdrawn |
+| Questions | 8 open or proposed, of 16 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 8: 1 running, 7 closed |
+| Iterations | 8: 8 closed |
 | Sources | 30: 5 fulltext, 4 abstract, 10 extract, 11 not read |
-| Open tasks | 10, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 21 against, 13 for, 20 neutral |
+| Open tasks | 8, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 22 against, 14 for, 21 neutral |
 
 ## What has been overturned
 
@@ -22,6 +22,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0028](../claims/C-0028.md) · withdrawn · At the V2 fixed points the scale of Ballesteros and Tamarit below which the threshold works is 12 to 50 times under the instability scale, and the portal is 140 to 2600 times above the value at which it would fail
 - [C-0029](../claims/C-0029.md) · refuted · With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck masses
 - [C-0032](../claims/C-0032.md) · refuted · At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it
+- [C-0045](../claims/C-0045.md) · refuted · The KSVZ quark in the running of the strong coupling shifts the Higgs quartic at 10^15 GeV by as much as 0.4 to 4.3 standard errors of alpha_s, for a quark mass of 10^10 to 10^6 GeV (one-loop estimate)
 
 ## What stands
 
@@ -65,10 +66,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0042](../claims/C-0042.md) · computation, computed · SMASH's expression for the number of e-folds (S-0002, its eq. Reheatquart; `efolds.C`) is corrected in its constant by -(1/4) ln 2 = -0.173 (radiation is half of the density at equality), -(1/4) ln(3/2) = -0.101 (the energy density at the end of inflation is…
 - [C-0043](../claims/C-0043.md) · computation, computed · With n_s as a Gaussian for each data set and the predictions of the grid of C-0042 (central inputs): the Einstein-scale end of the V2 valley (n_s = 0.9644 to 0.9653) is 0.0 to 0.1 sigma from Planck 2018, 1.5 to 1.7 sigma below P-ACT, 2.9 to 3.2 below P-ACT-LB…
 - [C-0044](../claims/C-0044.md) · computation, computed · Rows of the table of Q-0013, fixed in the plan before any run, at the central inputs. (O1) The symmetry of the singlet: with the one-loop beta functions of a real singlet with Z2 (S-0022) in place of SMASH's complex one, the running of delta is the same to 2…
-- [C-0045](../claims/C-0045.md) · computation, computed · In a one-loop running of the Standard Model couplings from 10^5 to 10^15 GeV started on the engine's values, changing the coefficient of the strong coupling from -7 to -7 + 2/3 above the mass of the KSVZ quark changes the Higgs quartic at 10^15 GeV by +0.0011…
 - [C-0046](../claims/C-0046.md) · computation, computed · With the Yukawa term -y4 lambda_sigma(m_rho) in the running of the singlet quartic (y4 = sum Y^4/(16 pi^2 lambda_sigma(m_rho)), constant Yukawas, central inputs, f_A = 7 x 10^10 GeV), and the jump searched over every value for which the Higgs quartic and the…
 - [C-0047](../claims/C-0047.md) · computation, computed · At the V2 solution for each y4 (central inputs, cut-off 300 reduced Planck masses, portal at one loop, numerical model): at the Jordan scale r falls by 4.0 %, 8.1 %, 11.0 %, 11.4 % at y4 = 0.002, 0.004, 0.006, 0.008 for xi = 0.1 and then rises, to -3.8 % at 0…
 - [C-0048](../claims/C-0048.md) · computation, computed · From the definitions with v_sigma = f_A (M_i = Y_ii f_A/sqrt 2, lambda_sigma = m_rho^2/(2 f_A^2)): sum M_i^4 = 2 pi^2 y4 m_rho^2 f_A^2. With SMASH's own y4 this gives its printed bounds M_1 < 0.3 and 0.8 lambda_sigma^(1/4) f_A (0.299 and 0.811). With V2's lim…
+- [C-0049](../claims/C-0049.md) · computation, computed · With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the numerical model othe…
 
 ## Open questions
 
@@ -82,11 +83,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
-| [Q-0016](../questions/Q-0016.md) | Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do? | proposed | data | The engine's running with the threshold, giving the jump, mu*, n_s and r for quark masses of 10^6, 10^8, 10^10 GeV at both scales, set against the change from one standard error of alpha_s (T-0019). |
 
 ## Iterations under way
 
-- [I-0008](../iterations/I-0008.md) · running · Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do? · on Q-0016
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -97,10 +97,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.7.0 (2026-12-09)**
+**0.8.0 (2026-12-09)**
 
-- [against] Iteration I-0007: the range of neutrino Yukawas reported in 0.6 (y4 up to 0.004 to 0.007) was the bracket of the solver, not the end of V2's solutions; they go on to 0.013 (C-0046). The grid of the first plan could not resolve the end; a second plan did.
-- [against] A gate failed: at the Jordan scale r does not go on falling with y4; it turns near 0.007 and rises, and n_s at xi = 1 passes the 0.986 of the seal's second falsifier (C-0047). The seal is not edited; an addendum states the corrected falsifier (D-0007, `sealed/ADDENDUM-2026-12.md`).
-- [for] V2 bounds the Yukawas of the right-handed neutrinos at about a third of SMASH's own bound in y4, a factor 1.3 in the mass of the lightest (C-0046, C-0048). The Einstein-scale predictions do not move at any y4.
-- [neutral] Vanilla leptogenesis with a hierarchical spectrum does not fit (M_1 at most 0.4 to 3.1 x 10^8 GeV); a ratio M_2/M_1 of 1.2 to 2.4 suffices by SMASH's own estimate. No leptogenesis was computed. A printed coefficient of the SMASH paper (eq. vanillaY11) is not reproduced from its own relations.
-- [neutral] Sources: LiteBIRD's abstract read (S-0030; it gives no number for r); more of S-0022 and S-0025 read and noted. The hashes of the seal and of the addendum are published in the release notes, with the author's consent of 2026-12-09.
+- [against] Iteration I-0008: the estimate of 0.6 that a KSVZ quark is worth 0.4 to 4.3 standard errors of alpha_s for the predictions is refuted (C-0045). Propagated through the engine it lowers r at the Jordan scale by 1.4 % to 4.3 %, a quarter of a standard error or less and of the opposite sign; the gate that predicted the equivalence failed (C-0049).
+- [for] V2 keeps its solution with the quark at 10^6, 10^8 and 10^10 GeV, and the Einstein-scale predictions do not move. The quark is below the input errors; no falsifier of the seal changes.
+- [neutral] The quark is put into the running by a wrapper that is bit-identical to the engine without it; `related/dessert` is unchanged. T-0019 done, Q-0016 answered; T-0008 closed as a container, with what it left undone named.
