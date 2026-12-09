@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.13.0** · a research programme, not peer reviewed
+**Version 0.14.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 58: 6 assumed, 2 reproduced, 42 computed, 3 derived, 3 refuted, 2 withdrawn |
+| Claims | 59: 6 assumed, 2 reproduced, 43 computed, 3 derived, 3 refuted, 2 withdrawn |
 | Questions | 8 open or proposed, of 20 |
 | Decisions | 9 in force, 1 superseded |
-| Iterations | 13: 13 closed |
+| Iterations | 14: 14 closed |
 | Sources | 32: 6 fulltext, 5 abstract, 12 extract, 9 not read |
-| Open tasks | 12, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 24 against, 17 for, 31 neutral |
+| Open tasks | 11, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 24 against, 17 for, 32 neutral |
 
 ## What has been overturned
 
@@ -80,6 +80,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0056](../claims/C-0056.md) · computation, computed · `analysis/gate/inflation_xi.py::model` and the outside `valley/inflation.py` take the valley quartic as a linear interpolation in ln mu between the 361 grid nodes and compute eta from second differences; the second derivative of a piecewise-linear function is…
 - [C-0057](../claims/C-0057.md) · computation, computed · (1) At the Jordan pivot of section 3.2 the closed form of the tilt 2/L - c0, L = ln(mu_piv/mu*), is 0.1754 to 0.1733 with c0 = 0.0204 and 0.1736 to 0.1715 with c0 = 0.0222, against the numerical beta_eff 0.1788 to 0.1767: 1.9 % and 2.9 % below it. (2) With AV…
 - [C-0058](../claims/C-0058.md) · theorem, derived · Under assumptions (A) single valley, (B) smooth beta functions, (C) a non-degenerate tangency and (D) a fixed minimising face, stated in `proofs/C-0058.md`: (i) the valley quartic f = m g, with m the quantity FOUNDATION sets to zero and g smooth and positive…
+- [C-0059](../claims/C-0059.md) · computation, computed · With the forward model (C-0034) and its closed slow-roll expressions (C-0033), central inputs, f_A 7e10 GeV, the corrected constant in N (C-0042) and c0 = 0.0204, the running of the spectral index alpha_run = d n_s/d ln k at the pivot is -0.00064 to -0.00037…
 
 ## Open questions
 
@@ -107,6 +108,6 @@ None.
 
 ## Latest released changes
 
-**0.13.0 (2026-12-09)**
+**0.14.0 (2026-12-09)**
 
-- [for] Iteration I-0013 (Q-0010): the 2 of the tilt 2/L - c0 is the order of a non-degenerate zero, and to first order in L the resident reaches n_s and r only through mu* and c0, under four stated assumptions (C-0058, with a proof); the general condition V3 contains V1 and V2 (checked on 2000 random matrices). The conjecture of the formulation now rests on one unproved assumption: that the inflaton follows the valley (T-0007).
+- [neutral] Iteration I-0014 (Q-0005): the running of the spectral index across the wedge is -0.00064 to -0.00037, the two readings differ by at most 0.00024, and ACT DR6 is 1.3 sigma above every point (C-0059). The running tests the whole chain and does not decide between the readings; r remains the decider. Second addendum to the seal: `sealed/ADDENDUM-2026-12-b.md`.
