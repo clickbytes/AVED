@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [for] At V2 the tilt of the valley quartic is a hyperbola in the distance from the critical scale, 0.89 x 2 / ln(mu/mu*), to 3 % over 20 fixed points and a factor 400 in mu*: no coupling enters it, which is why the inputs act through one number (C-0032, explains C-0023 and C-0025).
+
 - [for] Whatever the scale between the Einstein and the Jordan one, the V2 valley fills a wedge of the (n_s, r) plane: at the n_s of ACT it needs r above 0.007, and nothing lies above n_s = 0.986 or r = 0.034. A falsifier that does not wait for Q-0012 (C-0031).
 - [against] The running of the spectral index is the plateau value (-0.0004 to -0.0006) at every scale and cannot serve as the third observable; n_s and r fix (scale, xi) and test nothing by themselves (C-0031).
 

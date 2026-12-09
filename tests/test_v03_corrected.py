@@ -173,3 +173,11 @@ def test_family_edge_and_running_of_the_index():
     assert abs(j["run"] - e["run"]) < 1e-4                          # the running does not tell the scales apart
     assert 0.9735 < m["n_s"] < 0.9765 and 0.0065 < m["r"] < 0.0085  # the low edge in r at the n_s of ACT
     assert 0.003 < e["r"] < 0.005 and j["s"] > 0.15 and m["s"] < 0.05
+
+
+def test_tilt_is_a_hyperbola_in_the_distance_from_the_critical_scale():
+    sys.path.insert(0, str(ROOT / "analysis" / "explore"))
+    import hyperbola as hy
+    for inp in ((172.60, 125.13, 0.1180), (173.14, 125.13, 0.1180), (172.06, 125.13, 0.1180)):
+        m, mustar, mu, s, h, n, r = hy.row(inp, 0.1)
+        assert 0.85 < s / h < 0.93

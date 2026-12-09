@@ -60,6 +60,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0029](../claims/C-0029.md) | With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck masses | computation | computed | unknown | found in part |
 | [C-0030](../claims/C-0030.md) | In the family mu = phi / Omega^alpha the n_s of the data fixes only a line in (alpha, xi), the r bound removes nothing, and the pure Einstein scale is 2.5 to 2.8 sigma below the ACT and SPT sets for every xi | computation | computed | unknown | not compared |
 | [C-0031](../claims/C-0031.md) | The V2 valley fills a wedge of the (n_s, r) plane whatever the scale: at the n_s of ACT it needs r above 0.007 and a tilt of the quartic above 0.04, and the running of n_s cannot tell the scales apart | computation | computed | unknown | not compared |
+| [C-0032](../claims/C-0032.md) | At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
