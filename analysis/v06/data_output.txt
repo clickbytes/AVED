@@ -1,0 +1,35 @@
+BICEP/Keck as a Gaussian of width 0.009 truncated at zero with its 95 % point at 0.036: centre 0.0212
+
+M0  Starobinsky at N = 60, n_s = 0.9667: 2.4 sigma below P-ACT-LB, +0.4 sigma from Planck 2018  -> PASS
+
+Planck 2018 (n_s = 0.9649 +- 0.0042, arXiv:1807.06211)
+   Einstein end over xi: chi2 0.0 to 3.6 (n_s alone: 0.0 to 0.1 sigma)
+   Jordan end: best at xi = 0.030 (n_s 0.9702, r 0.0345), chi2 3.8; within 4 of the grid's best for xi 0.030 to 0.030
+   Jordan end by xi: 0.030: 3.8  0.043: 4.2  0.060: 6.1  0.086: 8.6  0.122: 11.8  0.173: 15.0  0.246: 17.9  0.349: 20.4  0.496: 22.3  0.704: 23.8  1.000: 24.9
+   best of the grid: alpha 1.0, xi 0.030 (n_s 0.9644, r 0.0209), chi2 0.0
+
+P-ACT (n_s = 0.9709 +- 0.0038, arXiv:2503.14452)
+   Einstein end over xi: chi2 3.0 to 5.8 (n_s alone: 1.5 to 1.7 sigma)
+   Jordan end: best at xi = 0.043 (n_s 0.9724, r 0.0304), chi2 1.2; within 4 of the grid's best for xi 0.030 to 0.086
+   Jordan end by xi: 0.030: 2.2  0.043: 1.2  0.060: 1.6  0.086: 2.9  0.122: 5.0  0.173: 7.4  0.246: 9.7  0.349: 11.7  0.496: 13.3  0.704: 14.7  1.000: 15.6
+   best of the grid: alpha 0.5, xi 0.060 (n_s 0.9713, r 0.0199), chi2 0.0
+
+P-ACT-LB (n_s = 0.974 +- 0.003, arXiv:2503.14452)
+   Einstein end over xi: chi2 10.1 to 12.1 (n_s alone: 2.9 to 3.2 sigma)
+   Jordan end: best at xi = 0.060 (n_s 0.9747, r 0.0280), chi2 0.6; within 4 of the grid's best for xi 0.030 to 0.122
+   Jordan end by xi: 0.030: 3.8  0.043: 1.3  0.060: 0.6  0.086: 1.3  0.122: 3.2  0.173: 5.8  0.246: 8.4  0.349: 10.8  0.496: 12.8  0.704: 14.4  1.000: 15.5
+   best of the grid: alpha 0.4, xi 0.086 (n_s 0.9743, r 0.0195), chi2 0.0
+
+P-ACT-LB, DESI DR2 (n_s = 0.9752 +- 0.003, arXiv:2503.14454)
+   Einstein end over xi: chi2 12.7 to 14.6 (n_s alone: 3.3 to 3.6 sigma)
+   Jordan end: best at xi = 0.060 (n_s 0.9747, r 0.0280), chi2 0.6; within 4 of the grid's best for xi 0.043 to 0.122
+   Jordan end by xi: 0.030: 5.0  0.043: 1.9  0.060: 0.6  0.086: 0.7  0.122: 2.0  0.173: 4.0  0.246: 6.3  0.349: 8.4  0.496: 10.1  0.704: 11.6  1.000: 12.6
+   best of the grid: alpha 0.3, xi 0.086 (n_s 0.9751, r 0.0212), chi2 0.0
+
+CMB-SPA + DESI (n_s = 0.9726 +- 0.0028, arXiv:2506.20707)
+   Einstein end over xi: chi2 8.4 to 10.5 (n_s alone: 2.6 to 2.9 sigma)
+   Jordan end: best at xi = 0.043 (n_s 0.9724, r 0.0304), chi2 1.1; within 4 of the grid's best for xi 0.030 to 0.086
+   Jordan end by xi: 0.030: 2.9  0.043: 1.1  0.060: 1.2  0.086: 2.8  0.122: 5.8  0.173: 9.3  0.246: 12.9  0.349: 16.0  0.496: 18.6  0.704: 20.7  1.000: 22.0
+   best of the grid: alpha 0.4, xi 0.060 (n_s 0.9722, r 0.0214), chi2 0.0
+
+limits: Gaussians from published means and errors, no correlation between n_s and r, central inputs, the grid of package L

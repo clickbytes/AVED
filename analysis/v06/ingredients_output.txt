@@ -1,0 +1,40 @@
+O1  dln(delta)/dln(mu): complex singlet (SMASH) and real singlet (arXiv:1505.07476), one loop
+    mu 9.6e+07: +0.014561  +0.014561  ratio - 1 = -3.6e-10
+    mu 1.0e+10: +0.009687  +0.009687  ratio - 1 = -5.5e-10
+    mu 9.8e+11: +0.006631  +0.006631  ratio - 1 = -8.2e-10
+    mu 1.0e+14: +0.004552  +0.004552  ratio - 1 = -1.2e-09
+    mu 1.0e+16: +0.003178  +0.003178  ratio - 1 = -1.8e-09
+    -> PASS
+
+O2  y4 = sum Y^4/(16 pi^2 lambda_sigma(m_rho)) in the running of the singlet quartic (O3: the same with 6 y^4 of the KSVZ quark)
+    scale     xi   y4      jump     mu*        n_s      r        dn_s      dr/r     r over the low edge
+    Jordan    0.1  0.000   0.0761   1.04e+15   0.9782   0.0258   +0.0000   +0.0%   2.75
+    Jordan    0.1  0.005   0.1132   2.02e+14   0.9776   0.0233   -0.0007   -9.8%   2.60
+    Jordan    0.1  0.010   failed: ValueError: f(a) and f(b) must have different signs
+    Jordan    0.1  0.020   failed: ValueError: f(a) and f(b) must have different signs
+    Jordan    0.1  0.030   failed: ValueError: f(a) and f(b) must have different signs
+    Jordan    1.0  0.000   0.0874   2.97e+14   0.9858   0.0288   +0.0000   +0.0%   1.01
+    Jordan    1.0  0.005   0.1274   6.97e+13   0.9860   0.0259   +0.0002   -10.1%   n_s outside the table
+    Jordan    1.0  0.010   failed: ValueError: f(a) and f(b) must have different signs
+    Jordan    1.0  0.020   failed: ValueError: f(a) and f(b) must have different signs
+    Jordan    1.0  0.030   failed: ValueError: f(a) and f(b) must have different signs
+    Einstein  0.1  0.000   0.0741   1.37e+15   0.9653   0.0088   +0.0000   +0.0%   n_s outside the table
+    Einstein  0.1  0.005   0.1102   3.05e+14   0.9653   0.0088   -0.0000   +0.0%   n_s outside the table
+    Einstein  0.1  0.010   failed: ValueError: f(a) and f(b) must have different signs
+    Einstein  0.1  0.020   failed: ValueError: f(a) and f(b) must have different signs
+    Einstein  0.1  0.030   failed: ValueError: f(a) and f(b) must have different signs
+    Einstein  1.0  0.000   0.0836   4.61e+14   0.9656   0.0039   +0.0000   +0.0%   n_s outside the table
+    Einstein  1.0  0.005   0.1225   1.07e+14   0.9655   0.0039   -0.0000   +0.1%   n_s outside the table
+    Einstein  1.0  0.010   failed: ValueError: f(a) and f(b) must have different signs
+    Einstein  1.0  0.020   failed: ValueError: f(a) and f(b) must have different signs
+    Einstein  1.0  0.030   failed: ValueError: f(a) and f(b) must have different signs
+    O2a (Einstein scale unchanged) -> FAIL;  O2b (Jordan, xi 0.1, y4 0.02 moves r by 5 % or more: not computed) -> FAIL;  O2c (above 0.85 of the low edge) -> PASS
+    note: n_s and r here use SMASH's constant in N, as the numerical model of I-0004 does; the differences between rows do not depend on it at this precision
+
+O4  KSVZ quark in the strong coupling, one loop from 9.7e+04 GeV: lambda_H at 1e15 GeV is -0.01313; one standard error of alpha_s (+0.0009) changes it by +0.00028
+    quark mass 1e+06 GeV: +0.00118, that is +4.28 standard errors of alpha_s
+    quark mass 1e+08 GeV: +0.00039, that is +1.42 standard errors of alpha_s
+    quark mass 1e+10 GeV: +0.00011, that is +0.39 standard errors of alpha_s
+    (the top Yukawa at the starting scale is not re-matched for the shifted alpha_s; estimate only)
+
+gates: O1 PASS, O2a FAIL, O2b FAIL, O2c PASS

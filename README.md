@@ -15,17 +15,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.5.0**, released 2026-12-09.
+**Version 0.6.0**, released 2026-12-09.
 
 ## What is happening now
 
-- Last closed iteration: [I-0005](iterations/I-0005.md) Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there?
-  - Question: [Q-0014](questions/Q-0014.md) Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there?
+- Last closed iteration: [I-0006](iterations/I-0006.md) Which future measurement decides which part of the map, and against what sealed prediction?
+  - Question: [Q-0005](questions/Q-0005.md) Which future measurement decides which part of the map, and against what sealed prediction?
   - Decision: The hypothesis is unchanged.
   - Direction of its changes: against
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
-  - To be worked on the branch `version/0.6`
+  - To be worked on the branch `version/0.7`
 
 ## What has been overturned
 
@@ -36,7 +36,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-37 claims stand: 6 assumed, 1 reproduced, 28 computed, 2 derived.
+41 claims stand: 6 assumed, 1 reproduced, 32 computed, 2 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -75,12 +75,16 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0039](claims/C-0039.md) · computation, computed · For a quartic with a constant tilt delta read at the Jordan-frame field, lambda(1 + delta ln(phi/M_P)), the plateau form of C-0033 expanded to first order in delta gives n_s - n_s(tree) = 2 xi delta/(1 + 6 xi) and r - r(tree) = 4 delta/N,…
 - [C-0040](claims/C-0040.md) · computation, computed · (1) By reading: the alpha-frames of McDonald (S-0025) divide the masses in the logarithm by Omega^alpha, with alpha = 1 the Einstein frame and alpha = 0 the Jordan frame; this is the family mu = phi/Omega^alpha of C-0030 and C-0031, so bet…
 - [C-0041](claims/C-0041.md) · computation, computed · In the potential of Ballesteros and Tamarit (S-0022) the line of singlet minima ends at h^2 = 2|m_S^2|/lambda_SH for a positive portal, which defines their scale hat-Lambda_th; for a negative portal the paper states that the line runs for…
+- [C-0042](claims/C-0042.md) · computation, computed · SMASH's expression for the number of e-folds (S-0002, its eq.
+- [C-0043](claims/C-0043.md) · computation, computed · With n_s as a Gaussian for each data set and the predictions of the grid of C-0042 (central inputs): the Einstein-scale end of the V2 valley (n_s = 0.9644 to 0.9653) is 0.0 to 0.1 sigma from Planck 2018, 1.5 to 1.7 sigma below P-ACT, 2.9 t…
+- [C-0044](claims/C-0044.md) · computation, computed · Rows of the table of Q-0013, fixed in the plan before any run, at the central inputs.
+- [C-0045](claims/C-0045.md) · computation, computed · In a one-loop running of the Standard Model couplings from 10^5 to 10^15 GeV started on the engine's values, changing the coefficient of the strong coupling from -7 to -7 + 2/3 above the mass of the KSVZ quark changes the Higgs quartic at…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?<br>Q-0012 Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?<br>Q-0013 Which ingredients of the SMASH world does each observable need, and what does removing the most hypothetical ones change?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0008 Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table<br>T-0011 Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository<br>T-0013 Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run)<br>T-0014 After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002<br>T-0017 Plan iteration 0.3 from the exploratory results C-0020 to C-0026: gates written before the run |
+| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?<br>Q-0012 Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?<br>Q-0015 Does V2 bound the Yukawa couplings of the right-handed neutrinos, and is the bound compatible with leptogenesis in SMASH?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0008 Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table<br>T-0011 Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository<br>T-0013 Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run)<br>T-0014 After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002<br>T-0019 Propagate the KSVZ quark's change of the strong coupling to mu*, n_s and r with a threshold in the engine's running |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0009 Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) |
 | person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6) |
 
@@ -88,11 +92,13 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.6.0 | 2026-12-09 | [I-0006](iterations/I-0006.md) | Q-0005 Which future measurement decides which part of the map, and against what sealed prediction? | The hypothesis is unchanged. | no | against | [v0.6.0](https://github.com/clickbytes/AVED/tree/v0.6.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-09 | [I-0005](iterations/I-0005.md) | Q-0014 Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there? | The hypothesis is unchanged. | no | against | [v0.5.0](https://github.com/clickbytes/AVED/tree/v0.5.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-09 | [I-0004](iterations/I-0004.md) | Q-0012 Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | The hypothesis is unchanged (no decision with `formulation: changed`). | no | neutral | [v0.4.0](https://github.com/clickbytes/AVED/tree/v0.4.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.4.0) |
 | 0.3.0 | 2026-12-09 | [I-0003](iterations/I-0003.md) | Q-0012 Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | The hypothesis is unchanged (no decision with `formulation: changed`). | no | for | [v0.3.0](https://github.com/clickbytes/AVED/tree/v0.3.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.3.0) |
 | 0.2.0 | 2026-12-09 | [I-0002](iterations/I-0002.md) | Q-0009 Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? | The map of 0.3 is built on prescription II as the row that is safe from the grid and from trans-Planckian running, with prescription I kept as a second row marked "couplings read above M̄_P" (Q-0012). | no | against | [v0.2.0](https://github.com/clickbytes/AVED/tree/v0.2.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.2.0) |
-| 0.1.0 | 2026-12-09 | [I-0001](iterations/I-0001.md) | Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints. | yes | against | [v0.1.0](https://github.com/clickbytes/AVED/tree/v0.1.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.1.0) |
+
+The 5 newest of 6. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

@@ -1,0 +1,32 @@
+BICEP/Keck as a half-Gaussian at zero with its 95 % point at 0.036: width 0.01837
+
+Planck 2018 (n_s = 0.9649 +- 0.0042)
+   best of the grid: alpha 1.0, xi 1.000 (n_s 0.9653, r 0.0040)
+   Einstein end over xi: Delta chi2 0.0 to 1.3 (round 1: from 0.0); beyond 4 under both: no
+   Jordan end by xi, Delta chi2: 0.030: 5.1  0.043: 5.9  0.060: 7.8  0.086: 10.3  0.122: 13.4  0.173: 16.7  0.246: 19.6  0.349: 22.1  0.496: 24.0  0.704: 25.5  1.000: 26.5
+   Jordan window of xi: this construction none; round 1 0.030 to 0.030; under both none
+
+P-ACT (n_s = 0.9709 +- 0.0038)
+   best of the grid: alpha 0.9, xi 1.000 (n_s 0.9706, r 0.0056)
+   Einstein end over xi: Delta chi2 2.2 to 4.2 (round 1: from 2.9); beyond 4 under both: no
+   Jordan end by xi, Delta chi2: 0.030: 3.5  0.043: 2.8  0.060: 3.2  0.086: 4.5  0.122: 6.6  0.173: 9.0  0.246: 11.3  0.349: 13.3  0.496: 15.0  0.704: 16.3  1.000: 17.2
+   Jordan window of xi: this construction 0.030 to 0.060; round 1 0.030 to 0.086; under both 0.030 to 0.060
+
+P-ACT-LB (n_s = 0.974 +- 0.003)
+   best of the grid: alpha 0.8, xi 0.704 (n_s 0.9743, r 0.0077)
+   Einstein end over xi: Delta chi2 8.4 to 11.5 (round 1: from 10.0); beyond 4 under both: yes
+   Jordan end by xi, Delta chi2: 0.030: 4.9  0.043: 2.8  0.060: 2.2  0.086: 2.9  0.122: 4.8  0.173: 7.3  0.246: 9.9  0.349: 12.3  0.496: 14.3  0.704: 16.0  1.000: 17.0
+   Jordan window of xi: this construction 0.043 to 0.086; round 1 0.030 to 0.122; under both 0.043 to 0.086
+
+P-ACT-LB, DESI DR2 (n_s = 0.9752 +- 0.003)
+   best of the grid: alpha 0.8, xi 1.000 (n_s 0.9748, r 0.0075)
+   Einstein end over xi: Delta chi2 10.9 to 14.2 (round 1: from 12.7); beyond 4 under both: yes
+   Jordan end by xi, Delta chi2: 0.030: 6.1  0.043: 3.4  0.060: 2.2  0.086: 2.2  0.122: 3.5  0.173: 5.6  0.246: 7.8  0.349: 9.9  0.496: 11.7  0.704: 13.2  1.000: 14.1
+   Jordan window of xi: this construction 0.043 to 0.122; round 1 0.043 to 0.122; under both 0.043 to 0.122
+
+CMB-SPA + DESI (n_s = 0.9726 +- 0.0028)
+   best of the grid: alpha 0.8, xi 0.349 (n_s 0.9730, r 0.0084)
+   Einstein end over xi: Delta chi2 6.7 to 9.8 (round 1: from 8.4); beyond 4 under both: yes
+   Jordan end by xi, Delta chi2: 0.030: 4.0  0.043: 2.5  0.060: 2.7  0.086: 4.3  0.122: 7.2  0.173: 10.8  0.246: 14.4  0.349: 17.5  0.496: 20.1  0.704: 22.2  1.000: 23.6
+   Jordan window of xi: this construction 0.043 to 0.060; round 1 0.030 to 0.086; under both 0.043 to 0.060
+

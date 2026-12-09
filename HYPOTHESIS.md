@@ -1,6 +1,6 @@
 # AVED: the hypothesis
 
-**Version:** 0.5.0
+**Version:** 0.6.0
 
 **Status:** a research programme, not a confirmed theory. Unpublished and not peer reviewed.
 
@@ -39,12 +39,12 @@ D-0002, fixed before any computation: for each axion mass, the λ_Hσ predicted 
 
 ## What remains
 
-1. Q-0012: the share of the running that the inflaton feels, between the Einstein scale (none) and the Jordan scale (all). Given the share, the chain from V2 to (n_s, r) is a result (C-0034 to C-0037) and its expressions reproduce printed numbers of the literature (C-0038, C-0039); the share itself is fixed by no calculation inside the model, and the literature says the same (S-0026).
-2. N from the reheating history, a likelihood comparison with the data, and the sealed predictions (T-0017).
-3. Q-0013: which ingredient each observable needs (the permutation table). Q-0010: what the scalar is.
-4. Q-0002, Q-0007: the numbers of the master prompt against the sources.
-5. T-0013 (one-loop matching), T-0014 (refit with the two-loop portal, source records), T-0007 (the valley in two fields: checks the single-field approximation, not the share).
-6. The unread parts of arXiv:1505.07476 and arXiv:2305.16208 (named in S-0022 and S-0025).
+1. Q-0012: the share of the running that the inflaton feels, between the Einstein scale (none) and the Jordan scale (all). Given the share, the chain from V2 to (n_s, r) is a result, its expressions reproduce printed numbers of the literature, and the predictions are sealed (D-0006, `sealed/PREDICTIONS-2026-12.md`). The share is fixed by no calculation inside the model; a measurement of r fixes it.
+2. Q-0015: whether V2 bounds the Yukawa couplings of the right-handed neutrinos, which lower r at the Jordan scale (C-0044), and whether that fits leptogenesis.
+3. T-0019: the KSVZ quark in the running of the strong coupling, comparable to the input errors by estimate (C-0045).
+4. A likelihood analysis with public chains; LiteBIRD and the axion-side experiments in their own sources (Q-0005).
+5. Q-0010: what the scalar is. Q-0002, Q-0007: the numbers of the master prompt against the sources.
+6. T-0013 (one-loop matching), T-0014 (refit with the two-loop portal, source records), T-0007 (the valley in two fields: checks the single-field approximation, not the share).
 7. Q-0001: the formulation, the author's decision.
 
 What is and is not new is recorded in D-0005: the mathematics of the chain is published; V2 on the valley and what it fixes are this project's.

@@ -1,0 +1,32 @@
+scale     xi   y4      jump     mu*        n_s      r        dn_s      dr/r     r over the low edge
+Jordan    0.1  0.001   0.0824   8.55e+14   0.9781   0.0253   -0.0001   -1.9%   2.72
+Jordan    0.1  0.002   0.0893   6.64e+14   0.9780   0.0248   -0.0003   -4.0%   2.69
+Jordan    0.1  0.003   0.0967   4.83e+14   0.9778   0.0243   -0.0004   -6.1%   2.66
+Jordan    0.1  0.004   0.1047   3.25e+14   0.9777   0.0238   -0.0006   -8.1%   2.63
+Jordan    0.1  0.006   0.1222   1.17e+14   0.9775   0.0230   -0.0007   -11.0%   2.58
+Jordan    0.1  0.007   no root in the bracket (ValueError: f(a) and f(b) must have diff)
+Jordan    0.1  0.008   no root in the bracket (ValueError: f(a) and f(b) must have diff)
+Jordan    1.0  0.001   0.0942   2.44e+14   0.9858   0.0281   -0.0000   -2.5%   0.99
+Jordan    1.0  0.002   0.1017   1.92e+14   0.9858   0.0274   -0.0000   -4.9%   0.97
+Jordan    1.0  0.003   0.1097   1.44e+14   0.9858   0.0268   +0.0000   -7.1%   n_s outside the table
+Jordan    1.0  0.004   0.1183   1.03e+14   0.9859   0.0262   +0.0001   -8.9%   n_s outside the table
+Jordan    1.0  0.006   no root in the bracket (ValueError: f(a) and f(b) must have diff)
+Jordan    1.0  0.007   no root in the bracket (ValueError: f(a) and f(b) must have diff)
+Jordan    1.0  0.008   no root in the bracket (ValueError: f(a) and f(b) must have diff)
+Einstein  0.1  0.001   0.0802   1.16e+15   0.9653   0.0088   -0.0000   +0.0%   n_s outside the table
+Einstein  0.1  0.002   0.0869   9.26e+14   0.9653   0.0088   +0.0000   -0.0%   n_s outside the table
+Einstein  0.1  0.003   0.0941   6.93e+14   0.9653   0.0088   -0.0000   +0.2%   n_s outside the table
+Einstein  0.1  0.004   0.1019   4.79e+14   0.9653   0.0088   -0.0000   +0.1%   n_s outside the table
+Einstein  0.1  0.006   0.1190   1.79e+14   0.9653   0.0088   -0.0000   +0.2%   n_s outside the table
+Einstein  0.1  0.007   0.1281   9.82e+13   0.9653   0.0088   -0.0000   +0.2%   n_s outside the table
+Einstein  0.1  0.008   no root in the bracket (ValueError: f(a) and f(b) must have diff)
+Einstein  1.0  0.001   0.0903   3.81e+14   0.9656   0.0039   +0.0000   -0.0%   n_s outside the table
+Einstein  1.0  0.002   0.0975   3.01e+14   0.9656   0.0039   +0.0000   -0.0%   n_s outside the table
+Einstein  1.0  0.003   0.1053   2.26e+14   0.9655   0.0039   -0.0000   +0.2%   n_s outside the table
+Einstein  1.0  0.004   0.1137   1.60e+14   0.9655   0.0039   -0.0000   +0.1%   n_s outside the table
+Einstein  1.0  0.006   no root in the bracket (ValueError: f(a) and f(b) must have diff)
+Einstein  1.0  0.007   no root in the bracket (ValueError: f(a) and f(b) must have diff)
+Einstein  1.0  0.008   no root in the bracket (ValueError: f(a) and f(b) must have diff)
+
+largest y4 with a root: Jordan xi 0.1: 0.006; Jordan xi 1.0: 0.004; Einstein xi 0.1: 0.007; Einstein xi 1.0: 0.004
+gates: O2a-r PASS, O2c-r PASS, O2d-r PASS

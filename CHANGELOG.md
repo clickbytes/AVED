@@ -6,6 +6,14 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.6.0 (2026-12-09)
+
+- [neutral] Iteration I-0006: the predictions for n_s and r are sealed (`sealed/PREDICTIONS-2026-12.md`, D-0006) with what would refute them; the hash is recorded in the repository and published nowhere else.
+- [for] Against the data at summary level (C-0043): the Einstein-scale end is 2.6 to 3.6 sigma low in n_s for the ACT and SPT combinations with DESI and inside Planck 2018; the Jordan scale is allowed for xi near 0.04 to 0.09. The published tension of the Starobinsky model is reproduced first (2.4 sigma).
+- [against] The neutrino Yukawas are an ingredient the Jordan-scale prediction needs: they lower r by up to 11 % in the computed range, and beyond y4 of 0.004 to 0.007 the V2 solver finds no root (C-0044, Q-0015). Two gates failed as written because the planned rows could not be computed; a second round on smaller values passed.
+- [against] The KSVZ quark in the running of the strong coupling is worth 0.4 to 4.3 standard errors of alpha_s by a one-loop estimate, so the spread quoted from the inputs understates the true one for a light quark (C-0045, T-0019).
+- [against] The r likelihood frozen in the plan had an artificial centre at r = 0.021; it is kept as run, a second construction brackets it, and no chi-squared with r is quoted as a result.
+- [neutral] The constant in the number of e-folds is corrected by -0.52; n_s falls by 0.0002 to 0.0003 (C-0042). The symmetry of the singlet reaches nothing (C-0044). Q-0013 answered, T-0017 done.
 ## 0.5.0 (2026-12-09)
 
 - [for] Iteration I-0005: this project's slow-roll expressions reproduce the numbers printed by Hamada, Kawai, Oda and Park for the Jordan scale (N = 50.3 and 65.1 against 50 and 65; xi = 187 and 240 against 190 and 240; the critical quartic, the saddle and the end of inflation), the first test of them against something this project did not write (C-0038), and the first-order shifts printed by Gialamas et al. (C-0039).
