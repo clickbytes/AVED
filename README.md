@@ -36,7 +36,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.12.0**, released 2026-12-09.
+**Version 0.13.0**, in progress, draft: this is not a release. The last released version is 0.12.0, on 2026-12-09.
 
 ## What is happening now
 
@@ -44,9 +44,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0002](questions/Q-0002.md) Do the sources confirm every number the master prompt states, and where do they differ?
   - Decision: The outside numbers of sections 3.1 and 3.2 are adopted as reproduced (C-0055); sections 3.3 to 3.5 stay L1 (T-0024).
   - Direction of its changes: for
+- Under way: [I-0013](iterations/I-0013.md) Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? · running · on the branch `version/0.13`
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
-  - To be worked on the branch `version/0.13`
+  - To be worked on the branch `version/0.14`
 
 ## What has been overturned
 
