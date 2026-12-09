@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.13.0 (2026-12-09)
+
+- [for] Iteration I-0013 (Q-0010): the 2 of the tilt 2/L - c0 is the order of a non-degenerate zero, and to first order in L the resident reaches n_s and r only through mu* and c0, under four stated assumptions (C-0058, with a proof); the general condition V3 contains V1 and V2 (checked on 2000 random matrices). The conjecture of the formulation now rests on one unproved assumption: that the inflaton follows the valley (T-0007).
 ## 0.12.0 (2026-12-09)
 
 - [for] Iteration I-0012 (Q-0002): the numbers computed outside for the H-001 prompt (V2: delta0** and mu* at three m_rho; n_s, r and beta_eff along xi at m_rho 1e6) reproduce in AVED's own model to every digit printed, all gates passed (C-0055). AVED's central inputs move them by at most 0.0001 in n_s and 2 % in r; 2/L - c0 is 2 to 3 % below the numerical tilt (C-0057).

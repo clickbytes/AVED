@@ -36,17 +36,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.12.0**, released 2026-12-09.
+**Version 0.13.0**, released 2026-12-09.
 
 ## What is happening now
 
-- Last closed iteration: [I-0012](iterations/I-0012.md) Do the sources confirm every number the master prompt states, and where do they differ?
-  - Question: [Q-0002](questions/Q-0002.md) Do the sources confirm every number the master prompt states, and where do they differ?
-  - Decision: The outside numbers of sections 3.1 and 3.2 are adopted as reproduced (C-0055); sections 3.3 to 3.5 stay L1 (T-0024).
+- Last closed iteration: [I-0013](iterations/I-0013.md) Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?
+  - Question: [Q-0010](questions/Q-0010.md) Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?
+  - Decision: The conjecture of the formulation is reduced to its assumptions: under (A) to (D) of C-0058 it is a theorem to first order in L.
   - Direction of its changes: for
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
-  - To be worked on the branch `version/0.13`
+  - To be worked on the branch `version/0.14`
 
 ## What has been overturned
 
@@ -59,7 +59,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-52 claims stand: 6 assumed, 2 reproduced, 42 computed, 2 derived.
+53 claims stand: 6 assumed, 2 reproduced, 42 computed, 3 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -113,6 +113,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0055](claims/C-0055.md) · computation, reproduced · With the inputs of the prompt (M_t 172.60, m_h 125.20, alpha_s 0.1180, M_W 80.3692), AVED's engine (`analysis/fastrun.py`, three-loop Standard Model running of dessert with the one-loop valley above m_rho) and AVED's inflation code with th…
 - [C-0056](claims/C-0056.md) · computation, computed · `analysis/gate/inflation_xi.py::model` and the outside `valley/inflation.py` take the valley quartic as a linear interpolation in ln mu between the 361 grid nodes and compute eta from second differences; the second derivative of a piecewis…
 - [C-0057](claims/C-0057.md) · computation, computed · (1) At the Jordan pivot of section 3.2 the closed form of the tilt 2/L - c0, L = ln(mu_piv/mu*), is 0.1754 to 0.1733 with c0 = 0.0204 and 0.1736 to 0.1715 with c0 = 0.0222, against the numerical beta_eff 0.1788 to 0.1767: 1.9 % and 2.9 % b…
+- [C-0058](claims/C-0058.md) · theorem, derived · Under assumptions (A) single valley, (B) smooth beta functions, (C) a non-degenerate tangency and (D) a fixed minimising face, stated in `proofs/C-0058.md`: (i) the valley quartic f = m g, with m the quantity FOUNDATION sets to zero and g…
 
 ## What is open, and who has to move it
 
@@ -126,13 +127,13 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.13.0 | 2026-12-09 | [I-0013](iterations/I-0013.md) | Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | The conjecture of the formulation is reduced to its assumptions: under (A) to (D) of C-0058 it is a theorem to first order in L. | no | for | [v0.13.0](https://github.com/clickbytes/AVED/tree/v0.13.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.13.0) |
 | 0.12.0 | 2026-12-09 | [I-0012](iterations/I-0012.md) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ? | The outside numbers of sections 3.1 and 3.2 are adopted as reproduced (C-0055); sections 3.3 to 3.5 stay L1 (T-0024). | no | for | [v0.12.0](https://github.com/clickbytes/AVED/tree/v0.12.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.12.0) |
 | 0.11.0 | 2026-12-09 | [I-0011](iterations/I-0011.md) | Q-0019 Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each? | The hypothesis is unchanged; no prediction or falsifier of the project changes, and the seal (`sealed/PREDICTIONS-2026-12.md`) keeps its hash. | yes | neutral | [v0.11.0](https://github.com/clickbytes/AVED/tree/v0.11.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-09 | [I-0010](iterations/I-0010.md) | Q-0018 Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)? | C-0051 recorded; Q-0018 answered (no). | no | against | [v0.10.0](https://github.com/clickbytes/AVED/tree/v0.10.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-09 | [I-0009](iterations/I-0009.md) | Q-0017 Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? | The hypothesis is unchanged; no prediction and no falsifier changes. | no | neutral | [v0.9.0](https://github.com/clickbytes/AVED/tree/v0.9.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.9.0) |
-| 0.8.0 | 2026-12-09 | [I-0008](iterations/I-0008.md) | Q-0016 Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do? | The hypothesis is unchanged. | no | neutral | [v0.8.0](https://github.com/clickbytes/AVED/tree/v0.8.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.8.0) |
 
-The 5 newest of 12. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 13. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
