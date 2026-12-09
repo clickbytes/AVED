@@ -33,7 +33,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-31 claims stand: 6 assumed, 1 reproduced, 22 computed, 2 derived.
+32 claims stand: 6 assumed, 1 reproduced, 23 computed, 2 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -66,6 +66,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0030](claims/C-0030.md) · computation, computed · With the renormalisation scale taken as mu = phi / Omega^alpha (alpha = 0 Jordan scale, alpha = 1 Einstein scale; this project's own interpolation, not the family of arXiv:2305.16208), V2 saturated, f_A = 7 x 10^10 GeV and central inputs,…
 - [C-0031](claims/C-0031.md) · computation, computed · On the grid alpha = 0 to 1 (steps of 0.1), xi = 0.03 to 1 (11 values) of the scale mu = phi / Omega^alpha, V2 saturated, central inputs, f_A = 7 x 10^10 GeV: (a) the points fill a wedge of the (n_s, r) plane between the Einstein-scale line…
 - [C-0032](claims/C-0032.md) · computation, computed · If the valley quartic touches zero at a scale mu* (which is what V2 says) and is a parabola in ln(mu) around it, then dln(quartic)/dln(mu) = 2 / ln(mu/mu*): a hyperbola in the logarithmic distance from the critical scale, with no coupling…
+- [C-0033](claims/C-0033.md) · computation, computed · With x = xi phi^2 / Mbar^2, k = 1 + 6 xi and the tilt s = dln(quartic)/dln(phi), the slow-roll expressions along the valley are g = 4/(1+x) + s; eps = xi g^2 (1+x)^2 / (2 x (1+kx)); r = 16 eps; dN/dx = (1+kx) / (2 xi (1+x)^2 g); n_s - 1 =…
 
 ## What is open, and who has to move it
 

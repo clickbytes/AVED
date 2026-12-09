@@ -181,3 +181,17 @@ def test_tilt_is_a_hyperbola_in_the_distance_from_the_critical_scale():
     for inp in ((172.60, 125.13, 0.1180), (173.14, 125.13, 0.1180), (172.06, 125.13, 0.1180)):
         m, mustar, mu, s, h, n, r = hy.row(inp, 0.1)
         assert 0.85 < s / h < 0.93
+
+
+def test_closed_form_reproduces_the_numerical_scan():
+    sys.path.insert(0, str(ROOT / "analysis" / "explore"))
+    import alpha_scan as al
+    import closed_form as cf
+    for a, xi in ((0.0, 0.1), (0.5, 0.3), (1.0, 1.0)):
+        _, _, q = al.point((a, xi))
+        n, r = cf.exact(xi, q["s"], q["N"])
+        assert abs(n - q["n_s"]) < 0.0012 and abs(r / q["r"] - 1) < 0.07
+    n0, r0 = cf.plateau(0.5, 0.0, 57.0)
+    assert abs(n0 - (1 - 2 / 57.0)) < 1e-12 and abs(r0 - 2 * 4 / (0.5 * 57.0 ** 2)) < 1e-12
+    s, xi = cf.invert(0.9743, 0.027)
+    assert 0.14 < s < 0.18 and 0.04 < xi < 0.08
