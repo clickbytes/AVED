@@ -15,14 +15,14 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, in progress, draft: this is not a release. No version has been released yet.
+**Version 0.1.0**, released 2026-12-09.
 
 ## What is happening now
 
 - Last closed iteration: [I-0001](iterations/I-0001.md) Gate of the dessert engine for SMASH under V2, and reproduction of the parent branch
   - Question: [Q-0003](questions/Q-0003.md) Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?
   - Decision: Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints.
-  - Direction of its changes: neutral
+  - Direction of its changes: against
 - Recommended next: [Q-0002](questions/Q-0002.md) Do the sources confirm every number the master prompt states, and where do they differ?
   - Needs: data
   - To be worked on the branch `version/0.2`
@@ -57,7 +57,9 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## Recent versions
 
-No version has been released yet.
+| Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.1.0 | 2026-12-09 | [I-0001](iterations/I-0001.md) | Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints. | yes | against | [v0.1.0](https://github.com/clickbytes/AVED/tree/v0.1.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.1.0) |
 
 ## What to read
 

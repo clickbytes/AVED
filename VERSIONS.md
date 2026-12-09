@@ -4,6 +4,8 @@
 
 One row per released version, newest first. Computed from `CHANGELOG.md`, the iteration and decision records and the repository address in `CITATION.cff`; no tag is read. A version is `0.Y.Z`: `Y` is the iteration, `Z` an erratum to it. The truth about a version is its tag.
 
-No version has been released yet.
+| Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.1.0 | 2026-12-09 | [I-0001](iterations/I-0001.md) | Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints. | yes | against | [v0.1.0](https://github.com/clickbytes/AVED/tree/v0.1.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.1.0) |
 
-In progress: version 0.1.0, on the branch `version/0.1`; not released.
+No version is in progress.
