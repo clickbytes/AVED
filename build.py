@@ -46,6 +46,10 @@ def main(argv):
         for label, args in SUITES:
             if label == "analyses" and not analyses_available():
                 print("\n=== %s ===\nskipped: needs numpy, scipy, pytest and the engine clone related/dessert" % label)
+                if os.environ.get("AVED_REQUIRE_ANALYSES") == "1":
+                    # The pipeline sets this: there a skipped suite is a failure, so that it cannot pass as green (T-0020).
+                    print("\nFAILED: %s (skipped where AVED_REQUIRE_ANALYSES=1 requires it)" % label)
+                    return 1
                 continue
             code = run(label, args)
             if code:
