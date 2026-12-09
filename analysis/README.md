@@ -19,6 +19,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | --- | --- | --- | --- | --- |
 | C-0052 | `analysis/v11/grid.py` | `analysis/explore/forward.py` (unchanged), the engine `related/dessert`, `analysis/v06/grid.json` (the seal's grid); central inputs, no random numbers | `python analysis/v11/grid.py` | the 44 points of both branches and both c0; at c0 = 0.0204 the 22 points equal the sealed grid to 0.0005 in n_s and 1 % in r |
 | C-0053, C-0054 | `analysis/v11/compare.py` | `analysis/v11/grid.json`; the data values as read in arXiv:2512.05108, 2503.14452, 2503.14454, 2110.00483 (S-0027, S-0031, S-0009), typed in the script with their places | `python analysis/v11/compare.py` | sigma in n_s, joint chi-squared with the BICEP/Keck half-Gaussian, the kill lines; `tests/test_v11_frame.py` regenerates both outputs byte for byte |
+| C-0055, C-0056, C-0057 | `analysis/v12/reproduce.py` | the engine `related/dessert`, `analysis/fastrun.py`, `analysis/gate/inflation_xi.py`, `analysis/v03/efolds.py`; the inputs of the H-001 prompt (S-0032) and AVED's central inputs; no random numbers | `python analysis/v12/reproduce.py` | the outside numbers of sections 3.1 and 3.2 against AVED's model, gated (plan `analysis/v12/PLAN.md`), and AVED's choices one at a time |
 
 
 ## Simulations

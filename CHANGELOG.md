@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.12.0 (2026-12-09)
+
+- [for] Iteration I-0012 (Q-0002): the numbers computed outside for the H-001 prompt (V2: delta0** and mu* at three m_rho; n_s, r and beta_eff along xi at m_rho 1e6) reproduce in AVED's own model to every digit printed, all gates passed (C-0055). AVED's central inputs move them by at most 0.0001 in n_s and 2 % in r; 2/L - c0 is 2 to 3 % below the numerical tilt (C-0057).
+- [neutral] Found on the way: the linear interpolation of the quartic between grid nodes, shared by the outside code and AVED's gate inflation code, gives an isolated spike in n_s (1.0133 for 0.9802 at one point); a smooth quartic removes it (C-0056). No sealed number uses that code.
 ## 0.11.0 (2026-12-09)
 
 - [neutral] The author adopted H-001 v1, "One tangency point", as the formulation of the hypothesis (D-0010, formulation changed; Q-0001 answered, T-0001 done): a thesis, four assumptions that are assumptions and not claims, a conjecture (T-0022), what decides and a list of falsifiers. The V2 three-meters draft stays as the operational programme. Novelty is not claimed until Gildener-Weinberg and Froggatt-Nielsen are read.
