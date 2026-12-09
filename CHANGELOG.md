@@ -6,6 +6,13 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.7.0 (2026-12-09)
+
+- [against] Iteration I-0007: the range of neutrino Yukawas reported in 0.6 (y4 up to 0.004 to 0.007) was the bracket of the solver, not the end of V2's solutions; they go on to 0.013 (C-0046). The grid of the first plan could not resolve the end; a second plan did.
+- [against] A gate failed: at the Jordan scale r does not go on falling with y4; it turns near 0.007 and rises, and n_s at xi = 1 passes the 0.986 of the seal's second falsifier (C-0047). The seal is not edited; an addendum states the corrected falsifier (D-0007, `sealed/ADDENDUM-2026-12.md`).
+- [for] V2 bounds the Yukawas of the right-handed neutrinos at about a third of SMASH's own bound in y4, a factor 1.3 in the mass of the lightest (C-0046, C-0048). The Einstein-scale predictions do not move at any y4.
+- [neutral] Vanilla leptogenesis with a hierarchical spectrum does not fit (M_1 at most 0.4 to 3.1 x 10^8 GeV); a ratio M_2/M_1 of 1.2 to 2.4 suffices by SMASH's own estimate. No leptogenesis was computed. A printed coefficient of the SMASH paper (eq. vanillaY11) is not reproduced from its own relations.
+- [neutral] Sources: LiteBIRD's abstract read (S-0030; it gives no number for r); more of S-0022 and S-0025 read and noted. The hashes of the seal and of the addendum are published in the release notes, with the author's consent of 2026-12-09.
 ## 0.6.0 (2026-12-09)
 
 - [neutral] Iteration I-0006: the predictions for n_s and r are sealed (`sealed/PREDICTIONS-2026-12.md`, D-0006) with what would refute them; the hash is recorded in the repository and published nowhere else.

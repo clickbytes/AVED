@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -24,6 +24,7 @@ Paweł Potępa
 | [D-0004](../decisions/D-0004.md) | FOUNDATION for the SMASH resident is read as criticality of the flattest valley (V2), not of the Higgs alone (F1); inflation is the HHSI branch | 2026-12-08 |
 | [D-0005](../decisions/D-0005.md) | What in the chain from V2 to (n_s, r) is published and what is this project's | 2026-12-09 |
 | [D-0006](../decisions/D-0006.md) | The predictions of the V2 valley for n_s and r are sealed as of December 2026, with what would refute them | 2026-12-09 |
+| [D-0007](../decisions/D-0007.md) | The second falsifier of the seal of December 2026 (n_s above 0.986) holds only for small neutrino Yukawas; an addendum states the corrected one | 2026-12-09 |
 
 ## 2. Claims and their evidence
 
@@ -76,6 +77,9 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0043](../claims/C-0043.md) | At summary level the Einstein-scale end of the V2 valley is 2.6 to 3.6 sigma below the ACT and SPT combinations in n_s and inside Planck 2018, and the Jordan scale is allowed for xi between about 0.04 and 0.09 | computation | computed | unknown | found in part |
 | [C-0044](../claims/C-0044.md) | The symmetry of the singlet and the axion scale do not reach n_s and r; the Yukawa couplings of the right-handed neutrinos lower r at the Jordan scale by 2 % per 0.001 of y4 and do nothing at the Einstein scale | computation | computed | unknown | not compared |
 | [C-0045](../claims/C-0045.md) | The KSVZ quark in the running of the strong coupling shifts the Higgs quartic at 10^15 GeV by as much as 0.4 to 4.3 standard errors of alpha_s, for a quark mass of 10^10 to 10^6 GeV (one-loop estimate) | computation | computed | unknown | not compared |
+| [C-0046](../claims/C-0046.md) | On the whole admissible range of the jump, V2 has a solution up to y4 = 0.0130 to 0.0133 (cut-off 300 reduced Planck masses), where the pole of the Higgs quartic ends them; with the Higgs quartic below 1 the limit is 0.0105 to 0.0110, a third of SMASH's own bound | computation | computed | unknown | found in part |
+| [C-0047](../claims/C-0047.md) | Along y4 the tensor ratio at the Jordan scale falls by 11 % up to y4 near 0.007 and then rises, to +36 % and +95 % at the last root, with n_s up to 0.997 at xi = 1; the Einstein scale does not move at any y4 | computation | computed | unknown | not compared |
+| [C-0048](../claims/C-0048.md) | V2 allows a lightest right-handed neutrino of at most 0.4 to 3.1 x 10^8 GeV for a hierarchical spectrum inside the axion window, below the 5 x 10^8 GeV of vanilla leptogenesis; a ratio M_2/M_1 of 1.2 to 2.4 is enough by SMASH's own estimate | computation | computed | unknown | found in part |
 
 ## 3. What is open
 
@@ -91,4 +95,3 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
-| [Q-0015](../questions/Q-0015.md) | Does V2 bound the Yukawa couplings of the right-handed neutrinos, and is the bound compatible with leptogenesis in SMASH? | proposed | data | The valley minimum as a function of the jump beyond 0.13 for y4 = 0.01, with a grid fine enough to tell a pole of the Higgs quartic from a genuine absence of roots; then SMASH's leptogenesis condition (S-0002, its secti… |
