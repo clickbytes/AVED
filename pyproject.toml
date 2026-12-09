@@ -7,11 +7,15 @@ requires-python = ">=3.10"
 # The framework itself (tools/, build.py, research.py, init.py) runs on the standard
 # library and needs nothing installed. Add here what the analyses need, and pin it:
 # `uv lock`, then `uv sync --locked`.
-dependencies = []
+dependencies = ["numpy>=2.0", "scipy>=1.14"]
+
+[project.optional-dependencies]
+# compiled RK4 kernel of analysis/fastkernel.py; without it analysis/fastrun.py uses its numpy path (same bits, slower)
+fast = ["numba>=0.68.1"]
 
 [dependency-groups]
 # pytest is optional: the tests are plain unittest and `python build.py --test` runs them without it.
-dev = ["pytest>=8"]
+dev = ["pytest>=8"]  # also runs the analyses suite of build.py --test
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

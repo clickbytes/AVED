@@ -21,6 +21,8 @@ SUITES = [
     ("validator and tools", ["-m", "unittest", "discover", "-s", "tests", "-t", "."]),
     ("release", ["tools/release.py", "--self-test"]),
     ("init", ["init.py", "--self-test"]),
+    # The analyses' tests are pytest functions, which unittest discovery skips without a word; they run here.
+    ("analyses", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_fastrun.py", "tests/test_pq_window.py"]),
 ]
 
 

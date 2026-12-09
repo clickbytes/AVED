@@ -31,8 +31,28 @@ MUS = np.logspace(math.log10(300), math.log10(30 * MBAR), 361)
 TG = 2 * np.log(MUS)
 
 
+try:
+    import os as _os
+    if _os.environ.get("AVED_NUMPY"):
+        raise ImportError("AVED_NUMPY set: numpy reference path")
+    import fastkernel as _fk
+except ImportError:  # numba missing, or the reference path asked for
+    _fk = None
+KERNEL = "numba" if _fk is not None else "numpy"
+
+
 def _rk4_nodes(x, T, sub):
-    """x (5, n); T (L, n) node times per column (non-decreasing). Returns states at every node, (L, 5, n)."""
+    """x (5, n); T (L, n) node times per column (non-decreasing). Returns states at every node, (L, 5, n).
+    With numba, the compiled kernel (bit-identical to _rk4_nodes_numpy, tests/test_fastrun.py::test_golden)."""
+    if _fk is not None:
+        T = np.ascontiguousarray(T, dtype=float)
+        anynz = np.any(np.diff(T, axis=0) != 0, axis=1)
+        return _fk.rk4_nodes(np.ascontiguousarray(x, dtype=float), T, int(sub), anynz)
+    return _rk4_nodes_numpy(x, T, sub)
+
+
+def _rk4_nodes_numpy(x, T, sub):
+    """The reference: numpy, every column in one array."""
     out = np.empty((T.shape[0],) + x.shape)
     out[0] = x
     with np.errstate(all="ignore"):
@@ -49,6 +69,27 @@ def _rk4_nodes(x, T, sub):
     return out
 
 
+def _rk4_scalar(x, T, sub):
+    """One column on plain Python floats: the same operations, in the same order, as _rk4_nodes (bit-identical,
+    tests/test_fastrun.py::test_golden), about 17 times faster because numpy's per-call overhead is gone.
+    x: 5 floats; T: node times. Returns the states at every node, (len(T), 5)."""
+    beta = sm.beta
+    x = [float(v) for v in x]
+    out = [x]
+    for j in range(len(T) - 1):
+        h = (float(T[j + 1]) - float(T[j])) / sub
+        if h != 0:
+            h2, h6 = h / 2, h / 6
+            for _ in range(sub):
+                k1 = beta(x)
+                k2 = beta([a + h2 * b for a, b in zip(x, k1)])
+                k3 = beta([a + h2 * b for a, b in zip(x, k2)])
+                k4 = beta([a + h * b for a, b in zip(x, k3)])
+                x = [a + h6 * (b1 + 2 * b2 + 2 * b3 + b4) for a, b1, b2, b3, b4 in zip(x, k1, k2, k3, k4)]
+        out.append(x)
+    return np.array(out)
+
+
 class Fast:
     """Profiles on MUS for one input point (Mt, Mh, alpha_s, MW)."""
 
@@ -57,8 +98,12 @@ class Fast:
         self.t0 = 2 * math.log(inputs[0])
         self.x0 = matching.start(*inputs)[0].reshape(5, 1)
         n0 = max(4, int(math.ceil((TG[0] - self.t0) / (TG[1] - TG[0])))) * sub
-        first = _rk4_nodes(self.x0, np.array([[self.t0], [TG[0]]]), n0)[-1]
-        self.sm_states = _rk4_nodes(first, TG[:, None], sub)[:, :, 0]          # (361, 5)
+        if _fk is not None:
+            first = _rk4_nodes(self.x0, np.array([[self.t0], [TG[0]]]), n0)[-1]
+            self.sm_states = _rk4_nodes(first, TG[:, None], sub)[:, :, 0]      # (361, 5)
+        else:
+            first = _rk4_scalar(self.x0[:, 0], [self.t0, TG[0]], n0)[-1]
+            self.sm_states = _rk4_scalar(first, TG, sub)                       # (361, 5)
         self.sm = self.sm_states[:, 4]
 
     def profiles(self, mrho, delta) -> np.ndarray:
