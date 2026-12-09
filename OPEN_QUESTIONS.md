@@ -81,3 +81,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0013](questions/Q-0013.md) · Which ingredients of the SMASH world does each observable need, and what does removing the most hypothetical ones change? · answered by C-0044, C-0045
 - [Q-0014](questions/Q-0014.md) · Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there? · answered by D-0005, C-0038, C-0039, C-0040, C-0041
 - [Q-0015](questions/Q-0015.md) · Does V2 bound the Yukawa couplings of the right-handed neutrinos, and is the bound compatible with leptogenesis in SMASH? · answered by C-0046, C-0047, C-0048
+- [Q-0016](questions/Q-0016.md) · Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do? · answered by C-0049
