@@ -6,13 +6,21 @@ dessert's extended.run at the engine commit of I-0001; AVED_SLOW=1 recomputes it
 import json
 import os
 import sys
+import unittest
 import warnings
 from pathlib import Path
 
-import numpy as np
-import pytest
-
 ROOT = Path(__file__).resolve().parents[1]
+# These tests need numpy, scipy, pytest and the local clone of the engine (related/dessert, not in the repository);
+# without them they are skipped, by name, rather than failing the validator's suite (which runs on the standard library).
+try:
+    import numpy as np
+    import pytest
+    import scipy  # noqa: F401
+except ImportError as e:
+    raise unittest.SkipTest(f"analyses need numpy, scipy and pytest: {e}")
+if not (ROOT / "related" / "dessert" / "src" / "dessert").is_dir():
+    raise unittest.SkipTest("analyses need the engine clone related/dessert")
 sys.path.insert(0, str(ROOT / "analysis"))
 warnings.filterwarnings("ignore")
 fr = pytest.importorskip("fastrun")
