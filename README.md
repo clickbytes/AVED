@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, released 2026-12-09.
+**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-09.
 
 ## What is happening now
 
@@ -23,9 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0003](questions/Q-0003.md) Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?
   - Decision: Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints.
   - Direction of its changes: against
+- Under way: [I-0002](iterations/I-0002.md) Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? · running · on the branch `version/0.2`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do the sources confirm every number the master prompt states, and where do they differ?
   - Needs: data
-  - To be worked on the branch `version/0.2`
+  - To be worked on the branch `version/0.3`
 
 ## What has been overturned
 
@@ -53,7 +54,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>Q-0009 Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?<br>Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0008 Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table |
+| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>Q-0009 Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?<br>Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0008 Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table<br>T-0010 Iteration 0.2: split of the work among agents (two mid-tier, one small), with packets, owners and reviews |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0009 Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) |
 | person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6)<br>T-0003 Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08 |
 

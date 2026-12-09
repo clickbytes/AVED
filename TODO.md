@@ -14,6 +14,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0004](tasks/T-0004.md) · Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables · needs data · raised in 0.1.0
 - [T-0007](tasks/T-0007.md) · S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008) · needs data · raised in 0.1.0
 - [T-0008](tasks/T-0008.md) · Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table · needs data · raised in 0.1.0
+- [T-0010](tasks/T-0010.md) · Iteration 0.2: split of the work among agents (two mid-tier, one small), with packets, owners and reviews · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 

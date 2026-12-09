@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,9 +11,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 14: 6 assumed, 1 reproduced, 4 computed, 2 derived, 1 withdrawn |
 | Questions | 8 open or proposed, of 10 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 1: 1 closed |
+| Iterations | 2: 1 running, 1 closed |
 | Sources | 19: 3 fulltext, 1 abstract, 4 extract, 11 not read |
-| Open tasks | 7, of which 4 wait for a decision or for someone outside |
+| Open tasks | 8, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 4 against, 1 for, 4 neutral |
 
 ## What has been overturned
@@ -51,7 +51,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0002](../iterations/I-0002.md) · running · Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? · on Q-0009
 
 ## What waits for a decision or for someone outside
 
