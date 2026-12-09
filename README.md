@@ -22,7 +22,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - Last closed iteration: [I-0011](iterations/I-0011.md) Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?
   - Question: [Q-0019](questions/Q-0019.md) Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?
   - Decision: The hypothesis is unchanged; no prediction or falsifier of the project changes, and the seal (`sealed/PREDICTIONS-2026-12.md`) keeps its hash.
-  - Direction of its changes: against
+  - Direction of its changes: neutral
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
   - To be worked on the branch `version/0.12`
