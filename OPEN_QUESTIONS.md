@@ -72,6 +72,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-0007), in which the scale is not chosen by hand. If neither fixes it, both rows stay in the map as a theoretical uncertainty.
 
+## Q-0019 · Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0019.md)
+
+**What would close it.** A table of each branch against each data combination (n_s in sigma, r against the BICEP/Keck bound), with kill lines written down before the computation, the c0 spread (0.0204 read, 0.0222 derived; C-0036) as a theory band, and the data values read in the papers themselves. The question is closed when each branch has a kill line in n_s and in r, and the table says which of those lines depend on DESI.
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? · answered by C-0010, C-0011
