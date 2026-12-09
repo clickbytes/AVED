@@ -9,9 +9,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 49: 6 assumed, 1 reproduced, 35 computed, 2 derived, 3 refuted, 2 withdrawn |
-| Questions | 8 open or proposed, of 16 |
+| Questions | 9 open or proposed, of 17 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 8: 8 closed |
+| Iterations | 9: 1 planned, 8 closed |
 | Sources | 30: 5 fulltext, 4 abstract, 10 extract, 11 not read |
 | Open tasks | 8, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 22 against, 14 for, 21 neutral |
@@ -83,10 +83,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
+| [Q-0017](../questions/Q-0017.md) | Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)? | proposed | data | SMASH's own definition (section 5, figure 5), and the engine's lambda = 0 and lambda_eff = 0 at SMASH's inputs, after the engine reproduces Buttazzo et al.'s printed scale at their reference point. A lambda_eff crossing… |
 
 ## Iterations under way
 
-None.
+- [I-0009](../iterations/I-0009.md) · planned · The instability scale at SMASH's inputs: lambda = 0 against lambda_eff = 0 · on Q-0017
 
 ## What waits for a decision or for someone outside
 
