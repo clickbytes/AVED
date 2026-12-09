@@ -1,6 +1,6 @@
 # AVED: the hypothesis
 
-**Version:** 0.3.0
+**Version:** 0.4.0
 
 **Status:** a research programme, not a confirmed theory. Unpublished and not peer reviewed.
 
@@ -39,11 +39,13 @@ D-0002, fixed before any computation: for each axion mass, the λ_Hσ predicted 
 
 ## What remains
 
-1. Q-0012: whether the scale of the quartic during inflation may be read at the field value above the Planck mass (prescription I) or only at the Einstein-frame scale (II); SMASH itself is tree-level (a constant quartic, what II gives), and V2 puts the model in the regime where that is not safe (C-0022, C-0025). It decides whether V2 is visible in the CMB at all: under II it is not, under I it gives r = 0.027 ± 0.005, n_s = 0.978 (C-0023).
-2. Q-0008: the same choice from the side of the two-field potential (S2, T-0007), the only calculation that does not choose by hand.
-3. Q-0011: whether the portal is large enough for the threshold (working answer: yes, by two orders, C-0028; waiting for T-0012).
-4. Q-0002: read the sources and check every number of the master prompt (step 2). Q-0007: does SMASH's λ_σ put the resident below DESSERT P10's window?
-5. Q-0010: what the scalar is, with a row for each reading (the mixing angle of C-0013 and the map of (m_A, ξ)); under both prescriptions the axion mass does not fix n_s and r (C-0022).
-6. Q-0004: the map (0.3); Q-0005: the decision table. Both wait for Q-0012.
-7. T-0013 (one-loop matching, A3), T-0014 (refit with the two-loop portal), T-0016 (what is new in the CMB side against arXiv:2504.06002), T-0017 (plan of 0.3 with gates).
-8. Q-0001: the formulation, the author's decision on the pull request of `version/0.1`.
+1. Q-0012: the share of the running that the inflaton feels, between the Einstein scale (none) and the Jordan scale (all). Given the share, the chain from V2 to (n_s, r) is a result (C-0034 to C-0037); the share itself is fixed by no calculation inside the model, only by a measurement of r (C-0033) or by a principle about the ultraviolet.
+2. The literature in full, and one printed number of S-0024 reproduced with the closed form (T-0012, T-0016); the family of scales of arXiv:2305.16208 in place of this project's interpolation.
+3. N from the reheating history, a likelihood comparison with the data, and the sealed predictions (T-0017).
+4. Q-0011: whether the portal is large enough for the threshold (working answer: yes, C-0028; waiting for the equations with their symbols).
+5. Q-0013: which ingredient each observable needs (the permutation table). Q-0010: what the scalar is.
+6. Q-0002, Q-0007: the numbers of the master prompt against the sources.
+7. T-0013 (one-loop matching), T-0014 (refit with the two-loop portal, source records), T-0007 (the valley in two fields: checks the single-field approximation, not the share).
+8. Q-0001: the formulation, the author's decision.
+
+Names: "prescription I" in this file is the Jordan scale (mu = phi) and "prescription II" the Einstein scale (mu = phi/Omega); the literature numbers them the other way (S-0024).

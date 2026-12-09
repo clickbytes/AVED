@@ -1,0 +1,11 @@
+D1r: 60 points, 59 computed; forward with the cut against numerical with the cut: dn_s -0.0000 to +0.0000, dr/r -0.3% to +0.0%
+     surviving share +0.017 to +0.235; for xi <= 0.15 (26 points) at most +0.036; rank correlation with xi +0.82
+     share from the forward model +0.020 to +0.237; share of the e-folds below the cut 0.04 to 0.21; rank correlation of the surviving share with it +0.78
+     xi 0.03 to 0.15: 26 points, surviving share +0.017 to +0.036, e-folds below the cut 0.04 to 0.06
+     xi 0.15 to 0.30: 10 points, surviving share +0.025 to +0.063, e-folds below the cut 0.06 to 0.09
+     xi 0.30 to 0.60: 14 points, surviving share +0.056 to +0.185, e-folds below the cut 0.09 to 0.16
+     xi 0.60 to 1.00:  9 points, surviving share +0.125 to +0.235, e-folds below the cut 0.13 to 0.21
+D4r: 80 profiles, 77 computed (3 refused); mu* below 1e16: 62 profiles, 245 values, ratio 0.9927 to 1.0105
+     mu* at or above 1e16: 15 profiles, 35 values, ratio 0.9736 to 1.0068
+
+gates: D1r-a PASS, D1r-b PASS, D1r-c PASS, D4r-a PASS

@@ -12,3 +12,5 @@ With a constant quartic and xi = 100 to 10000, prescription II, the inherited `i
 0.9678, 0.0030 at N = 60), and `efolds.model_smash` gives n_s = 0.9656, r = 0.0034 at N = 56.07. The leading formulas 1 - 2/N and 12/N^2 give 0.9636 and 0.0040 at N = 55;
 they are the first term of an expansion and the exact end of inflation shifts N by about 3. The values 0.965 and 0.0035 at N = 55 are the ones usually quoted for
 Higgs and Starobinsky inflation; this is from memory of the literature, not from a source read here, and no tolerance was set. It is a plausibility check, not a validation.
+
+**Erratum on names, 2026-12-09 (I-0004):** in this file "prescription I" means the Jordan scale (mu = phi) and "prescription II" the Einstein scale (mu = phi/Omega). The literature numbers them the other way (S-0024: its prescription I is the Einstein-frame scale). No number of this file changes.

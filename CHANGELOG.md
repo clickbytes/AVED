@@ -6,6 +6,28 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.4.0 (2026-12-09)
+
+- [for] Iteration I-0004: the chain from V2 to (n_s, r) is a result. The forward model agrees with the numerical calculation on 198 of 198 comparable new points (0.0003 in n_s, 2.3 % in r; C-0034), also on the two-loop profile (C-0037), and its one constant follows from the one-loop beta functions at the critical scale (0.0222 derived against 0.0204 read off; C-0036).
+- [against] Two gates failed and were repaired by new plans, not by looser tolerances. The Planck test does not hold "everywhere": the surviving share is 2 to 4 % for xi up to 0.15 but up to 27 % near xi = 1, explained by the e-folds spent below the cut (C-0035; C-0029 refuted in its general form). The hyperbola is 3.1 % off on a profile at the edge of where V2 has a solution; it holds to 1.1 % for mu* below 10^16 GeV (C-0036; C-0032 refuted in its general form).
+- [against] With the inputs varied, r reaches 0.062 and 3.7 % of points exceed 0.036: the upper limit in r of the wedge holds only at the central inputs. The low edge (r at least 0.0065 where n_s is 0.9725 or more) and the limit n_s below 0.986 hold on 297 points (C-0031).
+- [neutral] The V2 solver refuses where the Standard Model is nearly stable instead of returning a spurious jump: 0.65 % of the input draws (T-0018 done; golden tests unchanged). Erratum on the names of the two scales in 34 files.
+- [for] The forward model (mu* from V2, tilt 2/L - 0.0204, closed slow roll) agrees with the numerical calculation on 59 of 59 comparable hold-out points fixed before the run, to 0.0002 in n_s and 2.1 % in r (C-0034, plan frozen at 43ea3f3). The script printed two gates as failed by counting the one point where both calculations fail; the plan's rule and the reading are in `analysis/v04/READING.md`.
+- [against] The mathematics of the hyperbola and of the closed forms is in the literature on critical Higgs inflation (S-0024); what is this project's is the zero minimum of V2 on the valley, the offset and the test. The same source leaves the choice of frame open, so the two-field potential cannot settle Q-0012, against what earlier notes said.
+- [neutral] This project's labels "prescription I/II" were the reverse of the literature's (confirmed in S-0024). T-0018: the V2 solver misbehaves where the Standard Model is nearly stable.
+
+- [for] A closed form: n_s and r of the V2 valley follow in slow roll from the tilt s, xi and N alone, to 0.0009 and 6 % over the 121 points of the scan, and the map inverts, so a measured (n_s, r) reads off s and xi (C-0033). What stays open is only which share of the hyperbola of C-0032 the inflaton feels (Q-0012).
+
+- [for] At V2 the tilt of the valley quartic is a hyperbola in the distance from the critical scale, 0.89 x 2 / ln(mu/mu*), to 3 % over 20 fixed points and a factor 400 in mu*: no coupling enters it, which is why the inputs act through one number (C-0032, explains C-0023 and C-0025).
+
+- [for] Whatever the scale between the Einstein and the Jordan one, the V2 valley fills a wedge of the (n_s, r) plane: at the n_s of ACT it needs r above 0.007, and nothing lies above n_s = 0.986 or r = 0.034. A falsifier that does not wait for Q-0012 (C-0031).
+- [against] The running of the spectral index is the plateau value (-0.0004 to -0.0006) at every scale and cannot serve as the third observable; n_s and r fix (scale, xi) and test nothing by themselves (C-0031).
+
+- [neutral] In the interpolating scale mu = phi / Omega^alpha the n_s of ACT with lensing fixes a curve in (alpha, xi), not a point, and r along it runs from 0.027 to 0.008; the pure Einstein scale is 2.5 to 2.8 sigma low for every xi, the pure Jordan scale is more than 2 sigma high from xi = 0.2 (C-0030).
+
+- [against] The Planck test: with the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears (0 to 2 % survives; 15 to 18 % with the cut at 10 reduced Planck masses). Inflation ends at 2.3 to 2.5 reduced Planck masses, so the prediction r = 0.027, n_s = 0.978 is made entirely by running read above the Planck mass (C-0029). It does not refute it; it makes Q-0012 the whole question.
+- [neutral] Two agent prompts of another assistant kept under `reviews/` (S-0023): their numbers agree with this project's where they can be compared; the permutation of ingredients opened as Q-0013. Scale names from here on: Jordan scale (mu = phi, formerly "prescription I") and Einstein scale (mu = phi/Omega, formerly "II").
+
 ## 0.3.0 (2026-12-09)
 
 - [for] The portal is large enough for the threshold to act, in the sense of Ballesteros and Tamarit: the scale that grows as the portal vanishes is 12 to 50 times under the instability scale at the V2 fixed points, and the portal is 140 to 2600 times above the value at which it would fail (C-0028; conditional on the definition of the scale, whose symbols were lost in the text read: S-0022, T-0012). Q-0011 working answer: large enough.

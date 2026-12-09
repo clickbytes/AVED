@@ -81,3 +81,6 @@ def fixed_points_parallel(combos, workers=6, **kw):
         parts = list(ex.map(_chunk, [(c, kw) for c in chunks]))
     by = {tuple(r["combo"]): r for part in parts for r in part}
     return [by[tuple([p, xi, fA])] for p, xi, fA in combos]
+
+# Scale names (erratum of 2026-12-09, I-0004): "prescription I" / presc "I" in this file is the Jordan scale (mu = phi), "II" the Einstein scale
+# (mu = phi/Omega); the literature numbers them the other way (S-0024).
