@@ -123,3 +123,14 @@ def test_slope_of_the_v2_quartic_against_the_published_family():
     t3 = ef.model_smash(0.1, lambda x: 1 + 0.03 * np.log(x / ef.M), "I")
     assert t3["n_s"] > t0["n_s"] and t3["r"] > t0["r"] and 0.9675 < t3["n_s"] < 0.9695
     assert q["n_s"] > ef.model_smash(0.1, lambda x: 1 + 0.2 * np.log(x / ef.M), "I")["n_s"]
+
+
+def test_portal_is_far_above_the_scale_where_the_threshold_fails():
+    f = _fast()
+    LI = float(fr.lambda_I(f.sm, f.mus))
+    q = ef.fixed_point(f, "II", 0.1, smooth=True)
+    m = q["m_rho"]
+    d = float(fr.v2(f, [m])[0])
+    lhs = (d / 2) ** 0.5 * m / 7e10
+    assert 2e10 < LI < 6e10
+    assert m / lhs ** 0.5 < 0.1 * LI and lhs / (m / LI) ** 2 > 100

@@ -56,6 +56,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0025](../claims/C-0025.md) | At the inflationary scales the valley quartic of V2 is a 96 to 98 percent cancellation between lambda_H and delta, which amplifies a relative change of lambda_H or delta by 25 to 47, so SMASH's tree-level treatment of inflation does not apply to the V2 regime | computation | computed | unknown | found in part |
 | [C-0026](../claims/C-0026.md) | Under prescription I with V2 the bound r < 0.032 and the n_s of ACT with DESI together leave xi between about 0.04 and 0.15 and r between 0.026 and 0.031, while prescription II is 3.3 sigma below ACT with DESI DR2 at every xi | computation | computed | unknown | not compared |
 | [C-0027](../claims/C-0027.md) | The quartic of the V2 valley runs at 0.17 to 0.22 per e-fold at the inflationary scales, seven times the largest relative loop slope (3 percent) of the published family that raises n_s towards ACT, and lies beyond it in the direction that family predicts | computation | computed | unknown | found in part |
+| [C-0028](../claims/C-0028.md) | At the V2 fixed points the scale of Ballesteros and Tamarit below which the threshold works is 12 to 50 times under the instability scale, and the portal is 140 to 2600 times above the value at which it would fail | computation | computed | unknown | found in part |
 
 ## 3. What is open
 

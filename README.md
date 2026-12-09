@@ -33,7 +33,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-26 claims stand: 6 assumed, 1 reproduced, 17 computed, 2 derived.
+27 claims stand: 6 assumed, 1 reproduced, 18 computed, 2 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -61,6 +61,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0025](claims/C-0025.md) · computation, computed · At the central inputs with V2 saturated (m_ρ = 2.70 × 10⁶ GeV, δ₀** = 0.0761), the valley quartic is λ_σ(μ) (1 − δ(μ)/λ_H(μ)), and δ/λ_H = 0.9991, 0.9961, 0.9792, 0.9736, 0.9668, 0.9629, 0.9602 at μ = 1.05 × 10⁻⁴, 0.01, 0.955, 2.9, 9.9, 19…
 - [C-0026](claims/C-0026.md) · computation, computed · At the central inputs, V2 saturated, f_A = 7 × 10¹⁰ GeV, corrected setup (C-0020 to C-0022), for ξ = 0.005, 0.01, 0.02, 0.03, 0.05, 0.07, 0.1: prescription I has n_s = 0.9614, 0.9647, 0.9682, 0.9705, 0.9738, 0.9760, 0.9782 and r = 0.092, 0…
 - [C-0027](claims/C-0027.md) · computation, computed · Gialamas, Karam, Racioppi and Raidal (arXiv:2504.06002, S-0020) take the quartic of a non-minimally coupled model as λ_eff(φ) = λ(M_P)[1 + δ ln(φ/M_P)] with δ = 0.1 %, 1 % and 3 %, and find that larger δ gives larger n_s and r, towards ACT.
+- [C-0028](claims/C-0028.md) · computation, computed · Ballesteros and Tamarit (S-0022) find that the threshold stabilisation needs the Standard Model instability scale Λ_I to be above the scale Λ̂_th = √(2|m_S²|/λ_SH) (their eq.
 
 ## What is open, and who has to move it
 

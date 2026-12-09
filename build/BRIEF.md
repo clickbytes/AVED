@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 27: 6 assumed, 1 reproduced, 17 computed, 2 derived, 1 withdrawn |
+| Claims | 28: 6 assumed, 1 reproduced, 18 computed, 2 derived, 1 withdrawn |
 | Questions | 9 open or proposed, of 12 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 2: 2 closed |
-| Sources | 21: 3 fulltext, 2 abstract, 5 extract, 11 not read |
+| Sources | 22: 3 fulltext, 2 abstract, 6 extract, 11 not read |
 | Open tasks | 12, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 9 against, 4 for, 10 neutral |
+| Changes, by the way each cut | 9 against, 5 for, 11 neutral |
 
 ## What has been overturned
 
@@ -48,6 +48,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0025](../claims/C-0025.md) · computation, computed · At the central inputs with V2 saturated (m_ρ = 2.70 × 10⁶ GeV, δ₀** = 0.0761), the valley quartic is λ_σ(μ) (1 − δ(μ)/λ_H(μ)), and δ/λ_H = 0.9991, 0.9961, 0.9792, 0.9736, 0.9668, 0.9629, 0.9602 at μ = 1.05 × 10⁻⁴, 0.01, 0.955, 2.9, 9.9, 19.2, 30 M̄. A relativ…
 - [C-0026](../claims/C-0026.md) · computation, computed · At the central inputs, V2 saturated, f_A = 7 × 10¹⁰ GeV, corrected setup (C-0020 to C-0022), for ξ = 0.005, 0.01, 0.02, 0.03, 0.05, 0.07, 0.1: prescription I has n_s = 0.9614, 0.9647, 0.9682, 0.9705, 0.9738, 0.9760, 0.9782 and r = 0.092, 0.061, 0.041, 0.034,…
 - [C-0027](../claims/C-0027.md) · computation, computed · Gialamas, Karam, Racioppi and Raidal (arXiv:2504.06002, S-0020) take the quartic of a non-minimally coupled model as λ_eff(φ) = λ(M_P)[1 + δ ln(φ/M_P)] with δ = 0.1 %, 1 % and 3 %, and find that larger δ gives larger n_s and r, towards ACT. At the central inp…
+- [C-0028](../claims/C-0028.md) · computation, computed · Ballesteros and Tamarit (S-0022) find that the threshold stabilisation needs the Standard Model instability scale Λ_I to be above the scale Λ̂_th = √(2|m_S²|/λ_SH) (their eq. 5.23, read with its symbols missing), which grows without bound as the portal vanish…
 
 ## Open questions
 
