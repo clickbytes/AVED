@@ -1,9 +1,13 @@
 """Checks of analysis/v02/beta2.py (two-loop scalar beta functions of SMASH)."""
 
 import sys
+import unittest
 from pathlib import Path
 
-import numpy as np
+try:
+    import numpy as np
+except ImportError as e:
+    raise unittest.SkipTest(f"analyses need numpy: {e}")
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "analysis" / "v02"))
