@@ -66,14 +66,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent, Q-0008, Q-0009); ΔN_eff from a light Goldstone (PQ, majoron); neutrino masses tied to v_σ (B−L); nothing below 10¹⁰ GeV (multiple-point principle, metastability). The question closes when the decision table of Q-0005 has a row per reading.
 
-## Q-0011 · Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)?
-
-**Status:** proposed · **Needs:** author · [record](questions/Q-0011.md)
-
-**Blocked by:** Q-0010
-
-**What would close it.** The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (the map loses that region), or the paper holds no such bound (the report's statement is withdrawn).
-
 ## Q-0012 · Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0012.md)
@@ -91,3 +83,5 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0003](questions/Q-0003.md) · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? · answered by C-0010, C-0011
 - [Q-0006](questions/Q-0006.md) · Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? · answered by C-0008
 - [Q-0009](questions/Q-0009.md) · Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? · answered by C-0015
+- [Q-0011](questions/Q-0011.md) · Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)? · answered by C-0041
+- [Q-0014](questions/Q-0014.md) · Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there? · answered by D-0005, C-0038, C-0039, C-0040, C-0041

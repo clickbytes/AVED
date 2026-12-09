@@ -6,6 +6,12 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.5.0 (2026-12-09)
+
+- [for] Iteration I-0005: this project's slow-roll expressions reproduce the numbers printed by Hamada, Kawai, Oda and Park for the Jordan scale (N = 50.3 and 65.1 against 50 and 65; xi = 187 and 240 against 190 and 240; the critical quartic, the saddle and the end of inflation), the first test of them against something this project did not write (C-0038), and the first-order shifts printed by Gialamas et al. (C-0039).
+- [against] The mathematics of the chain is not new (D-0005): the squared-logarithm quartic, the closed slow roll for mu = phi, the first-order shifts and the family of scales mu = phi/Omega^alpha are all published. This project's own are V2 on the SMASH valley, the offset and its derivation, the forward chain with its tests, and the wedge.
+- [against] The comparison with Table 1 of arXiv:2305.16208 failed its gate twice (rows 0.8 and 1.3); the plateau form with one tilt follows that table only within 0.2 of alpha = 1 (C-0040). Four of the six papers were read in part, not in full.
+- [neutral] The portal: the scale of Ballesteros and Tamarit exists only for a positive portal; for the negative portal of V2 the line of minima never ends and the tree-level condition along it is the inequality V2 saturates (C-0041). C-0028 withdrawn (its scale was also a factor sqrt(2) too high). Q-0011 and Q-0014 answered; T-0012 and T-0016 done.
 ## 0.4.0 (2026-12-09)
 
 - [for] Iteration I-0004: the chain from V2 to (n_s, r) is a result. The forward model agrees with the numerical calculation on 198 of 198 comparable new points (0.0003 in n_s, 2.3 % in r; C-0034), also on the two-loop profile (C-0037), and its one constant follows from the one-loop beta functions at the critical scale (0.0222 derived against 0.0204 read off; C-0036).

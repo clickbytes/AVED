@@ -2,23 +2,24 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 37: 6 assumed, 1 reproduced, 25 computed, 2 derived, 2 refuted, 1 withdrawn |
-| Questions | 10 open or proposed, of 13 |
-| Decisions | 4 in force, 0 superseded |
-| Iterations | 4: 4 closed |
-| Sources | 24: 4 fulltext, 2 abstract, 7 extract, 11 not read |
-| Open tasks | 12, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 14 against, 10 for, 15 neutral |
+| Claims | 41: 6 assumed, 1 reproduced, 28 computed, 2 derived, 2 refuted, 2 withdrawn |
+| Questions | 9 open or proposed, of 14 |
+| Decisions | 5 in force, 0 superseded |
+| Iterations | 5: 5 closed |
+| Sources | 26: 5 fulltext, 2 abstract, 8 extract, 11 not read |
+| Open tasks | 10, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 16 against, 11 for, 16 neutral |
 
 ## What has been overturned
 
 - [C-0001](../claims/C-0001.md) · withdrawn · Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1)
+- [C-0028](../claims/C-0028.md) · withdrawn · At the V2 fixed points the scale of Ballesteros and Tamarit below which the threshold works is 12 to 50 times under the instability scale, and the portal is 140 to 2600 times above the value at which it would fail
 - [C-0029](../claims/C-0029.md) · refuted · With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck masses
 - [C-0032](../claims/C-0032.md) · refuted · At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it
 
@@ -50,7 +51,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0025](../claims/C-0025.md) · computation, computed · At the central inputs with V2 saturated (m_ρ = 2.70 × 10⁶ GeV, δ₀** = 0.0761), the valley quartic is λ_σ(μ) (1 − δ(μ)/λ_H(μ)), and δ/λ_H = 0.9991, 0.9961, 0.9792, 0.9736, 0.9668, 0.9629, 0.9602 at μ = 1.05 × 10⁻⁴, 0.01, 0.955, 2.9, 9.9, 19.2, 30 M̄. A relativ…
 - [C-0026](../claims/C-0026.md) · computation, computed · At the central inputs, V2 saturated, f_A = 7 × 10¹⁰ GeV, corrected setup (C-0020 to C-0022), for ξ = 0.005, 0.01, 0.02, 0.03, 0.05, 0.07, 0.1: prescription I has n_s = 0.9614, 0.9647, 0.9682, 0.9705, 0.9738, 0.9760, 0.9782 and r = 0.092, 0.061, 0.041, 0.034,…
 - [C-0027](../claims/C-0027.md) · computation, computed · Gialamas, Karam, Racioppi and Raidal (arXiv:2504.06002, S-0020) take the quartic of a non-minimally coupled model as λ_eff(φ) = λ(M_P)[1 + δ ln(φ/M_P)] with δ = 0.1 %, 1 % and 3 %, and find that larger δ gives larger n_s and r, towards ACT. At the central inp…
-- [C-0028](../claims/C-0028.md) · computation, computed · Ballesteros and Tamarit (S-0022) find that the threshold stabilisation needs the Standard Model instability scale Λ_I to be above the scale Λ̂_th = √(2|m_S²|/λ_SH) (their eq. 5.23, read with its symbols missing), which grows without bound as the portal vanish…
 - [C-0030](../claims/C-0030.md) · computation, computed · With the renormalisation scale taken as mu = phi / Omega^alpha (alpha = 0 Jordan scale, alpha = 1 Einstein scale; this project's own interpolation, not the family of arXiv:2305.16208), V2 saturated, f_A = 7 x 10^10 GeV and central inputs, the fixed points ove…
 - [C-0031](../claims/C-0031.md) · computation, computed · On the grid alpha = 0 to 1 (steps of 0.1), xi = 0.03 to 1 (11 values) of the scale mu = phi / Omega^alpha, V2 saturated, central inputs, f_A = 7 x 10^10 GeV: (a) the points fill a wedge of the (n_s, r) plane between the Einstein-scale line (n_s = 0.9647 to 0.…
 - [C-0033](../claims/C-0033.md) · computation, computed · With x = xi phi^2 / Mbar^2, k = 1 + 6 xi and the tilt s = dln(quartic)/dln(phi), the slow-roll expressions along the valley are g = 4/(1+x) + s; eps = xi g^2 (1+x)^2 / (2 x (1+kx)); r = 16 eps; dN/dx = (1+kx) / (2 xi (1+x)^2 g); n_s - 1 = -2 eps + [xi (1+x)^2…
@@ -58,6 +58,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0035](../claims/C-0035.md) · computation, computed · With the valley quartic frozen above 1.22 x 10^19 GeV and the Jordan scale, the share of the n_s shift (Jordan minus Einstein) that survives is, over 59 points with the inputs drawn from their errors and xi log-uniform in 0.03 to 1: 0.017 to 0.036 for xi up t…
 - [C-0036](../claims/C-0036.md) · computation, computed · With t = ln(mu) and P = 16 pi^2, the cancelled factor c = 1 - delta/lambda_H of the valley obeys c′ = (1 - c) h, h = beta_lambda/lambda_H - 2 gamma + 8 delta/P, gamma = (12 lambda_H + 6 y_t^2 - 4.5 g_2^2 - 0.9 g_1^2)/P. At the critical scale of V2 both c and…
 - [C-0037](../claims/C-0037.md) · computation, computed · On a profile in which the portal and the singlet quartic run at two loops (the Appendix of SMASH as transcribed in `analysis/v02/beta2.py`), with the resident mass kept from the one-loop fixed point, over 23 computed points of 24 drawn before the run (inputs…
+- [C-0038](../claims/C-0038.md) · computation, computed · For the potential of Hamada, Kawai, Oda and Park with mu = phi (their prescription II, the Jordan scale), lambda = lambda_min + beta_2/(16 pi^2)^2 ln^2(X/c), beta_2 = 0.5, c = 1, lambda_min at its critical value, this project's expressions (g = 4/(1+x) + s; e…
+- [C-0039](../claims/C-0039.md) · computation, computed · For a quartic with a constant tilt delta read at the Jordan-frame field, lambda(1 + delta ln(phi/M_P)), the plateau form of C-0033 expanded to first order in delta gives n_s - n_s(tree) = 2 xi delta/(1 + 6 xi) and r - r(tree) = 4 delta/N, which are the two ex…
+- [C-0040](../claims/C-0040.md) · computation, computed · (1) By reading: the alpha-frames of McDonald (S-0025) divide the masses in the logarithm by Omega^alpha, with alpha = 1 the Einstein frame and alpha = 0 the Jordan frame; this is the family mu = phi/Omega^alpha of C-0030 and C-0031, so between 0 and 1 the wed…
+- [C-0041](../claims/C-0041.md) · computation, computed · In the potential of Ballesteros and Tamarit (S-0022) the line of singlet minima ends at h^2 = 2|m_S^2|/lambda_SH for a positive portal, which defines their scale hat-Lambda_th; for a negative portal the paper states that the line runs for all S^2 above its va…
 
 ## Open questions
 
@@ -70,7 +74,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
-| [Q-0011](../questions/Q-0011.md) | Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)? | proposed | author | The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (t… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
 | [Q-0013](../questions/Q-0013.md) | Which ingredients of the SMASH world does each observable need, and what does removing the most hypothetical ones change? | proposed | data | A sensitivity table with one row per ingredient switched alone and one column per observable, each cell computed or marked "no effect by construction", written as a plan with its rows fixed before the runs; and for the… |
 
@@ -87,19 +90,9 @@ None.
 
 ## Latest released changes
 
-**0.4.0 (2026-12-09)**
+**0.5.0 (2026-12-09)**
 
-- [for] Iteration I-0004: the chain from V2 to (n_s, r) is a result. The forward model agrees with the numerical calculation on 198 of 198 comparable new points (0.0003 in n_s, 2.3 % in r; C-0034), also on the two-loop profile (C-0037), and its one constant follows from the one-loop beta functions at the critical scale (0.0222 derived against 0.0204 read off; C-0036).
-- [against] Two gates failed and were repaired by new plans, not by looser tolerances. The Planck test does not hold "everywhere": the surviving share is 2 to 4 % for xi up to 0.15 but up to 27 % near xi = 1, explained by the e-folds spent below the cut (C-0035; C-0029 refuted in its general form). The hyperbola is 3.1 % off on a profile at the edge of where V2 has a solution; it holds to 1.1 % for mu* below 10^16 GeV (C-0036; C-0032 refuted in its general form).
-- [against] With the inputs varied, r reaches 0.062 and 3.7 % of points exceed 0.036: the upper limit in r of the wedge holds only at the central inputs. The low edge (r at least 0.0065 where n_s is 0.9725 or more) and the limit n_s below 0.986 hold on 297 points (C-0031).
-- [neutral] The V2 solver refuses where the Standard Model is nearly stable instead of returning a spurious jump: 0.65 % of the input draws (T-0018 done; golden tests unchanged). Erratum on the names of the two scales in 34 files.
-- [for] The forward model (mu* from V2, tilt 2/L - 0.0204, closed slow roll) agrees with the numerical calculation on 59 of 59 comparable hold-out points fixed before the run, to 0.0002 in n_s and 2.1 % in r (C-0034, plan frozen at 43ea3f3). The script printed two gates as failed by counting the one point where both calculations fail; the plan's rule and the reading are in `analysis/v04/READING.md`.
-- [against] The mathematics of the hyperbola and of the closed forms is in the literature on critical Higgs inflation (S-0024); what is this project's is the zero minimum of V2 on the valley, the offset and the test. The same source leaves the choice of frame open, so the two-field potential cannot settle Q-0012, against what earlier notes said.
-- [neutral] This project's labels "prescription I/II" were the reverse of the literature's (confirmed in S-0024). T-0018: the V2 solver misbehaves where the Standard Model is nearly stable.
-- [for] A closed form: n_s and r of the V2 valley follow in slow roll from the tilt s, xi and N alone, to 0.0009 and 6 % over the 121 points of the scan, and the map inverts, so a measured (n_s, r) reads off s and xi (C-0033). What stays open is only which share of the hyperbola of C-0032 the inflaton feels (Q-0012).
-- [for] At V2 the tilt of the valley quartic is a hyperbola in the distance from the critical scale, 0.89 x 2 / ln(mu/mu*), to 3 % over 20 fixed points and a factor 400 in mu*: no coupling enters it, which is why the inputs act through one number (C-0032, explains C-0023 and C-0025).
-- [for] Whatever the scale between the Einstein and the Jordan one, the V2 valley fills a wedge of the (n_s, r) plane: at the n_s of ACT it needs r above 0.007, and nothing lies above n_s = 0.986 or r = 0.034. A falsifier that does not wait for Q-0012 (C-0031).
-- [against] The running of the spectral index is the plateau value (-0.0004 to -0.0006) at every scale and cannot serve as the third observable; n_s and r fix (scale, xi) and test nothing by themselves (C-0031).
-- [neutral] In the interpolating scale mu = phi / Omega^alpha the n_s of ACT with lensing fixes a curve in (alpha, xi), not a point, and r along it runs from 0.027 to 0.008; the pure Einstein scale is 2.5 to 2.8 sigma low for every xi, the pure Jordan scale is more than 2 sigma high from xi = 0.2 (C-0030).
-- [against] The Planck test: with the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears (0 to 2 % survives; 15 to 18 % with the cut at 10 reduced Planck masses). Inflation ends at 2.3 to 2.5 reduced Planck masses, so the prediction r = 0.027, n_s = 0.978 is made entirely by running read above the Planck mass (C-0029). It does not refute it; it makes Q-0012 the whole question.
-- [neutral] Two agent prompts of another assistant kept under `reviews/` (S-0023): their numbers agree with this project's where they can be compared; the permutation of ingredients opened as Q-0013. Scale names from here on: Jordan scale (mu = phi, formerly "prescription I") and Einstein scale (mu = phi/Omega, formerly "II").
+- [for] Iteration I-0005: this project's slow-roll expressions reproduce the numbers printed by Hamada, Kawai, Oda and Park for the Jordan scale (N = 50.3 and 65.1 against 50 and 65; xi = 187 and 240 against 190 and 240; the critical quartic, the saddle and the end of inflation), the first test of them against something this project did not write (C-0038), and the first-order shifts printed by Gialamas et al. (C-0039).
+- [against] The mathematics of the chain is not new (D-0005): the squared-logarithm quartic, the closed slow roll for mu = phi, the first-order shifts and the family of scales mu = phi/Omega^alpha are all published. This project's own are V2 on the SMASH valley, the offset and its derivation, the forward chain with its tests, and the wedge.
+- [against] The comparison with Table 1 of arXiv:2305.16208 failed its gate twice (rows 0.8 and 1.3); the plateau form with one tilt follows that table only within 0.2 of alpha = 1 (C-0040). Four of the six papers were read in part, not in full.
+- [neutral] The portal: the scale of Ballesteros and Tamarit exists only for a positive portal; for the negative portal of V2 the line of minima never ends and the tree-level condition along it is the inequality V2 saturates (C-0041). C-0028 withdrawn (its scale was also a factor sqrt(2) too high). Q-0011 and Q-0014 answered; T-0012 and T-0016 done.
