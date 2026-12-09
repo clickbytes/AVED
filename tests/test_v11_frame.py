@@ -87,14 +87,32 @@ def test_kill_lines():
     assert all(x["bao"] != "none" for x in c["einstein_line_by_set"] if x["killed_k3"])
 
 
-def _bytes_after_rerun(script, outputs):
-    before = {o: (V11 / o).read_bytes() for o in outputs}
+def _close(a, b, rel=1e-9):
+    """Equal as numbers within rel (floating-point noise differs between platforms); equal as everything else."""
+    if isinstance(a, dict):
+        return a.keys() == b.keys() and all(_close(a[k], b[k], rel) for k in a)
+    if isinstance(a, list):
+        return len(a) == len(b) and all(_close(x, y, rel) for x, y in zip(a, b))
+    if isinstance(a, float) or isinstance(b, float):
+        return abs(a - b) <= rel * max(1.0, abs(a), abs(b))
+    return a == b
+
+
+def _text(path):
+    """The printed table with the sign of a printed zero removed: -0.00000 and +0.00000 are one number."""
+    return re.sub(r"[+-](0\.0+%?)(?=\s|$)", r"\1", Path(path).read_text(encoding="utf-8"), flags=re.M)
+
+
+def _rerun(script, outputs):
+    before = {o: (V11 / o).read_text(encoding="utf-8") for o in outputs}
+    saved = {o: (_load(o) if o.endswith(".json") else _text(V11 / o)) for o in outputs}
     subprocess.run([sys.executable, str(V11 / script)], cwd=ROOT, check=True, capture_output=True)
-    return before, {o: (V11 / o).read_bytes() for o in outputs}
+    return saved, {o: (_load(o) if o.endswith(".json") else _text(V11 / o)) for o in outputs}, before
 
 
 def test_tables_are_regenerated_by_their_scripts():
-    """A table is written by its script: a rerun gives the saved files, byte for byte."""
+    """A table is written by its script: a rerun gives the saved numbers (to 1e-9; the sign of a printed zero is noise), and the printed table text is the same."""
     for script, outs in (("grid.py", ["grid_output.txt", "grid.json"]), ("compare.py", ["compare_output.txt", "compare.json"])):
-        before, after = _bytes_after_rerun(script, outs)
-        assert before == after, script
+        saved, new, _ = _rerun(script, outs)
+        for o in outs:
+            assert _close(saved[o], new[o]) if o.endswith(".json") else saved[o] == new[o], (script, o)
