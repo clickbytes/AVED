@@ -14,7 +14,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** open · **Needs:** data · [record](questions/Q-0002.md)
 
-**Blocks:** Q-0003
+**Blocks:** Q-0004, Q-0005
 
 **What would close it.** Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (in a task or the iteration's method) and a report to the author (⛔ of step 2).
 
@@ -22,9 +22,9 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
 
-**Blocked by:** Q-0003, Q-0006, Q-0007, Q-0008, Q-0009
+**Blocked by:** Q-0002
 
-**Blocks:** Q-0005
+**Blocks:** Q-0006, Q-0008
 
 **What would close it.** A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002.
 
@@ -32,7 +32,9 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0005.md)
 
-**Blocked by:** Q-0004, Q-0010
+**Blocked by:** Q-0002
+
+**Blocks:** Q-0007
 
 **What would close it.** Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements.
 
@@ -40,9 +42,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** open · **Needs:** data · [record](questions/Q-0007.md)
 
-**Blocked by:** Q-0006
-
-**Blocks:** Q-0004
+**Blocked by:** Q-0005
 
 **What would close it.** The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of Q-0003 covers that range.
 
@@ -50,7 +50,9 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0008.md)
 
-**Blocks:** Q-0004
+**Blocked by:** Q-0004
+
+**Blocks:** Q-0009
 
 **What would close it.** The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full text. Closed by "I", "II", or "undecided, both maps kept".
 
@@ -58,13 +60,17 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** open · **Needs:** data · [record](questions/Q-0010.md)
 
-**Blocks:** Q-0005
+**Blocked by:** Q-0009
+
+**Blocks:** Q-0011
 
 **What would close it.** A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent, Q-0008, Q-0009); ΔN_eff from a light Goldstone (PQ, majoron); neutrino masses tied to v_σ (B−L); nothing below 10¹⁰ GeV (multiple-point principle, metastability). The question closes when the decision table of Q-0005 has a row per reading.
 
 ## Q-0011 · Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)?
 
-**Status:** proposed · **Needs:** data · [record](questions/Q-0011.md)
+**Status:** proposed · **Needs:** author · [record](questions/Q-0011.md)
+
+**Blocked by:** Q-0010
 
 **What would close it.** The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (the map loses that region), or the paper holds no such bound (the report's statement is withdrawn).
 
@@ -73,6 +79,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 **Status:** proposed · **Needs:** data · [record](questions/Q-0012.md)
 
 **What would close it.** A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-0007), in which the scale is not chosen by hand. If neither fixes it, both rows stay in the map as a theoretical uncertainty.
+
+## Q-0013 · Which ingredients of the SMASH world does each observable need, and what does removing the most hypothetical ones change?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0013.md)
+
+**What would close it.** A sensitivity table with one row per ingredient switched alone and one column per observable, each cell computed or marked "no effect by construction", written as a plan with its rows fixed before the runs; and for the cells that are equal across rows, the statement that the observable cannot tell those worlds apart.
 
 ## Settled
 

@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 28: 6 assumed, 1 reproduced, 18 computed, 2 derived, 1 withdrawn |
-| Questions | 9 open or proposed, of 12 |
+| Claims | 34: 6 assumed, 1 reproduced, 24 computed, 2 derived, 1 withdrawn |
+| Questions | 10 open or proposed, of 13 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 4: 1 running, 3 closed |
-| Sources | 22: 3 fulltext, 2 abstract, 6 extract, 11 not read |
-| Open tasks | 12, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 9 against, 5 for, 11 neutral |
+| Sources | 24: 4 fulltext, 2 abstract, 7 extract, 11 not read |
+| Open tasks | 13, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 12 against, 9 for, 14 neutral |
 
 ## What has been overturned
 
@@ -49,6 +49,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0026](../claims/C-0026.md) · computation, computed · At the central inputs, V2 saturated, f_A = 7 × 10¹⁰ GeV, corrected setup (C-0020 to C-0022), for ξ = 0.005, 0.01, 0.02, 0.03, 0.05, 0.07, 0.1: prescription I has n_s = 0.9614, 0.9647, 0.9682, 0.9705, 0.9738, 0.9760, 0.9782 and r = 0.092, 0.061, 0.041, 0.034,…
 - [C-0027](../claims/C-0027.md) · computation, computed · Gialamas, Karam, Racioppi and Raidal (arXiv:2504.06002, S-0020) take the quartic of a non-minimally coupled model as λ_eff(φ) = λ(M_P)[1 + δ ln(φ/M_P)] with δ = 0.1 %, 1 % and 3 %, and find that larger δ gives larger n_s and r, towards ACT. At the central inp…
 - [C-0028](../claims/C-0028.md) · computation, computed · Ballesteros and Tamarit (S-0022) find that the threshold stabilisation needs the Standard Model instability scale Λ_I to be above the scale Λ̂_th = √(2|m_S²|/λ_SH) (their eq. 5.23, read with its symbols missing), which grows without bound as the portal vanish…
+- [C-0029](../claims/C-0029.md) · computation, computed · At the V2 fixed point (central inputs, f_A = 7 x 10^10 GeV, corrected setup of C-0020 and C-0021) the Jordan-scale reading mu = phi gives n_s = 0.9738, r = 0.0288 at xi = 0.05 and n_s = 0.9782, r = 0.0258 at xi = 0.10. With the valley quartic held constant ab…
+- [C-0030](../claims/C-0030.md) · computation, computed · With the renormalisation scale taken as mu = phi / Omega^alpha (alpha = 0 Jordan scale, alpha = 1 Einstein scale; this project's own interpolation, not the family of arXiv:2305.16208), V2 saturated, f_A = 7 x 10^10 GeV and central inputs, the fixed points ove…
+- [C-0031](../claims/C-0031.md) · computation, computed · On the grid alpha = 0 to 1 (steps of 0.1), xi = 0.03 to 1 (11 values) of the scale mu = phi / Omega^alpha, V2 saturated, central inputs, f_A = 7 x 10^10 GeV: (a) the points fill a wedge of the (n_s, r) plane between the Einstein-scale line (n_s = 0.9647 to 0.…
+- [C-0032](../claims/C-0032.md) · computation, computed · If the valley quartic touches zero at a scale mu* (which is what V2 says) and is a parabola in ln(mu) around it, then dln(quartic)/dln(mu) = 2 / ln(mu/mu*): a hyperbola in the logarithmic distance from the critical scale, with no coupling in it. On the profil…
+- [C-0033](../claims/C-0033.md) · computation, computed · With x = xi phi^2 / Mbar^2, k = 1 + 6 xi and the tilt s = dln(quartic)/dln(phi), the slow-roll expressions along the valley are g = 4/(1+x) + s; eps = xi g^2 (1+x)^2 / (2 x (1+kx)); r = 16 eps; dN/dx = (1+kx) / (2 xi (1+x)^2 g); n_s - 1 = -2 eps + [xi (1+x)^2…
+- [C-0034](../claims/C-0034.md) · computation, computed · The forward model takes the inputs to n_s and r without a numerical inflation calculation: the engine profile at V2 gives the scale mu* at which the valley quartic touches zero; the tilt of the quartic is dln(f)/dL = 2/L - 0.0204, L = ln(mu/mu*); the scale is…
 
 ## Open questions
 
@@ -61,8 +67,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
-| [Q-0011](../questions/Q-0011.md) | Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)? | proposed | data | The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (t… |
+| [Q-0011](../questions/Q-0011.md) | Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)? | proposed | author | The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (t… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
+| [Q-0013](../questions/Q-0013.md) | Which ingredients of the SMASH world does each observable need, and what does removing the most hypothetical ones change? | proposed | data | A sensitivity table with one row per ingredient switched alone and one column per observable, each cell computed or marked "no effect by construction", written as a plan with its rows fixed before the runs; and for the… |
 
 ## Iterations under way
 

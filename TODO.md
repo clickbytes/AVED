@@ -20,6 +20,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0014](tasks/T-0014.md) · After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 · needs data · raised in 0.2.0
 - [T-0016](tasks/T-0016.md) · Read arXiv:2504.06002 (Gialamas et al.) at full text and compare its one-loop shift of n_s with the running of the V2 valley quartic (C-0022, C-0023, C-0025) · needs data · raised in 0.2.0
 - [T-0017](tasks/T-0017.md) · Plan iteration 0.3 from the exploratory results C-0020 to C-0026: gates written before the run · needs data · raised in 0.2.0
+- [T-0018](tasks/T-0018.md) · The V2 solver at inputs where the Standard Model is nearly stable: one hold-out point returned a jump of 0.18 to 0.20 and no profile · needs data · raised in 0.3.0
 
 ## Work that needs someone or something outside
 
