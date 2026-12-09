@@ -98,3 +98,10 @@ def test_fixed_point_one_point():
     assert r["converged"]
     assert r["m_rho"] == pytest.approx(1.324e6, rel=5e-3)
     assert r["path"][-1][1] == pytest.approx(0.0713, abs=2e-4)
+
+
+def test_gate_rerun_matches_recorded_run():
+    """analysis/gate/rerun_fast.py: every gate, reproduction and fixed point of I-0001 agrees with results.json."""
+    sys.path.insert(0, str(ROOT / "analysis" / "gate"))
+    import rerun_fast
+    assert rerun_fast.main() == 0
