@@ -37,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-41 claims stand: 6 assumed, 1 reproduced, 32 computed, 2 derived.
+44 claims stand: 6 assumed, 1 reproduced, 35 computed, 2 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -80,6 +80,9 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0043](claims/C-0043.md) · computation, computed · With n_s as a Gaussian for each data set and the predictions of the grid of C-0042 (central inputs): the Einstein-scale end of the V2 valley (n_s = 0.9644 to 0.9653) is 0.0 to 0.1 sigma from Planck 2018, 1.5 to 1.7 sigma below P-ACT, 2.9 t…
 - [C-0044](claims/C-0044.md) · computation, computed · Rows of the table of Q-0013, fixed in the plan before any run, at the central inputs.
 - [C-0045](claims/C-0045.md) · computation, computed · In a one-loop running of the Standard Model couplings from 10^5 to 10^15 GeV started on the engine's values, changing the coefficient of the strong coupling from -7 to -7 + 2/3 above the mass of the KSVZ quark changes the Higgs quartic at…
+- [C-0046](claims/C-0046.md) · computation, computed · With the Yukawa term -y4 lambda_sigma(m_rho) in the running of the singlet quartic (y4 = sum Y^4/(16 pi^2 lambda_sigma(m_rho)), constant Yukawas, central inputs, f_A = 7 x 10^10 GeV), and the jump searched over every value for which the Hi…
+- [C-0047](claims/C-0047.md) · computation, computed · At the V2 solution for each y4 (central inputs, cut-off 300 reduced Planck masses, portal at one loop, numerical model): at the Jordan scale r falls by 4.0 %, 8.1 %, 11.0 %, 11.4 % at y4 = 0.002, 0.004, 0.006, 0.008 for xi = 0.1 and then r…
+- [C-0048](claims/C-0048.md) · computation, computed · From the definitions with v_sigma = f_A (M_i = Y_ii f_A/sqrt 2, lambda_sigma = m_rho^2/(2 f_A^2)): sum M_i^4 = 2 pi^2 y4 m_rho^2 f_A^2.
 
 ## What is open, and who has to move it
 

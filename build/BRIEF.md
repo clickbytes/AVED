@@ -8,11 +8,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 45: 6 assumed, 1 reproduced, 32 computed, 2 derived, 2 refuted, 2 withdrawn |
+| Claims | 48: 6 assumed, 1 reproduced, 35 computed, 2 derived, 2 refuted, 2 withdrawn |
 | Questions | 9 open or proposed, of 15 |
-| Decisions | 6 in force, 0 superseded |
+| Decisions | 7 in force, 0 superseded |
 | Iterations | 7: 1 running, 6 closed |
-| Sources | 29: 5 fulltext, 3 abstract, 10 extract, 11 not read |
+| Sources | 30: 5 fulltext, 4 abstract, 10 extract, 11 not read |
 | Open tasks | 10, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 19 against, 12 for, 18 neutral |
 
@@ -66,6 +66,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0043](../claims/C-0043.md) · computation, computed · With n_s as a Gaussian for each data set and the predictions of the grid of C-0042 (central inputs): the Einstein-scale end of the V2 valley (n_s = 0.9644 to 0.9653) is 0.0 to 0.1 sigma from Planck 2018, 1.5 to 1.7 sigma below P-ACT, 2.9 to 3.2 below P-ACT-LB…
 - [C-0044](../claims/C-0044.md) · computation, computed · Rows of the table of Q-0013, fixed in the plan before any run, at the central inputs. (O1) The symmetry of the singlet: with the one-loop beta functions of a real singlet with Z2 (S-0022) in place of SMASH's complex one, the running of delta is the same to 2…
 - [C-0045](../claims/C-0045.md) · computation, computed · In a one-loop running of the Standard Model couplings from 10^5 to 10^15 GeV started on the engine's values, changing the coefficient of the strong coupling from -7 to -7 + 2/3 above the mass of the KSVZ quark changes the Higgs quartic at 10^15 GeV by +0.0011…
+- [C-0046](../claims/C-0046.md) · computation, computed · With the Yukawa term -y4 lambda_sigma(m_rho) in the running of the singlet quartic (y4 = sum Y^4/(16 pi^2 lambda_sigma(m_rho)), constant Yukawas, central inputs, f_A = 7 x 10^10 GeV), and the jump searched over every value for which the Higgs quartic and the…
+- [C-0047](../claims/C-0047.md) · computation, computed · At the V2 solution for each y4 (central inputs, cut-off 300 reduced Planck masses, portal at one loop, numerical model): at the Jordan scale r falls by 4.0 %, 8.1 %, 11.0 %, 11.4 % at y4 = 0.002, 0.004, 0.006, 0.008 for xi = 0.1 and then rises, to -3.8 % at 0…
+- [C-0048](../claims/C-0048.md) · computation, computed · From the definitions with v_sigma = f_A (M_i = Y_ii f_A/sqrt 2, lambda_sigma = m_rho^2/(2 f_A^2)): sum M_i^4 = 2 pi^2 y4 m_rho^2 f_A^2. With SMASH's own y4 this gives its printed bounds M_1 < 0.3 and 0.8 lambda_sigma^(1/4) f_A (0.299 and 0.811). With V2's lim…
 
 ## Open questions
 
