@@ -86,6 +86,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A sensitivity table with one row per ingredient switched alone and one column per observable, each cell computed or marked "no effect by construction", written as a plan with its rows fixed before the runs; and for the cells that are equal across rows, the statement that the observable cannot tell those worlds apart.
 
+## Q-0014 · Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0014.md)
+
+**What would close it.** The six papers read in full with one source record each (arXiv:1408.4864, 2504.06002, 2305.16208, 0904.1537, 1505.07476, 1810.00792); one printed number of S-0024 for the Jordan scale reproduced by `analysis/explore/closed_form.py` or `forward.py` under a plan frozen before the run, or the side that errs found; the family of scales compared with that of arXiv:2305.16208; a decision record stating what is known and what is new.
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? · answered by C-0010, C-0011

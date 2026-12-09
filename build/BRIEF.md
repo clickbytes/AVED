@@ -2,16 +2,16 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 37: 6 assumed, 1 reproduced, 25 computed, 2 derived, 2 refuted, 1 withdrawn |
-| Questions | 10 open or proposed, of 13 |
+| Questions | 11 open or proposed, of 14 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 4: 4 closed |
+| Iterations | 5: 1 running, 4 closed |
 | Sources | 24: 4 fulltext, 2 abstract, 7 extract, 11 not read |
 | Open tasks | 12, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 14 against, 10 for, 15 neutral |
@@ -73,10 +73,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0011](../questions/Q-0011.md) | Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)? | proposed | author | The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (t… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
 | [Q-0013](../questions/Q-0013.md) | Which ingredients of the SMASH world does each observable need, and what does removing the most hypothetical ones change? | proposed | data | A sensitivity table with one row per ingredient switched alone and one column per observable, each cell computed or marked "no effect by construction", written as a plan with its rows fixed before the runs; and for the… |
+| [Q-0014](../questions/Q-0014.md) | Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there? | proposed | data | The six papers read in full with one source record each (arXiv:1408.4864, 2504.06002, 2305.16208, 0904.1537, 1505.07476, 1810.00792); one printed number of S-0024 for the Jordan scale reproduced by `analysis/explore/clo… |
 
 ## Iterations under way
 
-None.
+- [I-0005](../iterations/I-0005.md) · running · Which parts of the chain from V2 to (n_s, r) are already in the literature, and do its closed expressions reproduce a number printed there? · on Q-0014
 
 ## What waits for a decision or for someone outside
 
