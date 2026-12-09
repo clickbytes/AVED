@@ -37,3 +37,27 @@ def test_v2_refuses_where_the_standard_model_is_nearly_stable():
 def test_share_of_refusals_is_recorded():
     t = (V4 / "v2_domain_output.txt").read_text(encoding="utf-8")
     assert "refused at m_rho 1e6: 13 (0.65%)" in t and "at 1e7: 11 (0.55%)" in t
+
+
+def test_old_scale_labels_are_qualified_everywhere():
+    """Package A: a file that says "prescription I/II" also names the Jordan scale, except generated files, frozen plans and outputs, and reviews."""
+    import re
+    import subprocess
+    files = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.split()
+    pat = re.compile(r"prescription (I|II)\b|prescriptions I and II", re.I)
+    skip = ("related/", "external/", "reviews/", "build/", "tests/golden")
+    frozen = {"analysis/v02/PLAN.md", "analysis/v02/output.txt", "analysis/v03/PLAN_onoff.md"}
+    gen = {"README.md", "OPEN_QUESTIONS.md", "TODO.md", "VERSIONS.md", "claims/README.md"}
+    bad = []
+    for f in files:
+        if f.startswith(skip) or f.endswith(".json") or f.endswith("_output.txt") or f in frozen or f in gen:
+            continue
+        try:
+            t = (ROOT / f).read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError):
+            continue
+        if pat.search(t) and not re.search(r"Jordan[ -]scale", t):
+            bad.append(f)
+    assert not bad, bad
+    for d in ("v02", "v03"):
+        assert (ROOT / "analysis" / d / "ERRATUM_names.md").is_file()

@@ -26,3 +26,6 @@ for name, i, steps in (("M_t", 0, (-0.54, -0.27, 0.0, 0.27, 0.54)), ("M_h", 1, (
         rows.append(f"{name:8} {inp[i]:9.4f}  I: n_s {qI['n_s']:.4f} r {qI['r']:.4f} m_rho {qI['m_rho']:.2e}   II: n_s {qII['n_s']:.4f} r {qII['r']:.4f}")
 print("\n".join(rows))
 open("analysis/v03/input_scan_output.txt", "w", encoding="utf-8", newline="\n").write("\n".join(rows) + "\n")
+
+# Scale names (erratum of 2026-12-09, I-0004): "prescription I" / presc "I" in this file is the Jordan scale (mu = phi), "II" the Einstein scale
+# (mu = phi/Omega); the literature numbers them the other way (S-0024).

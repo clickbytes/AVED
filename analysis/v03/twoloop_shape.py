@@ -55,3 +55,6 @@ for m in (2.0e6, 2.7e6):
         L.append(f"m_rho {m:.1e} prescription {presc:2}: delta0** {d0:.4f} / {d1:.4f} / {d2:.4f} (engine / 1-loop / 2-loop); n_s {n0:.4f} / {n1:.4f} / {n2:.4f}; r {r0:.4f} / {r1:.4f} / {r2:.4f}; "
                  f"2-loop minus 1-loop: dn_s {n2 - n1:+.5f} dr {r2 - r1:+.5f}; lam0 ratio {l2 / l1:.4f}")
 print("\n".join(L)); open("analysis/v03/twoloop_shape_output.txt", "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")
+
+# Scale names (erratum of 2026-12-09, I-0004): "prescription I" / presc "I" in this file is the Jordan scale (mu = phi), "II" the Einstein scale
+# (mu = phi/Omega); the literature numbers them the other way (S-0024).

@@ -47,3 +47,5 @@ D-0002, fixed before any computation: for each axion mass, the λ_Hσ predicted 
 6. Q-0004: the map (0.3); Q-0005: the decision table. Both wait for Q-0012.
 7. T-0013 (one-loop matching, A3), T-0014 (refit with the two-loop portal), T-0016 (what is new in the CMB side against arXiv:2504.06002), T-0017 (plan of 0.3 with gates).
 8. Q-0001: the formulation, the author's decision on the pull request of `version/0.1`.
+
+Names: "prescription I" in this file is the Jordan scale (mu = phi) and "prescription II" the Einstein scale (mu = phi/Omega); the literature numbers them the other way (S-0024).

@@ -125,3 +125,6 @@ def test_extended_grid_keeps_the_first_points(fast):
     assert np.array_equal(ext.sm_states[:len(fr.MUS)], fast.sm_states)
     a = ext.profiles(1e6, 0.0703)[:len(fr.MUS), :, 0]
     assert np.array_equal(a, fast.profiles(1e6, 0.0703)[:, :, 0])
+
+# Scale names (erratum of 2026-12-09, I-0004): "prescription I" / presc "I" in this file is the Jordan scale (mu = phi), "II" the Einstein scale
+# (mu = phi/Omega); the literature numbers them the other way (S-0024).

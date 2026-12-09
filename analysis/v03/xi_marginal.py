@@ -26,3 +26,6 @@ if __name__ == "__main__":
         L.append(f"{xi:5.2f}  {n.mean():.4f}+-{n.std():.4f}  {np.percentile(r, 16):.4f} {np.percentile(r, 50):.4f} {np.percentile(r, 84):.4f}   {(r > 0.032).mean():.2f}       {(r > 0.036).mean():.2f}      | {sg}")
         print(L[-1], flush=True)
     open("analysis/v03/xi_marginal_output.txt", "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")
+
+# Scale names (erratum of 2026-12-09, I-0004): "prescription I" / presc "I" in this file is the Jordan scale (mu = phi), "II" the Einstein scale
+# (mu = phi/Omega); the literature numbers them the other way (S-0024).

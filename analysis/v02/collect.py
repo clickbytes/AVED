@@ -48,3 +48,6 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Scale names (erratum of 2026-12-09, I-0004): "prescription I" / presc "I" in this file is the Jordan scale (mu = phi), "II" the Einstein scale
+# (mu = phi/Omega); the literature numbers them the other way (S-0024).

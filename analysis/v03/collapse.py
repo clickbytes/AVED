@@ -51,3 +51,6 @@ if __name__ == "__main__":
     for y, yn in ((A[:, 7], "r"), (A[:, 6], "n_s")):
         c, *_ = np.linalg.lstsq(X, y, rcond=None); L.append(f"{yn:4} linear in the three inputs: rms residual {(y - X @ c).std():.5f}")
     print("\n".join(L)); open("analysis/v03/collapse_output.txt", "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")
+
+# Scale names (erratum of 2026-12-09, I-0004): "prescription I" / presc "I" in this file is the Jordan scale (mu = phi), "II" the Einstein scale
+# (mu = phi/Omega); the literature numbers them the other way (S-0024).

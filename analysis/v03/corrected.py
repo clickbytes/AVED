@@ -50,3 +50,6 @@ for fa in (3e10, 7e10, 1.2e11):
         q = ef.fixed_point(fast, presc, 0.1, fa=fa, smooth=True)
         P(f"  f_A {fa:.1e} {presc:2}: n_s {q['n_s']:.4f} r {q['r']:.4f} m_rho {q['m_rho']:.2e}")
 open("analysis/v03/corrected_output.txt", "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")
+
+# Scale names (erratum of 2026-12-09, I-0004): "prescription I" / presc "I" in this file is the Jordan scale (mu = phi), "II" the Einstein scale
+# (mu = phi/Omega); the literature numbers them the other way (S-0024).
