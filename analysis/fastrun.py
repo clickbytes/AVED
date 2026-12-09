@@ -31,6 +31,14 @@ MUS = np.logspace(math.log10(300), math.log10(30 * MBAR), 361)
 TG = 2 * np.log(MUS)
 
 
+def extended_grid(top: float) -> np.ndarray:
+    """MUS continued with the same logarithmic step until it reaches `top` (GeV): the first 361 points are MUS itself,
+    so everything computed on them is unchanged (tests/test_fastrun.py::test_extended_grid_keeps_the_first_points)."""
+    step = math.log(MUS[-1] / MUS[0]) / (len(MUS) - 1)
+    n = int(math.ceil(math.log(top / MUS[-1]) / step - 1e-12))
+    return np.concatenate([MUS, MUS[-1] * np.exp(step * np.arange(1, n + 1))]) if n > 0 else MUS.copy()
+
+
 try:
     import os as _os
     if _os.environ.get("AVED_NUMPY"):
@@ -93,17 +101,21 @@ def _rk4_scalar(x, T, sub):
 class Fast:
     """Profiles on MUS for one input point (Mt, Mh, alpha_s, MW)."""
 
-    def __init__(self, inputs, sub: int = 1):
+    def __init__(self, inputs, sub: int = 1, mus=None):
+        """mus: the grid of scales (default MUS, 300 GeV to 30 reduced Planck masses); see extended_grid."""
         self.inputs, self.sub = inputs, sub
+        self.mus = MUS if mus is None else np.asarray(mus, dtype=float)
+        self.tg = TG if mus is None else 2 * np.log(self.mus)
+        tg = self.tg
         self.t0 = 2 * math.log(inputs[0])
         self.x0 = matching.start(*inputs)[0].reshape(5, 1)
-        n0 = max(4, int(math.ceil((TG[0] - self.t0) / (TG[1] - TG[0])))) * sub
+        n0 = max(4, int(math.ceil((tg[0] - self.t0) / (tg[1] - tg[0])))) * sub
         if _fk is not None:
-            first = _rk4_nodes(self.x0, np.array([[self.t0], [TG[0]]]), n0)[-1]
-            self.sm_states = _rk4_nodes(first, TG[:, None], sub)[:, :, 0]      # (361, 5)
+            first = _rk4_nodes(self.x0, np.array([[self.t0], [tg[0]]]), n0)[-1]
+            self.sm_states = _rk4_nodes(first, tg[:, None], sub)[:, :, 0]      # (361, 5)
         else:
-            first = _rk4_scalar(self.x0[:, 0], [self.t0, TG[0]], n0)[-1]
-            self.sm_states = _rk4_scalar(first, TG, sub)                       # (361, 5)
+            first = _rk4_scalar(self.x0[:, 0], [self.t0, tg[0]], n0)[-1]
+            self.sm_states = _rk4_scalar(first, tg, sub)                       # (361, 5)
         self.sm = self.sm_states[:, 4]
 
     def profiles(self, mrho, delta) -> np.ndarray:
@@ -112,33 +124,34 @@ class Fast:
         mrho, delta = np.broadcast_arrays(np.atleast_1d(np.asarray(mrho, float)), np.atleast_1d(np.asarray(delta, float)))
         n = len(mrho)
         tJ = 2 * np.log(mrho)
-        k = np.searchsorted(TG, tJ)                                             # first grid index above each jump
+        k = np.searchsorted(self.tg, tJ)                                             # first grid index above each jump
         below = np.clip(k - 1, 0, None)
         xa = np.where(k > 0, self.sm_states[below].T, self.x0)
-        ta = np.where(k > 0, TG[below], self.t0)
+        ta = np.where(k > 0, self.tg[below], self.t0)
         xj = _rk4_nodes(xa, np.stack([ta, tJ]), 4 * self.sub)[-1]
         xj[4] += delta
-        L = int(len(TG) - k.min()) + 1
+        L = int(len(self.tg) - k.min()) + 1
         T = np.empty((L, n))
         for c in range(n):
-            m = len(TG) - k[c]
+            m = len(self.tg) - k[c]
             T[: L - m, c] = tJ[c]
-            T[L - m:, c] = TG[k[c]:]
+            T[L - m:, c] = self.tg[k[c]:]
         st = _rk4_nodes(xj, T, self.sub)                                        # (L, 5, n)
         out = np.repeat(self.sm_states[:, :, None], n, axis=2)
         for c in range(n):
-            m = len(TG) - k[c]
+            m = len(self.tg) - k[c]
             if m > 0:
                 out[k[c]:, :, c] = st[L - m:, :, c]
         return out
 
 
-def valley(states, mrho, delta):
+def valley(states, mrho, delta, mus=None):
     """lambda_H, delta(mu), lam_s(mu)/lam_s(m_rho), mask mu > m_rho; one loop above m_rho as obliczenia.py (S-0016)."""
     mrho, delta = np.broadcast_arrays(np.atleast_1d(np.asarray(mrho, float)), np.atleast_1d(np.asarray(delta, float)))
     g1, g2, yt, lH = states[:, 0], states[:, 1], states[:, 3], states[:, 4]  # (361, n)
-    on = MUS[:, None] > mrho[None, :]
-    dln = np.diff(np.log(MUS))[:, None]
+    mus = MUS if mus is None else mus
+    on = mus[:, None] > mrho[None, :]
+    dln = np.diff(np.log(mus))[:, None]
     i0 = np.argmax(on, axis=0)
     cols = np.arange(len(mrho))
     with np.errstate(all="ignore"):
@@ -153,11 +166,11 @@ def valley(states, mrho, delta):
 
 def valley_min(fast: Fast, mrho, delta):
     st = fast.profiles(mrho, delta)
-    lH, de, _, on = valley(st, mrho, delta)
+    lH, de, _, on = valley(st, mrho, delta, fast.mus)
     v = np.where(np.isfinite(lH - de), lH - de, -np.inf)                      # a blown-up column counts as unstable
     k = np.argmin(np.where(on, v, np.inf), axis=0)
     cols = np.arange(v.shape[1])
-    return v[k, cols], MUS[k]
+    return v[k, cols], fast.mus[k]
 
 
 def v2(fast: Fast, mrho, lo: float = 0.011, hi: float = 0.25, n: int = 48, passes: int = 3) -> np.ndarray:
@@ -184,9 +197,10 @@ def v2(fast: Fast, mrho, lo: float = 0.011, hi: float = 0.25, n: int = 48, passe
     return root
 
 
-def lambda_I(sm_lambda: np.ndarray) -> float:
+def lambda_I(sm_lambda: np.ndarray, mus=None) -> float:
+    mus = MUS if mus is None else mus
     k = int(np.argmax(sm_lambda < 0))
     if k == 0:
         return float("nan")
-    a, b = math.log(MUS[k - 1]), math.log(MUS[k])
+    a, b = math.log(mus[k - 1]), math.log(mus[k])
     return math.exp(a + (b - a) * sm_lambda[k - 1] / (sm_lambda[k - 1] - sm_lambda[k]))

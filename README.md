@@ -15,17 +15,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, released 2026-12-09.
+**Version 0.2.0**, released 2026-12-09.
 
 ## What is happening now
 
-- Last closed iteration: [I-0001](iterations/I-0001.md) Gate of the dessert engine for SMASH under V2, and reproduction of the parent branch
-  - Question: [Q-0003](questions/Q-0003.md) Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance?
-  - Decision: Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints.
+- Last closed iteration: [I-0002](iterations/I-0002.md) Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?
+  - Question: [Q-0009](questions/Q-0009.md) Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?
+  - Decision: The map of 0.3 is built on prescription II as the row that is safe from the grid and from trans-Planckian running, with prescription I kept as a second row marked "couplings read above M̄_P" (Q-0012).
   - Direction of its changes: against
 - Recommended next: [Q-0002](questions/Q-0002.md) Do the sources confirm every number the master prompt states, and where do they differ?
   - Needs: data
-  - To be worked on the branch `version/0.2`
+  - To be worked on the branch `version/0.3`
 
 ## What has been overturned
 
@@ -33,7 +33,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-11 claims stand: 6 assumed, 1 reproduced, 3 computed, 1 derived.
+17 claims stand: 6 assumed, 1 reproduced, 8 computed, 2 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -46,19 +46,26 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0010](claims/C-0010.md) · computation, reproduced · With the dessert engine at 4e3de7d (three-loop Standard Model running, tree-level jump δ at m_ρ) and the parent's one-loop portal and λ_σ running above m_ρ, at inputs P7 row A (m_t 172.60, m_h 125.20, α_s 0.1180, m_W 80.3692 GeV), on the g…
 - [C-0011](claims/C-0011.md) · computation, computed · At SMASH's inputs (m_t = 172.38, m_h = 125.09 GeV, α_s(m_Z) = 0.1185, m_W = 80.385 GeV) the dessert engine at 4e3de7d (Buttazzo et al.
 - [C-0012](claims/C-0012.md) · computation, computed · Under V2, with A_s = 2.1 × 10⁻⁹ at N = 55, inputs P7 row A and the self-consistency m_ρ = √(2λ_σ(m_ρ)) f_A, the iteration from m_ρ = 10⁶ GeV converges (|Δ ln m_ρ| < 10⁻³) in 4–6 steps for both prescriptions, ξ ∈ {0.05, 0.1, 1} and f_A ∈ {3…
+- [C-0013](claims/C-0013.md) · theorem, derived · With SMASH's tree-level potential and the definitions of C-0004 (δ = λ_Hσ²/λ_σ, m_ρ = √(2λ_σ) f_A, f_A = v_σ), all at the scale m_ρ: λ_Hσ² = δ m_ρ²/(2 f_A²), so in the HHSI branch λ_Hσ = −√(δ/2) · m_ρ/f_A; and the mixing angle between ρ an…
+- [C-0014](claims/C-0014.md) · computation, computed · In the dessert engine at 4e3de7d with the one-loop portal running of C-0010, for m_ρ between 10⁴ and 10⁸ GeV at M_t = 172.57 GeV, M_h = 125.20 GeV, α_s = 0.1180: δ₀** = 0.0696 + 0.0110 · log₁₀(m_ρ/10⁶ GeV) within 0.001, and the scale where…
+- [C-0015](claims/C-0015.md) · computation, computed · Gate K of I-0002.
+- [C-0016](claims/C-0016.md) · computation, computed · Gate A4 of I-0002, failed.
+- [C-0017](claims/C-0017.md) · computation, computed · Gate A2 of I-0002, passed.
+- [C-0018](claims/C-0018.md) · computation, computed · Diagnostic G1' of I-0002 (no tolerance).
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>Q-0009 Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?<br>Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0008 Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table |
+| data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?<br>Q-0011 Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)?<br>Q-0012 Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0008 Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table<br>T-0011 Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository<br>T-0012 Read arXiv:1505.07476 (Higgs portal valleys) and arXiv:1810.00792 at full text for Q-0011 and for the novelty of V2<br>T-0013 Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run)<br>T-0014 After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0009 Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) |
-| person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6)<br>T-0003 Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08 |
+| person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6) |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.2.0 | 2026-12-09 | [I-0002](iterations/I-0002.md) | Q-0009 Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? | The map of 0.3 is built on prescription II as the row that is safe from the grid and from trans-Planckian running, with prescription I kept as a second row marked "couplings read above M̄_P" (Q-0012). | no | against | [v0.2.0](https://github.com/clickbytes/AVED/tree/v0.2.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-09 | [I-0001](iterations/I-0001.md) | Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints. | yes | against | [v0.1.0](https://github.com/clickbytes/AVED/tree/v0.1.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.1.0) |
 
 ## What to read

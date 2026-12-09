@@ -1,0 +1,5 @@
+engine at SMASH's inputs (172.38, 125.09, 0.1185, 80.385): Lambda_I = 1.483e+11 GeV; SMASH prints 6.5e+12
+couplings at M_t: y_t^2 = 0.86770 (y_t = 0.93150), lambda = 0.12595
+shift of y_t^2(M_t) that gives 6.5e12: -0.8491% (y_t: -0.4254%, delta y_t = -0.00396)
+equivalent top mass in the engine: 171.69 GeV (shift -0.69 GeV)
+or a shift of lambda(M_t) alone: +0.00266 (+2.11%)

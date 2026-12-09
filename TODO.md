@@ -8,12 +8,16 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 - [T-0001](tasks/T-0001.md) · Write the first formulation of the hypothesis and choose the question of the first iteration · needs author · raised in 0.1.0
 - [T-0009](tasks/T-0009.md) · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) · needs author · raised in 0.1.0
+- [T-0011](tasks/T-0011.md) · Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository · needs data · raised in 0.2.0
 
 ## Work the project can do unaided
 
 - [T-0004](tasks/T-0004.md) · Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables · needs data · raised in 0.1.0
 - [T-0007](tasks/T-0007.md) · S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008) · needs data · raised in 0.1.0
 - [T-0008](tasks/T-0008.md) · Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table · needs data · raised in 0.1.0
+- [T-0012](tasks/T-0012.md) · Read arXiv:1505.07476 (Higgs portal valleys) and arXiv:1810.00792 at full text for Q-0011 and for the novelty of V2 · needs data · raised in 0.2.0
+- [T-0013](tasks/T-0013.md) · Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run) · needs data · raised in 0.2.0
+- [T-0014](tasks/T-0014.md) · After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 
@@ -22,8 +26,7 @@ Nothing.
 ## Blocked
 
 - [T-0002](tasks/T-0002.md) · Track the boilerplate issue on the failing first release run (research-boilerplate#6) · needs person · raised in 0.1.0
-- [T-0003](tasks/T-0003.md) · Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08 · needs person · raised in 0.1.0
 
 ## Closed
 
-2 done.
+4 done.

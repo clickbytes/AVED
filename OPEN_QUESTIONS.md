@@ -54,14 +54,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full text. Closed by "I", "II", or "undecided, both maps kept".
 
-## Q-0009 · Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?
-
-**Status:** open · **Needs:** data · [record](questions/Q-0009.md)
-
-**Blocks:** Q-0004
-
-**What would close it.** (1) Numerical: extend the grid to 300 M̄_P and remove the clipping; if n_s and r under I at the fixed points move by more than 0.002 and 0.005, the published numbers were edge artefacts. (2) Physical: a statement, by decision, of the highest μ at which the running is trusted (e.g. M̄_P or M̄_P/√ξ); predictions whose pivot lies above it are reported as outside the model's validity, not as predictions.
-
 ## Q-0010 · Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?
 
 **Status:** open · **Needs:** data · [record](questions/Q-0010.md)
@@ -70,7 +62,20 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent, Q-0008, Q-0009); ΔN_eff from a light Goldstone (PQ, majoron); neutrino masses tied to v_σ (B−L); nothing below 10¹⁰ GeV (multiple-point principle, metastability). The question closes when the decision table of Q-0005 has a row per reading.
 
+## Q-0011 · Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0011.md)
+
+**What would close it.** The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (the map loses that region), or the paper holds no such bound (the report's statement is withdrawn).
+
+## Q-0012 · Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0012.md)
+
+**What would close it.** A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-0007), in which the scale is not chosen by hand. If neither fixes it, both rows stay in the map as a theoretical uncertainty.
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? · answered by C-0010, C-0011
 - [Q-0006](questions/Q-0006.md) · Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? · answered by C-0008
+- [Q-0009](questions/Q-0009.md) · Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? · answered by C-0015

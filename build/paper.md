@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -41,6 +41,12 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0010](../claims/C-0010.md) | The dessert engine reproduces the parent branch's V1 range and V2 thresholds delta0** at 1e5, 1e6, 1e7 GeV within 0.1 percent | computation | reproduced | reformulation | found |
 | [C-0011](../claims/C-0011.md) | At SMASH's inputs the dessert engine's Standard Model instability scale is 1.5e11 GeV, 1.6 decades below SMASH's printed 6.5e12 GeV | computation | computed | unknown | found in part |
 | [C-0012](../claims/C-0012.md) | Under V2 the m_rho fixed point converges for xi from 0.05 to 1 and f_A from 3e10 to 1.2e11 GeV, at m_rho from 6e5 to 4.5e7 GeV | computation | computed | unknown | found in part |
+| [C-0013](../claims/C-0013.md) | Under V2 the portal obeys lam_Hsigma^2 = delta m_rho^2 / (2 f_A^2), and the scalar mixes with the Higgs by an angle sqrt(2 delta) v / m_rho at leading order | theorem | derived | reformulation | found in part |
+| [C-0014](../claims/C-0014.md) | Fit of the V2 threshold and touching scale: delta0** = 0.0696 + 0.0110 log10(m_rho/1e6 GeV) with linear shifts in M_t, M_h, alpha_s, and log10 mu* = 15.38 - 0.54 log10(m_rho/1e6 GeV) | computation | computed | unknown | not compared |
+| [C-0015](../claims/C-0015.md) | Gate K: the fixed points of prescription II do not depend on the grid end; those of prescription I do not at the central inputs, but at one corner of the input uncertainties the old numbers were an artefact of the grid end | computation | computed | unknown | not compared |
+| [C-0016](../claims/C-0016.md) | Two-loop running of the portal raises the V2 threshold by 2.8 to 3.6 percent and lowers log10 mu* by 0.09 to 0.11 (gate A4 of I-0002 failed) | computation | computed | unknown | found in part |
+| [C-0017](../claims/C-0017.md) | At sourced inputs with their uncertainties the V2 threshold at m_rho = 1e6 GeV is 0.071 (+0.012, -0.013), its slopes agree with C-0014 within 3 percent, and the touching scale spreads over 1.45 decades | computation | computed | unknown | not compared |
+| [C-0018](../claims/C-0018.md) | The gap between the engine's Lambda_I and SMASH's 6.5e12 GeV equals a shift of the top Yukawa at M_t by -0.43 percent, or 0.69 GeV of top mass | computation | computed | unknown | found in part |
 
 ## 3. What is open
 
@@ -54,5 +60,6 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
 | [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
-| [Q-0009](../questions/Q-0009.md) | Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? | open | data | (1) Numerical: extend the grid to 300 M̄_P and remove the clipping; if n_s and r under I at the fixed points move by more than 0.002 and 0.005, the published numbers were edge artefacts. (2) Physical: a statement, by de… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
+| [Q-0011](../questions/Q-0011.md) | Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)? | proposed | data | The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (t… |
+| [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |

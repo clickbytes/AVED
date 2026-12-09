@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.2.0 | 2026-12-09 | [I-0002](iterations/I-0002.md) | Q-0009 Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? | The map of 0.3 is built on prescription II as the row that is safe from the grid and from trans-Planckian running, with prescription I kept as a second row marked "couplings read above M̄_P" (Q-0012). | no | against | [v0.2.0](https://github.com/clickbytes/AVED/tree/v0.2.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-09 | [I-0001](iterations/I-0001.md) | Q-0003 Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? | Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints. | yes | against | [v0.1.0](https://github.com/clickbytes/AVED/tree/v0.1.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.1.0) |
 
 No version is in progress.

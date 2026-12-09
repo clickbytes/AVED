@@ -1,0 +1,11 @@
+A4: two-loop running of the portal and of lambda_sigma; inputs (172.6, 125.13, 0.118, 80.3625); plan c00c567a10c9
+m_rho 1e+05: engine delta0** 0.05990, mu* node 15.855
+   lam_sigma(m_rho) 2e-10: ode-engine 0.05990 / 15.846; 1-loop 0.05990 / 15.846; 2-loop 0.06204 / 15.733; two-loop shift: delta0** +3.572%, log10 mu* -0.113; integrator check (ode-engine vs engine) +7.93e-08; neglected back-reaction on d lam_H/dln mu at the top of the grid 4.7e-13
+   lam_sigma(m_rho) 2e-08: ode-engine 0.05990 / 15.846; 1-loop 0.05988 / 15.846; 2-loop 0.06202 / 15.733; two-loop shift: delta0** +3.571%, log10 mu* -0.113; integrator check (ode-engine vs engine) +7.93e-08; neglected back-reaction on d lam_H/dln mu at the top of the grid 4.7e-11
+m_rho 1e+06: engine delta0** 0.07129, mu* node 15.276
+   lam_sigma(m_rho) 2e-10: ode-engine 0.07129 / 15.257; 1-loop 0.07129 / 15.257; 2-loop 0.07354 / 15.151; two-loop shift: delta0** +3.158%, log10 mu* -0.106; integrator check (ode-engine vs engine) -7.89e-08; neglected back-reaction on d lam_H/dln mu at the top of the grid 5.5e-13
+   lam_sigma(m_rho) 2e-08: ode-engine 0.07129 / 15.257; 1-loop 0.07127 / 15.257; 2-loop 0.07352 / 15.152; two-loop shift: delta0** +3.158%, log10 mu* -0.106; integrator check (ode-engine vs engine) -7.89e-08; neglected back-reaction on d lam_H/dln mu at the top of the grid 5.5e-11
+m_rho 1e+07: engine delta0** 0.08263, mu* node 14.696
+   lam_sigma(m_rho) 2e-10: ode-engine 0.08263 / 14.701; 1-loop 0.08263 / 14.701; 2-loop 0.08492 / 14.613; two-loop shift: delta0** +2.767%, log10 mu* -0.089; integrator check (ode-engine vs engine) -1.77e-07; neglected back-reaction on d lam_H/dln mu at the top of the grid 6.3e-13
+   lam_sigma(m_rho) 2e-08: ode-engine 0.08263 / 14.701; 1-loop 0.08260 / 14.702; 2-loop 0.08489 / 14.613; two-loop shift: delta0** +2.767%, log10 mu* -0.088; integrator check (ode-engine vs engine) -1.77e-07; neglected back-reaction on d lam_H/dln mu at the top of the grid 6.3e-11
+gate A4: largest |delta log10 mu*| = 0.113 (tolerance 0.1) -> FAIL
