@@ -8,11 +8,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 26: 6 assumed, 1 reproduced, 16 computed, 2 derived, 1 withdrawn |
+| Claims | 27: 6 assumed, 1 reproduced, 17 computed, 2 derived, 1 withdrawn |
 | Questions | 9 open or proposed, of 12 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 2: 2 closed |
-| Sources | 21: 3 fulltext, 3 abstract, 4 extract, 11 not read |
+| Sources | 21: 3 fulltext, 2 abstract, 5 extract, 11 not read |
 | Open tasks | 12, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 9 against, 4 for, 10 neutral |
 
@@ -47,6 +47,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0024](../claims/C-0024.md) · computation, computed · At the central inputs, m_ρ = 2.0 × 10⁶ and 2.7 × 10⁶ GeV, the valley factor built with the one-plus-two-loop betas of the portal and of λ_σ (C-0016; each with its own δ₀**: 0.0742 → 0.0764 and 0.0761 → 0.0784) instead of the one-loop betas changes the inflati…
 - [C-0025](../claims/C-0025.md) · computation, computed · At the central inputs with V2 saturated (m_ρ = 2.70 × 10⁶ GeV, δ₀** = 0.0761), the valley quartic is λ_σ(μ) (1 − δ(μ)/λ_H(μ)), and δ/λ_H = 0.9991, 0.9961, 0.9792, 0.9736, 0.9668, 0.9629, 0.9602 at μ = 1.05 × 10⁻⁴, 0.01, 0.955, 2.9, 9.9, 19.2, 30 M̄. A relativ…
 - [C-0026](../claims/C-0026.md) · computation, computed · At the central inputs, V2 saturated, f_A = 7 × 10¹⁰ GeV, corrected setup (C-0020 to C-0022), for ξ = 0.005, 0.01, 0.02, 0.03, 0.05, 0.07, 0.1: prescription I has n_s = 0.9614, 0.9647, 0.9682, 0.9705, 0.9738, 0.9760, 0.9782 and r = 0.092, 0.061, 0.041, 0.034,…
+- [C-0027](../claims/C-0027.md) · computation, computed · Gialamas, Karam, Racioppi and Raidal (arXiv:2504.06002, S-0020) take the quartic of a non-minimally coupled model as λ_eff(φ) = λ(M_P)[1 + δ ln(φ/M_P)] with δ = 0.1 %, 1 % and 3 %, and find that larger δ gives larger n_s and r, towards ACT. At the central inp…
 
 ## Open questions
 

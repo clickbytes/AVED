@@ -15,17 +15,22 @@ G = fr.extended_grid(300 * fr.MBAR)
 C = np.array([172.60, 125.13, 0.1180])
 SG = np.array([0.27, 0.11, 0.0009])
 
-def run(n=40, seed=20261211):
+def _one(d, xi=0.1):
+    f = fr.Fast(tuple(d) + (80.3625,), mus=G)
+    q = ef.fixed_point(f, "I", xi, smooth=True)
+    m = q["m_rho"]; d0 = float(fr.v2(f, [m])[0])
+    _, mu = fr.valley_min(f, [m], [d0])
+    return (d[0], d[1], d[2], np.log10(float(mu[0])), d0, m, q["n_s"], q["r"])
+
+
+def run(n=40, seed=20261211, workers=1):
     rng = np.random.default_rng(seed)
     draws = C + SG * rng.standard_normal((n, 3))
-    rows = []
-    for d in draws:
-        f = fr.Fast(tuple(d) + (80.3625,), mus=G)
-        q = ef.fixed_point(f, "I", 0.1, smooth=True)
-        m = q["m_rho"]; d0 = float(fr.v2(f, [m])[0])
-        _, mu = fr.valley_min(f, [m], [d0])
-        rows.append((d[0], d[1], d[2], np.log10(float(mu[0])), d0, m, q["n_s"], q["r"]))
-    return np.array(rows)
+    if workers > 1:
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor(max_workers=workers) as ex:
+            return np.array(list(ex.map(_one, draws, chunksize=4)))
+    return np.array([_one(d) for d in draws])
 
 
 def residuals(A):
@@ -38,7 +43,8 @@ def residuals(A):
 
 
 if __name__ == "__main__":
-    A = run()
+    n = int(sys.argv[1]) if len(sys.argv) > 1 else 40
+    A = run(n, workers=int(sys.argv[2]) if len(sys.argv) > 2 else 1)
     np.savetxt("analysis/v03/collapse_data.txt", A, header="M_t M_h alpha_s log10_mu* delta0** m_rho n_s r", fmt="%.6g")
     L = [f"{yn:4} vs {name:12}: slope {s:+.5f}  rms residual {e:.5f}  (spread of {yn}: {sd:.5f})" for (yn, name), (s, e, sd) in residuals(A).items()]
     X = np.column_stack([np.ones(len(A)), A[:, 0] - C[0], A[:, 1] - C[1], A[:, 2] - C[2]])

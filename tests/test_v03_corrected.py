@@ -107,3 +107,19 @@ def test_xi_window_of_prescription_I():
     assert 0.9738 - 5e-4 < b["n_s"] < 0.9738 + 5e-4 and c["n_s"] > b["n_s"]
     ii = ef.fixed_point(f, "II", 0.05, smooth=True)
     assert ii["n_s"] < 0.966
+
+
+def test_slope_of_the_v2_quartic_against_the_published_family():
+    f = _fast()
+    q = ef.fixed_point(f, "I", 0.1, smooth=True)
+    m = q["m_rho"]
+    d = float(fr.v2(f, [m])[0])
+    lH, de, lsr, on = fr.valley(f.profiles([m], d), [m], d, f.mus)
+    lf = ef.lamfun_cubic(lH, de, lsr, on, 0, f.mus)
+    mu, h = 5 * ef.M, 1e-3
+    slope = (np.log(lf(mu * (1 + h))) - np.log(lf(mu * (1 - h)))) / (np.log(1 + h) - np.log(1 - h))
+    assert 0.17 < slope < 0.22
+    t0 = ef.model_smash(0.1, lambda x: 1 + 0.0 * x, "I")
+    t3 = ef.model_smash(0.1, lambda x: 1 + 0.03 * np.log(x / ef.M), "I")
+    assert t3["n_s"] > t0["n_s"] and t3["r"] > t0["r"] and 0.9675 < t3["n_s"] < 0.9695
+    assert q["n_s"] > ef.model_smash(0.1, lambda x: 1 + 0.2 * np.log(x / ef.M), "I")["n_s"]
