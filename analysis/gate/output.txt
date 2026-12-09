@@ -1,0 +1,37 @@
+plan sha256 2aface34dbcdf10bfc6bda9d90e4b2b75c97ec4bbfd165c5eca7c7aa5fd3025b
+engine 4e3de7d7e1b0ae34121e2cc9ee18f341d4452ee8
+
+G1  Lambda_I(engine, SMASH inputs) = 1.483e+11 GeV; target 6.5e12; dlog10 = -1.642; tol 0.5 -> FAIL
+G1b V2 delta0** (SMASH inputs, m_rho 1e6) = 0.05997; range [1e-3, 1e-1] -> PASS
+    (row A for reference: Lambda_I = 4.045e+10 GeV)
+
+G2a quartic: n_s 0.94649 vs 0.94643, r 0.2853 vs 0.2857; rel errs 0.0012, 0.0014 -> PASS
+G2b plateau: n_s 0.96499 vs 0.96498, r 0.00350 vs 0.00350; rel errs 0.0003, 0.0007 -> PASS
+
+R1 V1: valley negative from 5.441e+10 to 7.305e+19 GeV (grid end 7.305e+19); -> PASS
+R2 m_rho 1e+05: delta0** 0.05904 vs 0.059 (+0.08 %) -> PASS; R3 critical at 8.01e+15 vs 8.0e+15 -> PASS; lambda_H there 0.0755; R5 min lambda below m_rho +0.0497 -> positive
+R2 m_rho 1e+06: delta0** 0.07029 vs 0.0703 (-0.02 %) -> PASS; R3 critical at 2.11e+15 vs 2.1e+15 -> PASS; lambda_H there 0.0864; R5 min lambda below m_rho +0.0353 -> positive
+R2 m_rho 1e+07: delta0** 0.08146 vs 0.0815 (-0.05 %) -> PASS; R3 critical at 6.20e+14 vs 6.2e+14 -> PASS; lambda_H there 0.0967; R5 min lambda below m_rho +0.0237 -> positive
+R4 II xi 0.05: N=55 n_s 0.9639 r 0.0149 (target 0.964-0.965) -> PASS; N=60 n_s 0.9669 r 0.0126; lam_sigma(m_rho) 1.82e-10
+R4 I  xi 0.05: N=55 n_s 0.9718 r 0.0308 (target 0.971-0.972) -> PASS; N=60 n_s 0.9747 r 0.0277; lam_sigma(m_rho) 2.62e-10
+R4 I  xi 0.1: N=55 n_s 0.9762 r 0.0288 (target 0.976-0.976) -> PASS; N=60 n_s 0.9788 r 0.0265; lam_sigma(m_rho) 9.36e-10
+
+F1 fixed point m_rho = sqrt(2 lam_sigma(m_rho)) f_A (A_s = 2.1e-9, N = 55)
+  II xi 0.05  f_A 3.0e+10: m_rho 5.959e+05 GeV, delta0** 0.0674, lam_sigma 1.97e-10, lam_Hs -3.65e-06, n_s 0.9639, r 0.0149 (4 steps); A_s 2.207e-9: lam_sigma 2.07e-10
+  II xi 0.05  f_A 7.0e+10: m_rho 1.324e+06 GeV, delta0** 0.0713, lam_sigma 1.79e-10, lam_Hs -3.57e-06, n_s 0.9639, r 0.0149 (4 steps); A_s 2.207e-9: lam_sigma 1.88e-10
+  II xi 0.05  f_A 1.2e+11: m_rho 2.217e+06 GeV, delta0** 0.0736, lam_sigma 1.71e-10, lam_Hs -3.54e-06, n_s 0.9639, r 0.0149 (5 steps); A_s 2.207e-9: lam_sigma 1.79e-10
+  II xi 0.1   f_A 3.0e+10: m_rho 9.327e+05 GeV, delta0** 0.0696, lam_sigma 4.83e-10, lam_Hs -5.80e-06, n_s 0.9644, r 0.0093 (4 steps); A_s 2.207e-9: lam_sigma 5.08e-10
+  II xi 0.1   f_A 7.0e+10: m_rho 2.072e+06 GeV, delta0** 0.0735, lam_sigma 4.38e-10, lam_Hs -5.67e-06, n_s 0.9644, r 0.0093 (5 steps); A_s 2.207e-9: lam_sigma 4.60e-10
+  II xi 0.1   f_A 1.2e+11: m_rho 3.465e+06 GeV, delta0** 0.0758, lam_sigma 4.17e-10, lam_Hs -5.62e-06, n_s 0.9644, r 0.0093 (5 steps); A_s 2.207e-9: lam_sigma 4.38e-10
+  II xi 1.0   f_A 3.0e+10: m_rho 6.162e+06 GeV, delta0** 0.0788, lam_sigma 2.11e-08, lam_Hs -4.08e-05, n_s 0.9649, r 0.0041 (5 steps); A_s 2.207e-9: lam_sigma 2.22e-08
+  II xi 1.0   f_A 7.0e+10: m_rho 1.362e+07 GeV, delta0** 0.0829, lam_sigma 1.89e-08, lam_Hs -3.96e-05, n_s 0.9649, r 0.0041 (6 steps); A_s 2.207e-9: lam_sigma 1.99e-08
+  II xi 1.0   f_A 1.2e+11: m_rho 2.242e+07 GeV, delta0** 0.0859, lam_sigma 1.74e-08, lam_Hs -3.87e-05, n_s 0.9649, r 0.0041 (5 steps); A_s 2.207e-9: lam_sigma 1.83e-08
+  I  xi 0.05  f_A 3.0e+10: m_rho 7.062e+05 GeV, delta0** 0.0685, lam_sigma 2.77e-10, lam_Hs -4.36e-06, n_s 0.9718, r 0.0315 (5 steps); A_s 2.207e-9: lam_sigma 2.91e-10
+  I  xi 0.05  f_A 7.0e+10: m_rho 1.580e+06 GeV, delta0** 0.0719, lam_sigma 2.55e-10, lam_Hs -4.28e-06, n_s 0.9717, r 0.0305 (4 steps); A_s 2.207e-9: lam_sigma 2.68e-10
+  I  xi 0.05  f_A 1.2e+11: m_rho 2.605e+06 GeV, delta0** 0.0747, lam_sigma 2.36e-10, lam_Hs -4.20e-06, n_s 0.9716, r 0.0299 (5 steps); A_s 2.207e-9: lam_sigma 2.48e-10
+  I  xi 0.1   f_A 3.0e+10: m_rho 1.291e+06 GeV, delta0** 0.0711, lam_sigma 9.26e-10, lam_Hs -8.11e-06, n_s 0.9761, r 0.0287 (4 steps); A_s 2.207e-9: lam_sigma 9.73e-10
+  I  xi 0.1   f_A 7.0e+10: m_rho 2.846e+06 GeV, delta0** 0.0750, lam_sigma 8.27e-10, lam_Hs -7.87e-06, n_s 0.9760, r 0.0274 (6 steps); A_s 2.207e-9: lam_sigma 8.69e-10
+  I  xi 0.1   f_A 1.2e+11: m_rho 4.678e+06 GeV, delta0** 0.0777, lam_sigma 7.60e-10, lam_Hs -7.68e-06, n_s 0.9758, r 0.0266 (5 steps); A_s 2.207e-9: lam_sigma 7.98e-10
+  I  xi 1.0   f_A 3.0e+10: m_rho 1.231e+07 GeV, delta0** 0.0824, lam_sigma 8.42e-08, lam_Hs -8.33e-05, n_s 0.9826, r 0.0317 (6 steps); A_s 2.207e-9: lam_sigma 8.85e-08
+  I  xi 1.0   f_A 7.0e+10: m_rho 2.692e+07 GeV, delta0** 0.0866, lam_sigma 7.40e-08, lam_Hs -8.00e-05, n_s 0.9828, r 0.0299 (6 steps); A_s 2.207e-9: lam_sigma 7.78e-08
+  I  xi 1.0   f_A 1.2e+11: m_rho 4.467e+07 GeV, delta0** 0.0890, lam_sigma 6.93e-08, lam_Hs -7.85e-05, n_s 0.9829, r 0.0290 (6 steps); A_s 2.207e-9: lam_sigma 7.28e-08

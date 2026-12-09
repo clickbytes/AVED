@@ -21,7 +21,17 @@ SUITES = [
     ("validator and tools", ["-m", "unittest", "discover", "-s", "tests", "-t", "."]),
     ("release", ["tools/release.py", "--self-test"]),
     ("init", ["init.py", "--self-test"]),
+    # The analyses' tests are pytest functions, which unittest discovery skips without a word; they run here.
+    ("analyses", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_fastrun.py", "tests/test_pq_window.py"]),
 ]
+
+
+def analyses_available():
+    """The analyses' suite needs packages and a local clone that the framework itself does not."""
+    if not os.path.isdir(os.path.join(ROOT, "related", "dessert", "src", "dessert")):
+        return False
+    probe = subprocess.run([sys.executable, "-c", "import numpy, scipy, pytest"], cwd=ROOT, capture_output=True)
+    return probe.returncode == 0
 
 
 def run(label, args):
@@ -34,6 +44,9 @@ def main(argv):
         return run("validate and compare", ["tools/check.py"])
     if argv == ["--test"]:
         for label, args in SUITES:
+            if label == "analyses" and not analyses_available():
+                print("\n=== %s ===\nskipped: needs numpy, scipy, pytest and the engine clone related/dessert" % label)
+                continue
             code = run(label, args)
             if code:
                 print("\nFAILED: %s" % label)

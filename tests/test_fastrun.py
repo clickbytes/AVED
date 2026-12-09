@@ -1,0 +1,115 @@
+"""analysis/fastrun.py (and its numba kernel) against dessert's extended.run and against the frozen reference outputs.
+
+tests/golden/fastrun.json holds the outputs of the numpy reference path (written by analysis/golden_fastrun.py before
+any optimisation); every optimisation must reproduce them bit for bit. tests/golden/extended_run.json holds
+dessert's extended.run at the engine commit of I-0001; AVED_SLOW=1 recomputes it."""
+import json
+import os
+import sys
+import unittest
+import warnings
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+# These tests need numpy, scipy, pytest and the local clone of the engine (related/dessert, not in the repository);
+# without them they are skipped, by name, rather than failing the validator's suite (which runs on the standard library).
+try:
+    import numpy as np
+    import pytest
+    import scipy  # noqa: F401
+except ImportError as e:
+    raise unittest.SkipTest(f"analyses need numpy, scipy and pytest: {e}")
+if not (ROOT / "related" / "dessert" / "src" / "dessert").is_dir():
+    raise unittest.SkipTest("analyses need the engine clone related/dessert")
+sys.path.insert(0, str(ROOT / "analysis"))
+warnings.filterwarnings("ignore")
+fr = pytest.importorskip("fastrun")
+import closure as cl  # noqa: E402
+
+ROW_A = (172.60, 125.20, 0.1180, 80.3692)
+SMASH = (172.38, 125.09, 0.1185, 80.385)
+G = json.loads((ROOT / "tests" / "golden" / "fastrun.json").read_text(encoding="utf-8"))
+E = json.loads((ROOT / "tests" / "golden" / "extended_run.json").read_text(encoding="utf-8"))
+COMBOS = [(p, xi, fA) for p in ("II", "I") for xi in (0.05, 0.1, 1.0) for fA in (3e10, 7e10, 1.2e11)]
+
+
+def same(a, b):
+    return np.array_equal(np.asarray(a, float), np.asarray(b, float))
+
+
+@pytest.fixture(scope="module")
+def fast():
+    return fr.Fast(ROW_A)
+
+
+def test_profile_matches_extended_run(fast):
+    """Every coupling on the grid, Standard Model and with a jump of 0.0703 at 1e6 GeV, within 1e-6 of extended.run."""
+    ref = E
+    if os.environ.get("AVED_SLOW"):
+        import golden_extended
+        ref = golden_extended.compute()
+    assert np.max(np.abs(fast.profiles(1e6, 0.0703)[:, :, 0] - np.array(ref["jump_1e6_0p0703"]))) < 1e-6
+    assert np.max(np.abs(fast.sm_states - np.array(ref["sm"]))) < 1e-6
+
+
+def test_golden(fast):
+    """Bit for bit: Standard Model states, Lambda_I, one profile, delta0** at 3 and 40 values of m_rho, both inputs."""
+    fs = fr.Fast(SMASH)
+    assert same(fast.sm_states, G["sm_rowA"]) and same(fs.sm_states, G["sm_smash"])
+    assert fr.lambda_I(fast.sm) == G["lambda_I_rowA"] and fr.lambda_I(fs.sm) == G["lambda_I_smash"]
+    assert same(fast.profiles(1e6, 0.0703)[:, :, 0], G["profile_1e6_0p0703"])
+    assert same(fr.v2(fast, [1e5, 1e6, 1e7]), G["v2_3"])
+    assert same(fr.v2(fast, np.logspace(4, 8, 40)), G["v2_scan40"])
+    assert same(fr.v2(fs, [1e6]), G["v2_smash_1e6"])
+
+
+def test_golden_fixed_points():
+    """F1 of I-0001, all 18 points, every step of every path, bit for bit (batched closure.fixed_points)."""
+    r = cl.fixed_points(COMBOS)
+    for a, b in zip(r, G["F1"]):
+        assert a["combo"] == b["combo"] and a["m_rho"] == b["m_rho"] and a["path"] == b["path"]
+
+
+def test_kernel_equals_numpy_path(fast):
+    """The compiled kernel and the numpy reference give the same bits on a batch with blow-ups (large delta)."""
+    if fr.KERNEL != "numba":
+        pytest.skip("numba not installed: the numpy path is in use")
+    m = np.repeat([1e4, 1e6, 1e8], 16)
+    d = np.tile(np.linspace(0.011, 0.25, 16), 3)
+    tJ = 2 * np.log(m)
+    k = np.searchsorted(fr.TG, tJ)
+    L = int(len(fr.TG) - k.min()) + 1
+    T = np.empty((L, len(m)))
+    for c in range(len(m)):
+        n = len(fr.TG) - k[c]
+        T[: L - n, c], T[L - n:, c] = tJ[c], fr.TG[k[c]:]
+    x = np.repeat(fast.sm_states[k.min()][:, None], len(m), axis=1)
+    x[4] += d
+    a, b = fr._rk4_nodes(x, T, 1), fr._rk4_nodes_numpy(x, T, 1)
+    fin = np.isfinite(b)
+    assert np.array_equal(fin, np.isfinite(a)) and np.array_equal(a[fin], b[fin])
+
+
+def test_v2_matches_iteration_0_1(fast):
+    """delta0** at m_rho 1e5, 1e6, 1e7 as computed with extended.run in I-0001 (analysis/gate/output.txt)."""
+    assert np.allclose(fr.v2(fast, [1e5, 1e6, 1e7]), [0.05904, 0.07029, 0.08146], rtol=2e-4)
+
+
+def test_lambda_I_smash_inputs():
+    """G1 of I-0001: at SMASH's inputs (1610.01639 s.5.4) the engine's instability scale is 1.48e11 GeV, not 6.5e12."""
+    assert fr.lambda_I(fr.Fast(SMASH).sm) == pytest.approx(1.483e11, rel=2e-3)
+
+
+def test_fixed_point_one_point():
+    """F1 of I-0001: prescription II, xi 0.05, f_A 7e10 GeV converges to m_rho 1.324e6 GeV, delta0** 0.0713."""
+    r = cl.fixed_points([("II", 0.05, 7e10)])[0]
+    assert r["converged"]
+    assert r["m_rho"] == pytest.approx(1.324e6, rel=5e-3)
+    assert r["path"][-1][1] == pytest.approx(0.0713, abs=2e-4)
+
+
+def test_gate_rerun_matches_recorded_run():
+    """analysis/gate/rerun_fast.py: every gate, reproduction and fixed point of I-0001 agrees with results.json."""
+    sys.path.insert(0, str(ROOT / "analysis" / "gate"))
+    import rerun_fast
+    assert rerun_fast.main() == 0

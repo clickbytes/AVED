@@ -7,10 +7,13 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Needs a decision
 
 - [T-0001](tasks/T-0001.md) · Write the first formulation of the hypothesis and choose the question of the first iteration · needs author · raised in 0.1.0
+- [T-0009](tasks/T-0009.md) · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) · needs author · raised in 0.1.0
 
 ## Work the project can do unaided
 
-Nothing.
+- [T-0004](tasks/T-0004.md) · Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables · needs data · raised in 0.1.0
+- [T-0007](tasks/T-0007.md) · S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008) · needs data · raised in 0.1.0
+- [T-0008](tasks/T-0008.md) · Iteration 0.2 and 0.3: threshold corrections, robustness, axion window, the map and the sealed decision table · needs data · raised in 0.1.0
 
 ## Work that needs someone or something outside
 
@@ -18,8 +21,9 @@ Nothing.
 
 ## Blocked
 
-Nothing.
+- [T-0002](tasks/T-0002.md) · Track the boilerplate issue on the failing first release run (research-boilerplate#6) · needs person · raised in 0.1.0
+- [T-0003](tasks/T-0003.md) · Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08 · needs person · raised in 0.1.0
 
 ## Closed
 
-None.
+2 done.

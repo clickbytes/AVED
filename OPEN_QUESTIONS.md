@@ -10,6 +10,67 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
+## Q-0002 · Do the sources confirm every number the master prompt states, and where do they differ?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0002.md)
+
+**Blocks:** Q-0003
+
+**What would close it.** Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (in a task or the iteration's method) and a report to the author (⛔ of step 2).
+
+## Q-0004 · Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
+
+**Blocked by:** Q-0003, Q-0006, Q-0007, Q-0008, Q-0009
+
+**Blocks:** Q-0005
+
+**What would close it.** A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002.
+
+## Q-0005 · Which future measurement decides which part of the map, and against what sealed prediction?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0005.md)
+
+**Blocked by:** Q-0004, Q-0010
+
+**What would close it.** Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements.
+
+## Q-0007 · Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0007.md)
+
+**Blocked by:** Q-0006
+
+**Blocks:** Q-0004
+
+**What would close it.** The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of Q-0003 covers that range.
+
+## Q-0008 · Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0008.md)
+
+**Blocks:** Q-0004
+
+**What would close it.** The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full text. Closed by "I", "II", or "undecided, both maps kept".
+
+## Q-0009 · Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0009.md)
+
+**Blocks:** Q-0004
+
+**What would close it.** (1) Numerical: extend the grid to 300 M̄_P and remove the clipping; if n_s and r under I at the fixed points move by more than 0.002 and 0.005, the published numbers were edge artefacts. (2) Physical: a statement, by decision, of the highest μ at which the running is trusted (e.g. M̄_P or M̄_P/√ξ); predictions whose pivot lies above it are reported as outside the model's validity, not as predictions.
+
+## Q-0010 · Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0010.md)
+
+**Blocks:** Q-0005
+
+**What would close it.** A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent, Q-0008, Q-0009); ΔN_eff from a light Goldstone (PQ, majoron); neutrino masses tied to v_σ (B−L); nothing below 10¹⁰ GeV (multiple-point principle, metastability). The question closes when the decision table of Q-0005 has a row per reading.
+
 ## Settled
 
-None yet.
+- [Q-0003](questions/Q-0003.md) · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? · answered by C-0010, C-0011
+- [Q-0006](questions/Q-0006.md) · Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? · answered by C-0008

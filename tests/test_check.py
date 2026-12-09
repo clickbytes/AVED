@@ -216,7 +216,10 @@ class Validator(unittest.TestCase):
     def setUpClass(cls):
         cls.tmp = tempfile.mkdtemp(prefix="check-test-")
         cls.clean = os.path.join(cls.tmp, "_base")
-        shutil.copytree(ROOT, cls.clean, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache", ".venv"))
+        # Untracked, gitignored trees the validator never reads (clones of related repositories, downloaded sources,
+        # generated kernels): a fresh clone has none of them, and copying them into every case cost most of the time.
+        shutil.copytree(ROOT, cls.clean, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache", ".venv",
+                                                                       "related", "external", "_generated"))
 
     @classmethod
     def tearDownClass(cls):
@@ -248,9 +251,13 @@ class Validator(unittest.TestCase):
 
     def test_every_check_is_seen_to_fail(self):
         cases = [(name, *case) for name, case in CASES.items()] + MORE
-        for n, (name, breaker, where, *env) in enumerate(cases):
+        # Each case is its own copy and its own process, so they run side by side; the assertions stay in order.
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=min(8, os.cpu_count() or 1)) as ex:
+            runs = list(ex.map(lambda nc: self.run_on(nc[1][1], "%s-%d" % (nc[1][0], nc[0]), nc[1][3] if len(nc[1]) > 3 else None),
+                               enumerate(cases)))
+        for (name, breaker, where, *env), r in zip(cases, runs):
             with self.subTest(check=name, file=where):
-                r = self.run_on(breaker, "%s-%d" % (name, n), env[0] if env else None)
                 soft = name in WARNINGS
                 if not soft:
                     self.assertNotEqual(r.returncode, 0, "the '%s' check let a broken input through" % name)

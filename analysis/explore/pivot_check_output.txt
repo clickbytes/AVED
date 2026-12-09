@@ -1,0 +1,9 @@
+172.57 0.118 I xi 0.1: pivot phi  24.7 M_P, mu_pivot  24.68 M_P (grid end 30 M_P), n_s 0.9760; valley factor min +0.0000 at 1.5e+15 GeV, at grid end +0.0433
+172.57 0.118 I xi 0.3: pivot phi  24.0 M_P, mu_pivot  23.96 M_P (grid end 30 M_P), n_s 0.9809; valley factor min +0.0000 at 7.7e+14 GeV, at grid end +0.0480
+172.57 0.118 II xi 0.3: pivot phi  13.3 M_P, mu_pivot   1.81 M_P (grid end 30 M_P), n_s 0.9647; valley factor min +0.0000 at 1.1e+15 GeV, at grid end +0.0450
+171.99 0.1189 I xi 0.1: pivot phi  30.4 M_P, mu_pivot  30.39 M_P (grid end 30 M_P), n_s 0.9891; valley factor min +0.0000 at 9.2e+16 GeV, at grid end +0.0250
+171.99 0.1189 I xi 0.3: pivot phi  30.6 M_P, mu_pivot  30.58 M_P (grid end 30 M_P), n_s 0.9939; valley factor min -0.0000 at 8.3e+16 GeV, at grid end +0.0251
+171.99 0.1189 II xi 0.3: pivot phi  13.5 M_P, mu_pivot   1.81 M_P (grid end 30 M_P), n_s 0.9644; valley factor min -0.0000 at 4.7e+16 GeV, at grid end +0.0266
+172.57 0.1189 I xi 0.1: pivot phi  26.2 M_P, mu_pivot  26.22 M_P (grid end 30 M_P), n_s 0.9764; valley factor min -0.0000 at 5.1e+15 GeV, at grid end +0.0358
+172.57 0.1189 I xi 0.3: pivot phi  26.8 M_P, mu_pivot  26.80 M_P (grid end 30 M_P), n_s 0.9806; valley factor min +0.0000 at 2.9e+15 GeV, at grid end +0.0386
+172.57 0.1189 II xi 0.3: pivot phi  13.3 M_P, mu_pivot   1.81 M_P (grid end 30 M_P), n_s 0.9648; valley factor min +0.0000 at 4.1e+15 GeV, at grid end +0.0369

@@ -8,27 +8,44 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 0: none |
-| Questions | 1 open or proposed, of 1 |
-| Decisions | 1 in force, 0 superseded |
-| Iterations | 0: none |
-| Sources | 0: none |
-| Open tasks | 1, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 1 neutral |
+| Claims | 12: 6 assumed, 1 reproduced, 3 computed, 1 derived, 1 withdrawn |
+| Questions | 8 open or proposed, of 10 |
+| Decisions | 4 in force, 0 superseded |
+| Iterations | 1: 1 closed |
+| Sources | 19: 3 fulltext, 1 abstract, 4 extract, 11 not read |
+| Open tasks | 7, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 3 against, 1 for, 3 neutral |
 
 ## What has been overturned
 
-Nothing yet.
+- [C-0001](../claims/C-0001.md) · withdrawn · Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1)
 
 ## What stands
 
-Nothing yet.
+- [C-0002](../claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and a vector-like quark…
+- [C-0003](../claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one). So a measured axion mass fixes v_σ.
+- [C-0004](../claims/C-0004.md) · assumption, assumed · The radial mode of σ has the mass M_σ = √(2λ_σ) v_σ, and integrating it out at M_σ shifts the Higgs quartic of the low-energy theory by the tree-level threshold δλ (to be taken in the exact form and normalisation printed in S-0002, compared with S-0012). The…
+- [C-0005](../claims/C-0005.md) · assumption, assumed · The top meter is evaluated under three switches: (A) the Monte Carlo mass read as the pole mass, the default; (A′) the same with an extra 0.5 GeV of interpretation uncertainty; (B) the MS-bar mass from the cross section converted to the pole mass. No result o…
+- [C-0006](../claims/C-0006.md) · assumption, assumed · With the SMASH field σ in the desert, FOUNDATION is the tangency condition for the flattest direction of the potential: min over μ of λ̃_H(μ) = λ_H(μ) − λ_Hσ(μ)²/λ_σ(μ) is zero, with λ̃_H run in the theory valid at each scale (the Standard Model below the rad…
+- [C-0007](../claims/C-0007.md) · assumption, assumed · SMASH inflation, if the SMASH field is the resident, runs in the HHSI branch: the Higgs-σ portal coupling is negative, λ_Hσ < 0, and the inflaton is a mixture of the Higgs and the modulus of σ along the valley. The HSI branch (λ_Hσ > 0, inflation by σ alone)…
+- [C-0008](../claims/C-0008.md) · theorem, derived · With λ_H, λ_σ > 0, λ̃_H = λ_H(1 − Θ) and λ̃_σ = λ_σ(1 − Θ), where Θ = λ_Hσ²/(λ_H λ_σ). So the V2 condition min_μ λ̃_H(μ) = 0 (C-0006) is the same as min_μ λ̃_σ(μ) = 0 and max_μ Θ(μ) = 1: the couplings touch, at one scale μ*, the boundary of SMASH's sufficient…
+- [C-0009](../claims/C-0009.md) · computation, computed · In the HHSI branch, with the leading high-temperature thermal mass of σ (1610.01639 eq. deltaT), the negative portal lowers the thermal mass by |λ_Hσ|/3 · T², so thermal Peccei-Quinn restoration needs the right-handed neutrino and KSVZ Yukawas above a floor,…
+- [C-0010](../claims/C-0010.md) · computation, reproduced · With the dessert engine at 4e3de7d (three-loop Standard Model running, tree-level jump δ at m_ρ) and the parent's one-loop portal and λ_σ running above m_ρ, at inputs P7 row A (m_t 172.60, m_h 125.20, α_s 0.1180, m_W 80.3692 GeV), on the grid 300 GeV to 30 M̄…
+- [C-0011](../claims/C-0011.md) · computation, computed · At SMASH's inputs (m_t = 172.38, m_h = 125.09 GeV, α_s(m_Z) = 0.1185, m_W = 80.385 GeV) the dessert engine at 4e3de7d (Buttazzo et al. matching, three-loop running) puts the Standard Model instability scale, where λ first turns negative, at Λ_I = 1.48 × 10¹¹…
+- [C-0012](../claims/C-0012.md) · computation, computed · Under V2, with A_s = 2.1 × 10⁻⁹ at N = 55, inputs P7 row A and the self-consistency m_ρ = √(2λ_σ(m_ρ)) f_A, the iteration from m_ρ = 10⁶ GeV converges (|Δ ln m_ρ| < 10⁻³) in 4–6 steps for both prescriptions, ξ ∈ {0.05, 0.1, 1} and f_A ∈ {3, 7, 12} × 10¹⁰ GeV.…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0002](../questions/Q-0002.md) | Do the sources confirm every number the master prompt states, and where do they differ? | open | data | Every source S-0001 to S-0013 read to the level recorded in its record, with the place of each number; a table of the prompt's numbers against the sources, each marked found, differs or not found. Closed by that table (… |
+| [Q-0004](../questions/Q-0004.md) | Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not? | proposed | data | A sealed plan (its hash committed before computing) and the map computed from it with the gate of Q-0003 passed; verdicts per D-0002. |
+| [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
+| [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
+| [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
+| [Q-0009](../questions/Q-0009.md) | Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? | open | data | (1) Numerical: extend the grid to 300 M̄_P and remove the clipping; if n_s and r under I at the fixed points move by more than 0.002 and 0.005, the published numbers were edge artefacts. (2) Physical: a statement, by de… |
+| [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 
 ## Iterations under way
 
@@ -37,7 +54,18 @@ None.
 ## What waits for a decision or for someone outside
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
+- [T-0002](../tasks/T-0002.md) · blocked · needs person · Track the boilerplate issue on the failing first release run (research-boilerplate#6)
+- [T-0003](../tasks/T-0003.md) · blocked · needs person · Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08
+- [T-0009](../tasks/T-0009.md) · decide · needs author · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II)
 
 ## Latest released changes
 
-Nothing released yet.
+**0.1.0 (2026-12-09)**
+
+- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+- [neutral] Step 1 of the master prompt recorded before any computation: the refutation condition (D-0002), the iteration split and the bootstrap commit (D-0003), assumptions C-0001 to C-0005, questions Q-0002 to Q-0007, sources S-0001 to S-0015 (two read as extracts, thirteen not read). Overturned in the prompt so far, pending the primary sources (Q-0002): PRL 118, 071802 is arXiv:1608.05414 per SEED E12, not 1610.01639; DESSERT P7 uses 172.60 GeV, not 172.57; the SMASH jump that gives F1 is 0.0112 to 0.0116, and P10's window starts at 10^8 GeV only because its scan does. Q-0006 asks whether the CMB fixes lambda_sigma at all without xi_sigma.
+- [against] F1 (min lambda_H = 0 for the SMASH resident, C-0001) withdrawn: the valley quartic is negative from 5.4e10 GeV to 30 M_P (reproduced, C-0010). Replaced by FOUNDATION V2 with the HHSI branch (D-0004, C-0006, C-0007), owner-approved; V2 is SMASH's own HHSI stability boundary, a tree-level flat direction (C-0008), so its novelty is a reformulation, not a new model (T-0005).
+- [for] Thermal PQ restoration in HHSI is possible: the Yukawa window is open at the V2 thresholds (C-0009), so the isocurvature kill of T-0004 is not triggered at leading order.
+- [neutral] Iteration 0.1 (I-0001, plan frozen before the run): the dessert engine reproduces the parent's V2 thresholds delta0** = 0.059/0.070/0.081 to 0.1 % and the exact inflation limits (C-0010), and the m_rho fixed point converges at all 18 points (C-0012).
+- [against] Gate G1 failed: at SMASH's inputs the engine's Standard Model instability scale is 1.5e11 GeV, 1.6 decades below SMASH's printed 6.5e12 GeV (C-0011); SMASH's scan regions are not overlaid on the engine's maps until the definition is checked. Q-0003 answered "fail on Lambda_I".
+- [against] The prescription labels of the parent are the literature's reversed, and the ultraviolet argument on record (scale invariance with a dilaton, S-0019) favours the prescription mu = phi/Omega under which n_s ~ 0.964 (Q-0008).

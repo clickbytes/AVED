@@ -8,22 +8,42 @@ This file holds the current formulation and nothing else: no number that a recor
 
 ## Statement
 
-*Not yet written.* State what is proposed in a few sentences that an observation, a computation or a proof could count against. Q-0001 asks for it and T-0001 is the task.
+**Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003).
+
+Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class "scalar with a vacuum value", the SMASH field σ, to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass (D-0004).
+
+Unknowns: v_σ, λ_σ, λ_Hσ (negative), ξ_σ (Q-0006). Conditions: V2, the amplitude A_s, the axion abundance; one parameter stays free, ξ_σ, read through r. Derived: the resident's mass M_σ and the threshold δ = λ_Hσ²/λ_σ, in the forms printed by SMASH (C-0004), not in recalled ones. Every prediction is shown under both renormalisation prescriptions of inflation until Q-0008 is closed.
 
 ## What is assumed
 
-Each assumption is a claim of type `assumption` with status `assumed`, kept apart from what is derived or computed. List their identifiers here once they exist.
+- C-0006: FOUNDATION as V2, min over μ of λ̃_H = λ_H − λ_Hσ²/λ_σ is zero (replaces C-0001, F1, withdrawn by D-0004).
+- C-0007: inflation in the HHSI branch, λ_Hσ < 0.
+- C-0002: one resident, the SMASH field σ.
+- C-0003: m_A(f_A) from the QCD topological susceptibility, with v_σ = f_A.
+- C-0004: the forms of M_σ and δλ printed by SMASH.
+- C-0005: the top-mass definition as an explicit switch.
 
 ## What would refute it
 
-The observations that would end the hypothesis, as distinct from the ones that would end a single claim. Written before the results they concern, dated, and never reworded after a result without a decision saying so.
+D-0002, fixed before any computation: for each axion mass, the λ_Hσ predicted from δλ and λ_σ must satisfy vacuum stability, perturbativity up to M_Pl, the constraints of the chosen inflation branch and the dark-matter abundance; if no λ_σ allowed by the CMB satisfies all of them, the class member is excluded at that m_A.
 
 ## What is meant by the words
 
-Each term is defined once, where it is introduced. When a word has several meanings that the evidence can reach separately, name them here and make every claim say which one it reaches.
+- **The desert**: the range of energies between the top-quark mass and the reduced Planck scale, in which no particle has been observed.
+- **V1 / V2**: FOUNDATION as min λ_H = 0 (V1) or as min of the flattest-valley quartic λ̃_H = 0 (V2); identical in the Standard Model.
+- **Prescription I / II**: the renormalisation scale during inflation, μ = φ (I) or μ = φ/Ω (II).
+- **D**: the transfer to λ(M_Pl) from everything beyond the Standard Model; "empty" means |D| < B = 0.0019 (DESSERT).
+- **Meter**: a measured quantity that, through stated assumptions, fixes one unknown of the resident.
+- **Compton line**: the resident's mass M_σ, read as a place between m_t and M_Pl.
+- **Oasis / mirage**: a point of the map where every condition of D-0002 holds / where no allowed λ_σ closes.
 
 ## What remains
 
-The queue of the programme: the open questions in the order they should be taken, each with the first step that would decide it. The full list is generated in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md); this section holds only the order and the reason for it.
-
-1. Q-0001: the first formulation.
+1. Q-0002: read the sources and check every number of the master prompt (step 2).
+2. Q-0006: does the CMB fix λ_σ or only λ_σ / ξ_σ²?
+3. Q-0007: does SMASH's λ_σ put the resident below DESSERT P10's window?
+4. Q-0003: the gate, question of iteration 0.1.
+5. Q-0004: the map (0.2). Q-0005: the decision table (0.3).
+6. Q-0008: prescription I or II, which decides whether the closure sits in tension with n_s.
+7. T-0003: the parent programme's V2 runs (S0, S0b) brought in and reproduced.
+8. Q-0001: the formulation, the author's decision on the pull request of `version/0.1`.
