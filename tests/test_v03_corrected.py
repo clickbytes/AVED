@@ -98,3 +98,12 @@ def test_valley_quartic_is_a_near_cancellation_at_inflationary_scales():
         r = de[i, 0] / lH[i, 0]
         return r / (1 - r)
     assert 30 < amp(2.9) < 45 and 20 < amp(19.2) < 32 and amp(0.01) > 200
+
+
+def test_xi_window_of_prescription_I():
+    f = _fast()
+    a, b, c = (ef.fixed_point(f, "I", x, smooth=True) for x in (0.03, 0.05, 0.1))
+    assert a["r"] > 0.032 > b["r"] and a["n_s"] < 0.9712
+    assert 0.9738 - 5e-4 < b["n_s"] < 0.9738 + 5e-4 and c["n_s"] > b["n_s"]
+    ii = ef.fixed_point(f, "II", 0.05, smooth=True)
+    assert ii["n_s"] < 0.966

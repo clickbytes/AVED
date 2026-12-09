@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] SMASH's own inflation analysis is tree-level with a constant quartic (l. 755): its prediction is what prescription II gives here; the running of prescription I is an extension that SMASH leaves to "a more detailed analysis", and V2 forces the model into the regime where that analysis is not optional: the valley quartic is a 96 to 98 % cancellation at the inflationary scales (C-0025). Q-0012 corrected: the earlier note that SMASH uses prescription I was too strong.
+- [neutral] The general effect (one-loop running of the quartic raising n_s towards ACT) is published (arXiv:2504.06002, S-0020, abstract level); what V2 would add is the fixed shape and the one-number prediction (T-0016 to confirm).
+- [for] With the bound r < 0.032 and the n_s of ACT with DESI, prescription I with V2 leaves xi between 0.04 and 0.15 and r between 0.026 and 0.031; prescription II is 3.3 sigma below ACT with DESI DR2 at every xi (C-0026).
 - [against] A defect in the inherited inflation code: the end of inflation is spurious when the valley quartic touches zero at small fields, which affected one corner of C-0015 (n_s by 0.003, r by up to 20 %); erratum in C-0015, centre and the other corners unaffected (C-0020).
 - [for] Under prescription I with V2 saturated the three inputs enter through one number and the prediction is r = 0.027 +- 0.005 and n_s = 0.978 +- 0.001, which a measurement of r below 0.02 would refute and the bound r < 0.032 already cuts a quarter of (C-0023). The failure of gate A4 is harmless for these (C-0024).
 - [against] Under prescription II the CMB cannot see V2 at all: n_s and r are those of plain non-minimal quartic inflation for every input, portal and f_A (C-0022). The axion mass does not predict n_s or r under either prescription; xi does.

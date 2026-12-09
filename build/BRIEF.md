@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 25: 6 assumed, 1 reproduced, 15 computed, 2 derived, 1 withdrawn |
+| Claims | 26: 6 assumed, 1 reproduced, 16 computed, 2 derived, 1 withdrawn |
 | Questions | 9 open or proposed, of 12 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 2: 2 closed |
 | Sources | 21: 3 fulltext, 3 abstract, 4 extract, 11 not read |
-| Open tasks | 11, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 9 against, 3 for, 8 neutral |
+| Open tasks | 12, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 9 against, 4 for, 10 neutral |
 
 ## What has been overturned
 
@@ -46,6 +46,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0023](../claims/C-0023.md) · computation, computed · In the corrected setup (C-0020, C-0021), prescription I, ξ = 0.1, f_A = 7 × 10¹⁰ GeV, V2 saturated, for 40 Gaussian draws of M_t (172.60 ± 0.27), M_h (125.13 ± 0.11), α_s (0.1180 ± 0.0009), seed 20261211: (a) n_s = 0.9784 ± 0.0010 and r = 0.0275 ± 0.0047 (16/…
 - [C-0024](../claims/C-0024.md) · computation, computed · At the central inputs, m_ρ = 2.0 × 10⁶ and 2.7 × 10⁶ GeV, the valley factor built with the one-plus-two-loop betas of the portal and of λ_σ (C-0016; each with its own δ₀**: 0.0742 → 0.0764 and 0.0761 → 0.0784) instead of the one-loop betas changes the inflati…
 - [C-0025](../claims/C-0025.md) · computation, computed · At the central inputs with V2 saturated (m_ρ = 2.70 × 10⁶ GeV, δ₀** = 0.0761), the valley quartic is λ_σ(μ) (1 − δ(μ)/λ_H(μ)), and δ/λ_H = 0.9991, 0.9961, 0.9792, 0.9736, 0.9668, 0.9629, 0.9602 at μ = 1.05 × 10⁻⁴, 0.01, 0.955, 2.9, 9.9, 19.2, 30 M̄. A relativ…
+- [C-0026](../claims/C-0026.md) · computation, computed · At the central inputs, V2 saturated, f_A = 7 × 10¹⁰ GeV, corrected setup (C-0020 to C-0022), for ξ = 0.005, 0.01, 0.02, 0.03, 0.05, 0.07, 0.1: prescription I has n_s = 0.9614, 0.9647, 0.9682, 0.9705, 0.9738, 0.9760, 0.9782 and r = 0.092, 0.061, 0.041, 0.034,…
 
 ## Open questions
 
