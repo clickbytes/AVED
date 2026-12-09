@@ -36,7 +36,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.11.0**, in progress, draft: this is not a release. The last released version is 0.10.0, on 2026-12-09.
+**Version 0.11.0**, released 2026-12-09.
 
 ## What is happening now
 
@@ -123,13 +123,13 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.11.0 | 2026-12-09 | [I-0011](iterations/I-0011.md) | Q-0019 Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each? | The hypothesis is unchanged; no prediction or falsifier of the project changes, and the seal (`sealed/PREDICTIONS-2026-12.md`) keeps its hash. | yes | neutral | [v0.11.0](https://github.com/clickbytes/AVED/tree/v0.11.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-09 | [I-0010](iterations/I-0010.md) | Q-0018 Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)? | C-0051 recorded; Q-0018 answered (no). | no | against | [v0.10.0](https://github.com/clickbytes/AVED/tree/v0.10.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-09 | [I-0009](iterations/I-0009.md) | Q-0017 Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? | The hypothesis is unchanged; no prediction and no falsifier changes. | no | neutral | [v0.9.0](https://github.com/clickbytes/AVED/tree/v0.9.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.9.0) |
 | 0.8.0 | 2026-12-09 | [I-0008](iterations/I-0008.md) | Q-0016 Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do? | The hypothesis is unchanged. | no | neutral | [v0.8.0](https://github.com/clickbytes/AVED/tree/v0.8.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.8.0) |
 | 0.7.0 | 2026-12-09 | [I-0007](iterations/I-0007.md) | Q-0015 Does V2 bound the Yukawa couplings of the right-handed neutrinos, and is the bound compatible with leptogenesis in SMASH? | The hypothesis is unchanged. | no | against | [v0.7.0](https://github.com/clickbytes/AVED/tree/v0.7.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.7.0) |
-| 0.6.0 | 2026-12-09 | [I-0006](iterations/I-0006.md) | Q-0005 Which future measurement decides which part of the map, and against what sealed prediction? | The hypothesis is unchanged. | no | against | [v0.6.0](https://github.com/clickbytes/AVED/tree/v0.6.0) | [notes](https://github.com/clickbytes/AVED/releases/tag/v0.6.0) |
 
-The 5 newest of 10. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 11. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

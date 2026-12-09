@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.11.0 (2026-12-09)
+
 - [neutral] The author adopted H-001 v1, "One tangency point", as the formulation of the hypothesis (D-0010, formulation changed; Q-0001 answered, T-0001 done): a thesis, four assumptions that are assumptions and not claims, a conjecture (T-0022), what decides and a list of falsifiers. The V2 three-meters draft stays as the operational programme. Novelty is not claimed until Gildener-Weinberg and Froggatt-Nielsen are read.
 - [neutral] The full prompt that T-0024 waited for is saved, with its outside code under `analysis/outside/`, untrusted; its outside numbers stay L1 until reproduced. Two data values in exploratory scripts and records (P-ACT-LB 0.9743 +- 0.0034, SPT+DESI 0.9726 +- 0.0028) are not printed in the papers: erratum notes added.
 - [neutral] Integration of a summary of a prompt by another assistant, with hypothesis H-001 "The edge has one shape" (five parts): saved whole, kept as the author's loose sketch v0 and not adopted; the formulation is unchanged and Q-0001 stays open (D-0009). Opened: the notation (T-0021), the proof that the 2 of 2/L is universal (T-0022), the running of the spectral index as a second addendum to the seal (T-0023), and what needs the full prompt, with two predecessors the novelty verdict D-0005 does not cite (T-0024).
