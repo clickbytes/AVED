@@ -40,7 +40,7 @@ D-0002, fixed before any computation: for each axion mass, the λ_Hσ predicted 
 ## What remains
 
 1. Q-0012: the share of the running that the inflaton feels, between the Einstein scale (none) and the Jordan scale (all). Given the share, the chain from V2 to (n_s, r) is a result, its expressions reproduce printed numbers of the literature, and the predictions are sealed (D-0006, `sealed/PREDICTIONS-2026-12.md`). The share is fixed by no calculation inside the model; a measurement of r fixes it.
-2. Q-0015: whether V2 bounds the Yukawa couplings of the right-handed neutrinos, which lower r at the Jordan scale (C-0044), and whether that fits leptogenesis.
+2. The neutrino Yukawas are bounded by V2 (C-0046) and move the Jordan-scale numbers along the way, r down and then up (C-0047; addendum to the seal, D-0007). Open: running Yukawas, and a leptogenesis computation for the spectrum C-0048 points to.
 3. T-0019: the KSVZ quark in the running of the strong coupling, comparable to the input errors by estimate (C-0045).
 4. A likelihood analysis with public chains; LiteBIRD and the axion-side experiments in their own sources (Q-0005).
 5. Q-0010: what the scalar is. Q-0002, Q-0007: the numbers of the master prompt against the sources.
