@@ -6,6 +6,12 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.9.0 (2026-12-09)
+
+- [for] Iteration I-0009: when alpha_s or the KSVZ quark change the running, n_s and r at the Jordan scale follow mu* alone, and the forward model holds on those profiles (C-0050). This accounts for the failed prediction of 0.8: the quark lowers mu* where a larger alpha_s raises it.
+- [against] Two gates failed: along the neutrino Yukawas the forward model does not give the sky beyond y4 near 0.004, with the fixed constant or with one measured on each profile. The constant of the tilt falls and changes sign, which turns r, but the form 2/L - c0 no longer describes the profile. The forward model's range of validity is now stated in C-0034 and C-0036.
+- [neutral] Two tests of the validator named "0.9" as an example of a version the project is not at; they failed when the project reached it and now name 0.999.
+- [neutral] The pipeline runs the numerical tests for the first time (T-0020): until now every release was tested numerically on the author's machine only. Golden values are compared bit for bit on Windows and to 1e-6 elsewhere, because the compiled kernel proved not reproducible to the bit between Linux machines.
 ## 0.8.0 (2026-12-09)
 
 - [against] Iteration I-0008: the estimate of 0.6 that a KSVZ quark is worth 0.4 to 4.3 standard errors of alpha_s for the predictions is refuted (C-0045). Propagated through the engine it lowers r at the Jordan scale by 1.4 % to 4.3 %, a quarter of a standard error or less and of the opposite sign; the gate that predicted the equivalence failed (C-0049).

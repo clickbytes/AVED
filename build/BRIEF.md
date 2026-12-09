@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 49: 6 assumed, 1 reproduced, 35 computed, 2 derived, 3 refuted, 2 withdrawn |
-| Questions | 9 open or proposed, of 17 |
+| Claims | 50: 6 assumed, 1 reproduced, 36 computed, 2 derived, 3 refuted, 2 withdrawn |
+| Questions | 8 open or proposed, of 17 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 9: 1 running, 8 closed |
+| Iterations | 9: 9 closed |
 | Sources | 30: 5 fulltext, 4 abstract, 10 extract, 11 not read |
 | Open tasks | 8, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 22 against, 14 for, 21 neutral |
+| Changes, by the way each cut | 23 against, 15 for, 23 neutral |
 
 ## What has been overturned
 
@@ -70,6 +70,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0047](../claims/C-0047.md) · computation, computed · At the V2 solution for each y4 (central inputs, cut-off 300 reduced Planck masses, portal at one loop, numerical model): at the Jordan scale r falls by 4.0 %, 8.1 %, 11.0 %, 11.4 % at y4 = 0.002, 0.004, 0.006, 0.008 for xi = 0.1 and then rises, to -3.8 % at 0…
 - [C-0048](../claims/C-0048.md) · computation, computed · From the definitions with v_sigma = f_A (M_i = Y_ii f_A/sqrt 2, lambda_sigma = m_rho^2/(2 f_A^2)): sum M_i^4 = 2 pi^2 y4 m_rho^2 f_A^2. With SMASH's own y4 this gives its printed bounds M_1 < 0.3 and 0.8 lambda_sigma^(1/4) f_A (0.299 and 0.811). With V2's lim…
 - [C-0049](../claims/C-0049.md) · computation, computed · With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the numerical model othe…
+- [C-0050](../claims/C-0050.md) · computation, computed · The forward model of C-0034 (the sky from mu* and the constant c0 of the tilt d ln f/dL = 2/L - c0) evaluated on profiles rebuilt from the recorded solutions of I-0007 and I-0008, Jordan scale, xi = 0.1 and 1. (1) With alpha_s moved by one standard error eith…
 
 ## Open questions
 
@@ -83,11 +84,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
-| [Q-0017](../questions/Q-0017.md) | Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? | proposed | data | The forward model evaluated on those changed profiles with their own mu*, with c0 fixed and with c0 measured on each, against the numerical values already recorded. |
 
 ## Iterations under way
 
-- [I-0009](../iterations/I-0009.md) · running · Do n_s and r at the Jordan scale follow mu* alone when the quark, alpha_s or the neutrino Yukawas change the running, and if not, what else moves? · on Q-0017
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -98,8 +98,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.8.0 (2026-12-09)**
+**0.9.0 (2026-12-09)**
 
-- [against] Iteration I-0008: the estimate of 0.6 that a KSVZ quark is worth 0.4 to 4.3 standard errors of alpha_s for the predictions is refuted (C-0045). Propagated through the engine it lowers r at the Jordan scale by 1.4 % to 4.3 %, a quarter of a standard error or less and of the opposite sign; the gate that predicted the equivalence failed (C-0049).
-- [for] V2 keeps its solution with the quark at 10^6, 10^8 and 10^10 GeV, and the Einstein-scale predictions do not move. The quark is below the input errors; no falsifier of the seal changes.
-- [neutral] The quark is put into the running by a wrapper that is bit-identical to the engine without it; `related/dessert` is unchanged. T-0019 done, Q-0016 answered; T-0008 closed as a container, with what it left undone named.
+- [for] Iteration I-0009: when alpha_s or the KSVZ quark change the running, n_s and r at the Jordan scale follow mu* alone, and the forward model holds on those profiles (C-0050). This accounts for the failed prediction of 0.8: the quark lowers mu* where a larger alpha_s raises it.
+- [against] Two gates failed: along the neutrino Yukawas the forward model does not give the sky beyond y4 near 0.004, with the fixed constant or with one measured on each profile. The constant of the tilt falls and changes sign, which turns r, but the form 2/L - c0 no longer describes the profile. The forward model's range of validity is now stated in C-0034 and C-0036.
+- [neutral] Two tests of the validator named "0.9" as an example of a version the project is not at; they failed when the project reached it and now name 0.999.
+- [neutral] The pipeline runs the numerical tests for the first time (T-0020): until now every release was tested numerically on the author's machine only. Golden values are compared bit for bit on Windows and to 1e-6 elsewhere, because the compiled kernel proved not reproducible to the bit between Linux machines.

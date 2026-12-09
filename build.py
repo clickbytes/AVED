@@ -22,7 +22,7 @@ SUITES = [
     ("release", ["tools/release.py", "--self-test"]),
     ("init", ["init.py", "--self-test"]),
     # The analyses' tests are pytest functions, which unittest discovery skips without a word; they run here.
-    ("analyses", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_fastrun.py", "tests/test_pq_window.py", "tests/test_fits.py", "tests/test_v02_beta2.py", "tests/test_v02_robustness.py", "tests/test_v02_gates.py", "tests/test_v03_onoff.py", "tests/test_v03_corrected.py", "tests/test_v04_gates.py", "tests/test_v05_literature.py", "tests/test_v06_seal.py", "tests/test_v07_yukawa.py", "tests/test_v08_ksvz.py"]),
+    ("analyses", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_fastrun.py", "tests/test_pq_window.py", "tests/test_fits.py", "tests/test_v02_beta2.py", "tests/test_v02_robustness.py", "tests/test_v02_gates.py", "tests/test_v03_onoff.py", "tests/test_v03_corrected.py", "tests/test_v04_gates.py", "tests/test_v05_literature.py", "tests/test_v06_seal.py", "tests/test_v07_yukawa.py", "tests/test_v08_ksvz.py", "tests/test_v09_account.py"]),
 ]
 
 
