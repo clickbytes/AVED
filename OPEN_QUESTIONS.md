@@ -72,6 +72,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-0007), in which the scale is not chosen by hand. If neither fixes it, both rows stay in the map as a theoretical uncertainty.
 
+## Q-0016 · Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0016.md)
+
+**What would close it.** The engine's running with the threshold, giving the jump, mu*, n_s and r for quark masses of 10^6, 10^8, 10^10 GeV at both scales, set against the change from one standard error of alpha_s (T-0019).
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? · answered by C-0010, C-0011
