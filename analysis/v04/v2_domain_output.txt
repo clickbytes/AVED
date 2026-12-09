@@ -1,0 +1,5 @@
+draws 2000; refused at m_rho 1e6: 13 (0.65%); at 1e7: 11 (0.55%)
+accepted jumps at 1e6: min 0.0130, median 0.0708, max 0.1290
+accepted jumps at 1e7: min 0.0132, median 0.0821, max 0.1549
+refused points (1e6): M_t from 170.67 to 171.97, alpha_s from 0.1179 to 0.1208
+z(alpha_s)*0.38 - z(M_t): smallest among refused +2.23, largest among accepted +2.75

@@ -173,6 +173,10 @@ def valley_min(fast: Fast, mrho, delta):
     return v[k, cols], fast.mus[k]
 
 
+class V2NoRoot(ValueError):
+    """V2 has no solution with a jump inside the bracket (the valley is already non-negative at its lower end)."""
+
+
 def v2(fast: Fast, mrho, lo: float = 0.011, hi: float = 0.25, n: int = 48, passes: int = 3) -> np.ndarray:
     """delta0**(m_rho) for every m_rho at once: min over mu > m_rho of (lambda_H - delta) = 0.
 
@@ -187,9 +191,14 @@ def v2(fast: Fast, mrho, lo: float = 0.011, hi: float = 0.25, n: int = 48, passe
         v, _ = valley_min(fast, np.repeat(mrho, n), D.ravel())
         v = v.reshape(m, n)
         for i in range(m):
-            s = np.where(np.sign(v[i, :-1]) != np.sign(v[i, 1:]))[0]
+            # A root is a change of sign between two finite values. A step from a finite value to a blow-up of the
+            # profile (NaN, at large delta) is not one: where the Standard Model is nearly stable the valley minimum is
+            # already positive at `lo`, and the first "change" is that blow-up (T-0018).
+            fin = np.isfinite(v[i, :-1]) & np.isfinite(v[i, 1:])
+            s = np.where(fin & (np.sign(v[i, :-1]) != np.sign(v[i, 1:])))[0]
             if len(s) == 0:
-                raise ValueError(f"no root of the valley minimum in [{lo_[i]}, {hi_[i]}] at m_rho {mrho[i]:.3e}")
+                raise V2NoRoot(f"no root of the valley minimum in [{lo_[i]}, {hi_[i]}] at m_rho {mrho[i]:.3e}: "
+                               f"the minimum at the lower end is {v[i, 0]:+.3e}")
             j = s[0]
             a, b, va, vb = D[i, j], D[i, j + 1], v[i, j], v[i, j + 1]
             lo_[i], hi_[i] = a, b
