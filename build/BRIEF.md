@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.5.0** · a research programme, not peer reviewed
+**Version 0.6.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 41: 6 assumed, 1 reproduced, 28 computed, 2 derived, 2 refuted, 2 withdrawn |
 | Questions | 9 open or proposed, of 14 |
 | Decisions | 5 in force, 0 superseded |
-| Iterations | 5: 5 closed |
+| Iterations | 6: 1 running, 5 closed |
 | Sources | 26: 5 fulltext, 2 abstract, 8 extract, 11 not read |
 | Open tasks | 10, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 16 against, 11 for, 16 neutral |
@@ -79,7 +79,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0006](../iterations/I-0006.md) · running · Which future measurement decides which part of the map, and against what sealed prediction? · on Q-0005
 
 ## What waits for a decision or for someone outside
 
