@@ -37,3 +37,7 @@ What K cannot decide: whether running read at μ above M̄_P means anything. Tha
 - A2 within 15 %: C-0014 becomes a result of this plan at the sourced inputs. Otherwise its slopes are replaced.
 - A4 below 0.1: the one-loop portal running is adequate for the map. Otherwise the map of 0.3 uses two-loop running.
 - G1': if the needed shift of y_t² is of the size of the corrections SMASH's matching leaves out (to be compared with the literature in the record, not here), C-0011 is explained as a difference of matching; if it is much larger, it stays unexplained.
+
+## Amendment 1 (2026-12-09, after the freeze at bb4c11e0..., before any gate was run)
+
+Nothing above is changed. Disclosure only: after the freeze the author pasted a handoff report of another assistant (`reviews/2026-12-09-handoff-sessions-7-9-december.md`). It holds results that overlap two gates, computed with the parent code on the same engine: its A1 (the mixing angle of C-0013 against numerical diagonalisation, agreement better than 2 × 10⁻⁶) and its A4 (at m_ρ = 10⁶ GeV, one input varied at a time around 172.60/125.20/0.1180: ∂δ₀**/∂M_t = +0.0284 per GeV, ∂δ₀**/∂M_h = −0.0144 per GeV, ∂δ₀**/∂α_s = −10.75; log₁₀ μ* moving by ∓0.87 per ±0.5 GeV of M_t). Gates A1 and A2 of this plan are therefore not blind to those numbers; their tolerances and statistics stay as frozen. Gates K, A4 (two-loop portal) and G1' have no counterpart in the report.

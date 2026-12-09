@@ -70,6 +70,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent, Q-0008, Q-0009); ΔN_eff from a light Goldstone (PQ, majoron); neutrino masses tied to v_σ (B−L); nothing below 10¹⁰ GeV (multiple-point principle, metastability). The question closes when the decision table of Q-0005 has a row per reading.
 
+## Q-0011 · Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0011.md)
+
+**What would close it.** The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (the map loses that region), or the paper holds no such bound (the report's statement is withdrawn).
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? · answered by C-0010, C-0011

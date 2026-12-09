@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Iteration 0.2 opened on Q-0009 with the prediction written first (I-0002) and the work split among agents (T-0010); facts files from the SMASH source and from the literature (`analysis/facts/`); the plan of the gates frozen before any run (`analysis/v02/PLAN.md`): A1, K, A2, A4, G1', and A3 not run for want of a sourced one-loop matching formula.
+- [against] A handoff report of another assistant integrated as a secondary source (`reviews/`): it opens the question whether the portal of the fixed points is too small for the threshold to act (Q-0011), names a published V1-type alternative with Higgs-direction inflation that was not examined (T-0011, for the author), and reports that one KSVZ quark does not unify the gauge couplings at one loop (not recorded as a claim here). Its checks of C-0013 and of the slopes of C-0014 agree with the records; the missing S0 files arrived with it (T-0003 done).
 - [neutral] Closure formulas: under V2, lam_Hsigma = -sqrt(delta/2) m_rho/f_A and the scalar-Higgs mixing is sqrt(2 delta) v/m_rho (C-0013, derived); in the engine delta0** = 0.0696 + 0.0110 log10(m_rho/1e6 GeV), with slopes in M_t, M_h, alpha_s, and log10 mu* = 15.38 - 0.54 log10(m_rho/1e6 GeV) (C-0014, exploratory fit).
 - [against] Exploratory scan: prescription I (mu = phi) reads the running at 24-31 M_P, at the end of the RG grid; its n_s and r jump with the inputs (Q-0009). V2 does not single out the Peccei-Quinn field: any heavy singlet with this portal meets it (Q-0010). An earlier mixing angle was too small by a factor 2.
 

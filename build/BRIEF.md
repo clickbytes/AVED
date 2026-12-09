@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 14: 6 assumed, 1 reproduced, 4 computed, 2 derived, 1 withdrawn |
-| Questions | 8 open or proposed, of 10 |
+| Questions | 9 open or proposed, of 11 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 2: 1 running, 1 closed |
 | Sources | 19: 3 fulltext, 1 abstract, 4 extract, 11 not read |
-| Open tasks | 8, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 4 against, 1 for, 4 neutral |
+| Open tasks | 9, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 5 against, 1 for, 5 neutral |
 
 ## What has been overturned
 
@@ -48,6 +48,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0009](../questions/Q-0009.md) | Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? | open | data | (1) Numerical: extend the grid to 300 M̄_P and remove the clipping; if n_s and r under I at the fixed points move by more than 0.002 and 0.005, the published numbers were edge artefacts. (2) Physical: a statement, by de… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
+| [Q-0011](../questions/Q-0011.md) | Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)? | proposed | data | The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (t… |
 
 ## Iterations under way
 
@@ -57,8 +58,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
 - [T-0002](../tasks/T-0002.md) · blocked · needs person · Track the boilerplate issue on the failing first release run (research-boilerplate#6)
-- [T-0003](../tasks/T-0003.md) · blocked · needs person · Bring in the S0 and S0b runs and the exploratory SMASH-FOUNDATION computations of 2026-12-08
 - [T-0009](../tasks/T-0009.md) · decide · needs author · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II)
+- [T-0011](../tasks/T-0011.md) · decide · needs data · Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository
 
 ## Latest released changes
 
