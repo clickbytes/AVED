@@ -5,7 +5,28 @@ This is a research compendium. What the project knows is held in records, one fi
 
 ## What the project proposes
 
-**Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003).
+**H-001 v1, "One tangency point"** (the author, 2026-12-09, D-0010).
+
+**Thesis.** If the scalar potential of the desert satisfies FOUNDATION, its quartic form becomes degenerate (touches zero) at exactly one scale mu*. Then the inflationary observables depend on the desert only through mu* and the slope constant c0: near mu* the valley quartic has a double zero, giving the tilt d ln f/dL = 2/L - c0 with L = ln(mu/mu*). The axion scale, the portal, the singlet symmetry and the KSVZ quark reach n_s and r only through mu*; the neutrino Yukawas reach them as well, in the Jordan scale only.
+
+**Assumptions (not claims):**
+
+- A1. FOUNDATION (criticality) is a postulate (C-0006 for its two-field reading, V2).
+- A2. Given A1 and the measured top mass, the desert is inhabited. This is a conditional consequence: the Standard Model alone needs a top mass of about 170.9 GeV, about 2 sigma below the measured one (the number is from outside, L1, T-0024; C-0011 holds the Standard Model alone unstable at the central inputs). The resident need not be sigma.
+- A3. The inflaton is the valley direction, HHSI (C-0007).
+- A4. How much running the inflaton feels is open (Q-0012, Q-0020). With the quartic frozen above the Planck mass, 2 to 4 % of the Jordan-scale shift of n_s survives for xi up to 0.15 and up to 24 % at xi near 1 (C-0035): the Jordan reading rests on running above the Planck mass, where the field is trans-Planckian but the energy density is not.
+
+**Conjecture** (T-0022). The thesis holds for every smooth resident that satisfies the general condition V3: for fields with squared magnitudes a_i >= 0 and quartic form sum Lambda_ij a_i a_j, the minimum over mu of the minimum over the simplex of a^T Lambda(mu) a is zero. One field gives V1, two fields with lambda_Hsigma < 0 give det Lambda = 0, V2.
+
+**What decides.** r. About 0.028 to 0.035 means the inflaton feels the running, which would be an indirect sign of running above the Planck scale; about 0.004 to 0.02 means the Einstein reading.
+
+**Falsifiers.** r below about 0.012 (the Jordan reading falls, the thesis stands); n_s settling near 0.965 with r 0.004 to 0.02 (the Einstein reading, the thesis unaffected); a smooth resident satisfying V3 whose tilt exponent is not 2, or whose sky depends on more than mu* and c0 (the thesis or the conjecture is false); a run with published gravitational coefficients above the Planck mass that removes the Jordan shift (the Jordan reading needs special physics there); a top mass settling near 170.9 GeV (A2 loses its support); a haloscope signal in the window (the resident is the Peccei-Quinn field) or none over the whole window (it is not, or out of reach).
+
+**Novelty.** None is claimed until Gildener and Weinberg (1976) and Froggatt and Nielsen (1996) are read, recorded as sources, and D-0005 is checked against them.
+
+### The operational programme
+
+The three meters below are how the thesis is tested; they are not a second statement. The text is the V2 draft of version 0.1, kept unchanged.
 
 Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class "scalar with a vacuum value", the SMASH field σ, to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass (D-0004).
 
@@ -22,7 +43,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - Last closed iteration: [I-0011](iterations/I-0011.md) Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?
   - Question: [Q-0019](questions/Q-0019.md) Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?
   - Decision: The hypothesis is unchanged; no prediction or falsifier of the project changes, and the seal (`sealed/PREDICTIONS-2026-12.md`) keeps its hash.
-  - Direction of its changes: against
+  - Direction of its changes: neutral
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
   - To be worked on the branch `version/0.12`
@@ -34,6 +55,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0029](claims/C-0029.md) · refuted · With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck masses
 - [C-0032](claims/C-0032.md) · refuted · At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it
 - [C-0045](claims/C-0045.md) · refuted · The KSVZ quark in the running of the strong coupling shifts the Higgs quartic at 10^15 GeV by as much as 0.4 to 4.3 standard errors of alpha_s, for a quark mass of 10^10 to 10^6 GeV (one-loop estimate)
+- [D-0009](decisions/D-0009.md) · superseded by D-0010 · The H-001 summary is recorded as the author's loose sketch v0 for T-0001 and Q-0001, and as nothing more: not adopted, not approved, not the formulation
 
 ## What stands
 
@@ -94,7 +116,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 | Needs | Open |
 | --- | --- |
 | data (the project can do these unaided) | Q-0002 Do the sources confirm every number the master prompt states, and where do they differ?<br>Q-0004 Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?<br>Q-0005 Which future measurement decides which part of the map, and against what sealed prediction?<br>Q-0007 Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned?<br>Q-0008 Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)?<br>Q-0010 Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?<br>Q-0012 Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?<br>T-0004 Read SMASH 1610.01639 sections 5 to 7 and 1610.05040 at full text: stability (HHSI), reheating and PQ restoration, inflation observables<br>T-0007 S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008)<br>T-0011 Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository<br>T-0013 Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run)<br>T-0014 After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002<br>T-0021 The three name collisions of the H-001 summary (L, mu*, alpha): find where this repository uses each symbol for two things, and fix the notation once<br>T-0022 Is the 2 of 2/L universal? A proof record for the tangency argument, and the triplet (V3) as a test: the code for it is not in this repository<br>T-0023 The running of the spectral index across the wedge as an addendum to the seal: the numbers are in the numerical model, they are not in the seal<br>T-0024 The parts of the H-001 prompt that need its full text: reproducing its outside numbers (L1), the place of pi in c0, the axion window with pi^2/3, the register of worlds, the notes for the other projects |
-| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>Q-0020 Is the share alpha of the running that the inflaton feels a physical parameter (a different action) or a leak of convention (the same action with another prescription for the field-dependent cutoff or the renormalisation scale)?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0009 Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) |
+| author | Q-0020 Is the share alpha of the running that the inflaton feels a physical parameter (a different action) or a leak of convention (the same action with another prescription for the field-dependent cutoff or the renormalisation scale)?<br>T-0009 Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) |
 | person | T-0002 Track the boilerplate issue on the failing first release run (research-boilerplate#6) |
 
 ## Recent versions

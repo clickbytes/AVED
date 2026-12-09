@@ -4,12 +4,6 @@
 
 Generated from the question records in `questions/`: where the thinking forks, what would close each fork, and what it needs.
 
-## Q-0001 · What is the hypothesis, stated so that an observation could refute it?
-
-**Status:** proposed · **Needs:** author · [record](questions/Q-0001.md)
-
-**What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
-
 ## Q-0002 · Do the sources confirm every number the master prompt states, and where do they differ?
 
 **Status:** open · **Needs:** data · [record](questions/Q-0002.md)
@@ -80,6 +74,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 ## Settled
 
+- [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0010
 - [Q-0003](questions/Q-0003.md) · Does the DESSERT engine reproduce SMASH's printed threshold effect and stability region within tolerances fixed in advance? · answered by C-0010, C-0011
 - [Q-0006](questions/Q-0006.md) · Does SMASH inflation fix lambda_sigma, or only lambda_sigma over the square of the non-minimal coupling xi_sigma? · answered by C-0008
 - [Q-0009](questions/Q-0009.md) · Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? · answered by C-0015

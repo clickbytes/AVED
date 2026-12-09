@@ -6,7 +6,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Needs a decision
 
-- [T-0001](tasks/T-0001.md) · Write the first formulation of the hypothesis and choose the question of the first iteration · needs author · raised in 0.1.0
 - [T-0009](tasks/T-0009.md) · Ask the author where the 7D or 8D matter model lives (moduli as the clock of prescription I or II) · needs author · raised in 0.1.0
 - [T-0011](tasks/T-0011.md) · Decide whether critical Higgs-direction inflation (Salvio, arXiv:1810.00792), where V1 may hold, is studied in this repository · needs data · raised in 0.2.0
 - [T-0024](tasks/T-0024.md) · The parts of the H-001 prompt that need its full text: reproducing its outside numbers (L1), the place of pi in c0, the axion window with pi^2/3, the register of worlds, the notes for the other projects · needs data · raised in 0.11.0
@@ -31,4 +30,4 @@ Nothing.
 
 ## Closed
 
-12 done.
+13 done.
