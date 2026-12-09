@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 22: 6 assumed, 1 reproduced, 12 computed, 2 derived, 1 withdrawn |
+| Claims | 24: 6 assumed, 1 reproduced, 14 computed, 2 derived, 1 withdrawn |
 | Questions | 9 open or proposed, of 12 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 2: 2 closed |
 | Sources | 19: 3 fulltext, 1 abstract, 4 extract, 11 not read |
 | Open tasks | 10, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 7 against, 2 for, 7 neutral |
+| Changes, by the way each cut | 9 against, 3 for, 8 neutral |
 
 ## What has been overturned
 
@@ -43,6 +43,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0020](../claims/C-0020.md) · computation, computed · `inflation_xi.model` (inherited from the parent, used for C-0012, C-0015 and C-0019) takes as the end of inflation the first field value from the smallest field where slow roll holds. When the valley quartic touches zero near μ* and μ* lies inside the field r…
 - [C-0021](../claims/C-0021.md) · computation, computed · (a) With N taken from SMASH's expression for the number of e-folds (arXiv:1610.01639, eq. Reheatquart, l. 757 to 768: instant reheating into radiation, k = 0.05 Mpc⁻¹, Planck 2018 cosmology), N = C + ½ ln(V_k/M̄⁴) − ¼ ln(V_end/M̄⁴) with C = 61.51, the fixed p…
 - [C-0022](../claims/C-0022.md) · computation, computed · In the corrected setup of C-0020 and C-0021, at f_A = 7 × 10¹⁰ GeV unless stated: (a) Prescription II: n_s and r are exactly those of non-minimally coupled quartic inflation with a constant quartic (0.9650 0.0140, 0.9653 0.0088, 0.9655 0.0052, 0.9656 0.0039 f…
+- [C-0023](../claims/C-0023.md) · computation, computed · In the corrected setup (C-0020, C-0021), prescription I, ξ = 0.1, f_A = 7 × 10¹⁰ GeV, V2 saturated, for 40 Gaussian draws of M_t (172.60 ± 0.27), M_h (125.13 ± 0.11), α_s (0.1180 ± 0.0009), seed 20261211: (a) n_s = 0.9784 ± 0.0010 and r = 0.0275 ± 0.0047 (16/…
+- [C-0024](../claims/C-0024.md) · computation, computed · At the central inputs, m_ρ = 2.0 × 10⁶ and 2.7 × 10⁶ GeV, the valley factor built with the one-plus-two-loop betas of the portal and of λ_σ (C-0016; each with its own δ₀**: 0.0742 → 0.0764 and 0.0761 → 0.0784) instead of the one-loop betas changes the inflati…
 
 ## Open questions
 

@@ -1,0 +1,47 @@
+"""Does r (prescription I, V2 saturated) depend on the inputs only through the touching scale mu*? Exploratory (EXPLORATION.md).
+40 Gaussian draws of (M_t, M_h, alpha_s) as in analysis/v02/robustness.py, xi = 0.1, f_A = 7e10, corrected setup."""
+import sys
+import warnings
+
+import numpy as np
+
+sys.path.insert(0, "analysis")
+sys.path.insert(0, "analysis/v03")
+import fastrun as fr  # noqa: E402
+import efolds as ef  # noqa: E402
+
+warnings.filterwarnings("ignore")
+G = fr.extended_grid(300 * fr.MBAR)
+C = np.array([172.60, 125.13, 0.1180])
+SG = np.array([0.27, 0.11, 0.0009])
+
+def run(n=40, seed=20261211):
+    rng = np.random.default_rng(seed)
+    draws = C + SG * rng.standard_normal((n, 3))
+    rows = []
+    for d in draws:
+        f = fr.Fast(tuple(d) + (80.3625,), mus=G)
+        q = ef.fixed_point(f, "I", 0.1, smooth=True)
+        m = q["m_rho"]; d0 = float(fr.v2(f, [m])[0])
+        _, mu = fr.valley_min(f, [m], [d0])
+        rows.append((d[0], d[1], d[2], np.log10(float(mu[0])), d0, m, q["n_s"], q["r"]))
+    return np.array(rows)
+
+
+def residuals(A):
+    out = {}
+    for name, x in (("log10 mu*", A[:, 3]), ("delta0**", A[:, 4]), ("log10 m_rho", np.log10(A[:, 5]))):
+        for y, yn in ((A[:, 7], "r"), (A[:, 6], "n_s")):
+            c = np.polyfit(x, y, 1)
+            out[(yn, name)] = (c[0], (y - np.polyval(c, x)).std(), y.std())
+    return out
+
+
+if __name__ == "__main__":
+    A = run()
+    np.savetxt("analysis/v03/collapse_data.txt", A, header="M_t M_h alpha_s log10_mu* delta0** m_rho n_s r", fmt="%.6g")
+    L = [f"{yn:4} vs {name:12}: slope {s:+.5f}  rms residual {e:.5f}  (spread of {yn}: {sd:.5f})" for (yn, name), (s, e, sd) in residuals(A).items()]
+    X = np.column_stack([np.ones(len(A)), A[:, 0] - C[0], A[:, 1] - C[1], A[:, 2] - C[2]])
+    for y, yn in ((A[:, 7], "r"), (A[:, 6], "n_s")):
+        c, *_ = np.linalg.lstsq(X, y, rcond=None); L.append(f"{yn:4} linear in the three inputs: rms residual {(y - X @ c).std():.5f}")
+    print("\n".join(L)); open("analysis/v03/collapse_output.txt", "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")

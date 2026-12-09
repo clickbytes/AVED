@@ -1,0 +1,8 @@
+r    vs log10 mu*   : slope +0.00663  rms residual 0.00088  (spread of r: 0.00471)
+n_s  vs log10 mu*   : slope +0.00142  rms residual 0.00005  (spread of n_s: 0.00099)
+r    vs delta0**    : slope -0.38647  rms residual 0.00070  (spread of r: 0.00471)
+n_s  vs delta0**    : slope -0.08189  rms residual 0.00013  (spread of n_s: 0.00099)
+r    vs log10 m_rho : slope +0.05287  rms residual 0.00081  (spread of r: 0.00471)
+n_s  vs log10 m_rho : slope +0.01132  rms residual 0.00005  (spread of n_s: 0.00099)
+r    linear in the three inputs: rms residual 0.00087
+n_s  linear in the three inputs: rms residual 0.00005

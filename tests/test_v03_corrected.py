@@ -64,3 +64,25 @@ def test_prescription_I_depends_on_the_inputs():
     assert lo["r"] - hi["r"] > 0.003
     a, b = ef.fixed_point(_fast(als=0.1189), "I", 0.1, smooth=True), ef.fixed_point(_fast(als=0.1171), "I", 0.1, smooth=True)
     assert a["r"] - b["r"] > 0.005
+
+
+def test_one_number_carries_the_inputs():
+    import collapse
+    A = collapse.run(10, seed=7)
+    res = collapse.residuals(A)
+    s, e, sd = res[("n_s", "log10 mu*")]
+    assert e < 0.1 * sd and sd > 0.0004
+    s, e, sd = res[("r", "delta0**")]
+    assert e < 0.35 * sd and sd > 0.002 and s < 0
+
+
+def test_two_loop_portal_barely_moves_the_cmb():
+    import importlib
+    sys.path.insert(0, str(ROOT / "analysis" / "v02"))
+    ts = importlib.import_module("twoloop_shape")
+    out = []
+    for presc in ("I", "II"):
+        q = [ts.model(ts.shape(2.7e6, mode)[1], presc) for mode in ("1-loop", "2-loop")]
+        out.append((q[1]["n_s"] - q[0]["n_s"], q[1]["r"] - q[0]["r"]))
+    assert abs(out[0][0]) < 0.0005 and -0.001 < out[0][1] < -0.0002
+    assert abs(out[1][0]) < 0.0002 and abs(out[1][1]) < 0.0001

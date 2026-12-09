@@ -33,7 +33,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-21 claims stand: 6 assumed, 1 reproduced, 12 computed, 2 derived.
+23 claims stand: 6 assumed, 1 reproduced, 14 computed, 2 derived.
 
 - [C-0002](claims/C-0002.md) · assumption, assumed · The transfer D is supplied by one resident: a complex Standard-Model singlet σ with a vacuum value v_σ, whose phase is the axion (as in SMASH), coupled to the Higgs through λ_Hσ, with self-coupling λ_σ, and heavy right-handed neutrinos and…
 - [C-0003](claims/C-0003.md) · assumption, assumed · The axion mass is m_A ≈ 57 µeV × (10¹¹ GeV / f_A) (the master prompt's form), and in SMASH f_A = v_σ (domain-wall number one).
@@ -56,6 +56,8 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0020](claims/C-0020.md) · computation, computed · `inflation_xi.model` (inherited from the parent, used for C-0012, C-0015 and C-0019) takes as the end of inflation the first field value from the smallest field where slow roll holds.
 - [C-0021](claims/C-0021.md) · computation, computed · (a) With N taken from SMASH's expression for the number of e-folds (arXiv:1610.01639, eq.
 - [C-0022](claims/C-0022.md) · computation, computed · In the corrected setup of C-0020 and C-0021, at f_A = 7 × 10¹⁰ GeV unless stated: (a) Prescription II: n_s and r are exactly those of non-minimally coupled quartic inflation with a constant quartic (0.9650 0.0140, 0.9653 0.0088, 0.9655 0.0…
+- [C-0023](claims/C-0023.md) · computation, computed · In the corrected setup (C-0020, C-0021), prescription I, ξ = 0.1, f_A = 7 × 10¹⁰ GeV, V2 saturated, for 40 Gaussian draws of M_t (172.60 ± 0.27), M_h (125.13 ± 0.11), α_s (0.1180 ± 0.0009), seed 20261211: (a) n_s = 0.9784 ± 0.0010 and r =…
+- [C-0024](claims/C-0024.md) · computation, computed · At the central inputs, m_ρ = 2.0 × 10⁶ and 2.7 × 10⁶ GeV, the valley factor built with the one-plus-two-loop betas of the portal and of λ_σ (C-0016; each with its own δ₀**: 0.0742 → 0.0764 and 0.0761 → 0.0784) instead of the one-loop betas…
 
 ## What is open, and who has to move it
 
