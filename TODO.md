@@ -19,6 +19,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0021](tasks/T-0021.md) · The three name collisions of the H-001 summary (L, mu*, alpha): find where this repository uses each symbol for two things, and fix the notation once · needs data · raised in 0.11.0
 - [T-0022](tasks/T-0022.md) · Is the 2 of 2/L universal? A proof record for the tangency argument, and the triplet (V3) as a test: the code for it is not in this repository · needs data · raised in 0.11.0
 - [T-0023](tasks/T-0023.md) · The running of the spectral index across the wedge as an addendum to the seal: the numbers are in the numerical model, they are not in the seal · needs data · raised in 0.11.0
+- [T-0025](tasks/T-0025.md) · Re-scan the result tables made with the linear quartic and fixed N (the gate inflation code) for pivots beside a grid node (C-0056) · needs data · raised in 0.12.0
 
 ## Work that needs someone or something outside
 

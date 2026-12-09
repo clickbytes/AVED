@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 54: 6 assumed, 1 reproduced, 40 computed, 2 derived, 3 refuted, 2 withdrawn |
+| Claims | 57: 6 assumed, 2 reproduced, 42 computed, 2 derived, 3 refuted, 2 withdrawn |
 | Questions | 8 open or proposed, of 20 |
 | Decisions | 9 in force, 1 superseded |
-| Iterations | 12: 1 running, 11 closed |
-| Sources | 31: 5 fulltext, 5 abstract, 12 extract, 9 not read |
-| Open tasks | 11, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 24 against, 15 for, 30 neutral |
+| Iterations | 12: 12 closed |
+| Sources | 32: 6 fulltext, 5 abstract, 12 extract, 9 not read |
+| Open tasks | 12, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 24 against, 16 for, 31 neutral |
 
 ## What has been overturned
 
@@ -76,6 +76,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0052](../claims/C-0052.md) · computation, computed · With the forward model unchanged (`analysis/explore/forward.py`, tested in C-0034), central inputs M_t = 172.60, M_h = 125.13, alpha_s = 0.1180, f_A = 7 x 10^10 GeV, the constant in N corrected by -0.5255 (g = 124.5, as in the seal), xi on the seal's eleven v…
 - [C-0053](../claims/C-0053.md) · computation, computed · Data sets as printed (n_s, 1-sigma): Planck PR3 0.9649 +- 0.0044 (arXiv:2512.05108, Table 3); P-ACT 0.9709 +- 0.0038 and P-ACT-LB (DESI DR1) 0.974 +- 0.003 (arXiv:2503.14452, sections VIII and I); P-ACT-LB2 (DESI DR2) 0.9752 +- 0.0030 (arXiv:2503.14454, text…
 - [C-0054](../claims/C-0054.md) · computation, computed · Kill lines, with the ranges of C-0052 (union over both c0). In n_s: the Einstein branch is killed by a measured n_s above 0.9653 + k sigma: 0.9703 (k = 2) and 0.9728 (k = 3) at sigma = 0.0025, 0.9713 and 0.9743 at sigma = 0.0030. The Jordan branch is killed b…
+- [C-0055](../claims/C-0055.md) · computation, reproduced · With the inputs of the prompt (M_t 172.60, m_h 125.20, alpha_s 0.1180, M_W 80.3692), AVED's engine (`analysis/fastrun.py`, three-loop Standard Model running of dessert with the one-loop valley above m_rho) and AVED's inflation code with the same choices as th…
+- [C-0056](../claims/C-0056.md) · computation, computed · `analysis/gate/inflation_xi.py::model` and the outside `valley/inflation.py` take the valley quartic as a linear interpolation in ln mu between the 361 grid nodes and compute eta from second differences; the second derivative of a piecewise-linear function is…
+- [C-0057](../claims/C-0057.md) · computation, computed · (1) At the Jordan pivot of section 3.2 the closed form of the tilt 2/L - c0, L = ln(mu_piv/mu*), is 0.1754 to 0.1733 with c0 = 0.0204 and 0.1736 to 0.1715 with c0 = 0.0222, against the numerical beta_eff 0.1788 to 0.1767: 1.9 % and 2.9 % below it. (2) With AV…
 
 ## Open questions
 
@@ -92,7 +95,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0012](../iterations/I-0012.md) · running · Do the sources confirm every number the master prompt states, and where do they differ? · on Q-0002
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -103,11 +106,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.11.0 (2026-12-09)**
+**0.12.0 (2026-12-09)**
 
-- [neutral] The author adopted H-001 v1, "One tangency point", as the formulation of the hypothesis (D-0010, formulation changed; Q-0001 answered, T-0001 done): a thesis, four assumptions that are assumptions and not claims, a conjecture (T-0022), what decides and a list of falsifiers. The V2 three-meters draft stays as the operational programme. Novelty is not claimed until Gildener-Weinberg and Froggatt-Nielsen are read.
-- [neutral] The full prompt that T-0024 waited for is saved, with its outside code under `analysis/outside/`, untrusted; its outside numbers stay L1 until reproduced. Two data values in exploratory scripts and records (P-ACT-LB 0.9743 +- 0.0034, SPT+DESI 0.9726 +- 0.0028) are not printed in the papers: erratum notes added.
-- [neutral] Integration of a summary of a prompt by another assistant, with hypothesis H-001 "The edge has one shape" (five parts): saved whole, kept as the author's loose sketch v0 and not adopted; the formulation is unchanged and Q-0001 stays open (D-0009). Opened: the notation (T-0021), the proof that the 2 of 2/L is universal (T-0022), the running of the spectral index as a second addendum to the seal (T-0023), and what needs the full prompt, with two predecessors the novelty verdict D-0005 does not cite (T-0024).
-- [neutral] A missing factor 2 in the n_s expression was found to be in a spoken summary and not in the repository; the code, `closed_form.py` and C-0033 are right to six digits against a finite difference. A test now guards it.
-- [neutral] The sketch's most important test, whether the effect hangs on running above the Planck mass, had been run before (C-0035): at the Jordan scale 2 % to 24 % of the n_s shift survives a freeze at the Planck mass, so that reading rests on it. The Einstein scale does not.
-- [neutral] Iteration I-0011 (Q-0019): the data with DESI allow the Jordan branch of the V2 chain (alpha = 0, n_s 0.9702 to 0.9855) and put the Einstein branch (alpha = 1, n_s 0.9644 to 0.9653) 2.9 to 3.4 sigma away in n_s (four sets: P-ACT-LB, P-ACT-LB2, CMB-SPA + DESI, CMB-SPA + lensing + DESI); the CMB without BAO (CMB-SPA 0.9693 +- 0.0029) leaves both within 1.5 sigma. The split is the one between the data sets, not a measurement of the frame (C-0053). Kill lines for both branches in n_s and in r, none of the n_s lines for the Jordan branch reachable by the present data (C-0054); the c0 spread (0.0204, 0.0222) moves n_s by at most 0.0002 (C-0052). Two values given in the task prompt for the data were not found in the papers and are not used; the prediction of I-0011 misjudged Planck PR3 in the joint reading and the size of the c0 effect on r, and wrongly said that arXiv:2503.14454 prints no n_s (all recorded in the iteration). The hypothesis is unchanged. Opens Q-0020: is alpha a parameter of the action or a convention?
+- [for] Iteration I-0012 (Q-0002): the numbers computed outside for the H-001 prompt (V2: delta0** and mu* at three m_rho; n_s, r and beta_eff along xi at m_rho 1e6) reproduce in AVED's own model to every digit printed, all gates passed (C-0055). AVED's central inputs move them by at most 0.0001 in n_s and 2 % in r; 2/L - c0 is 2 to 3 % below the numerical tilt (C-0057).
+- [neutral] Found on the way: the linear interpolation of the quartic between grid nodes, shared by the outside code and AVED's gate inflation code, gives an isolated spike in n_s (1.0133 for 0.9802 at one point); a smooth quartic removes it (C-0056). No sealed number uses that code.
