@@ -51,9 +51,9 @@ def model_alpha(xi, lamfun, alpha):
     return dict(run=float(run), s=tilt, N=float(N[k]), n_s=float(1 - 6 * eps[k] + 2 * eta[k]), r=float(16 * eps[k]), lam0=float(A_s * 24 * math.pi ** 2 * M ** 4 * eps[k] / U[k]), phi=float(phi[k] / M))
 
 
-def point(args):
+def point(args, inputs=(172.60, 125.13, 0.1180), fa=7e10):
     alpha, xi = args
-    fast = fr.Fast((172.60, 125.13, 0.1180, 80.3625), mus=fr.extended_grid(300 * fr.MBAR))
+    fast = fr.Fast(tuple(inputs) + (80.3625,), mus=fr.extended_grid(300 * fr.MBAR))
     m = 1e6
     for _ in range(40):
         d = float(fr.v2(fast, [m])[0])
@@ -61,7 +61,7 @@ def point(args):
         q = model_alpha(xi, ef.lamfun_cubic(lH, de, lsr, on, 0, fast.mus), alpha)
         if q is None or not q["lam0"] > 0:
             return alpha, xi, None
-        new = math.sqrt(2 * q["lam0"]) * 7e10
+        new = math.sqrt(2 * q["lam0"]) * fa
         if abs(math.log(new / m)) < 1e-3:
             q["m_rho"] = m
             return alpha, xi, q
