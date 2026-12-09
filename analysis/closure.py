@@ -24,15 +24,18 @@ import inflation_xi as inf  # noqa: E402
 ROW_A = (172.60, 125.20, 0.1180, 80.3692)
 
 
-def _lamfun(lH, de, lsr, on, c):
+def _lamfun(lH, de, lsr, on, c, mus=None):
+    """Valley factor lam(mu)/lam(m_rho) as a function of mu; frozen outside the grid (the default grid ends at 30
+    reduced Planck masses, which prescription I reaches: Q-0009; pass a longer grid to avoid it)."""
+    mus = fr.MUS if mus is None else mus
     f = np.where(on[:, c], (1 - de[:, c] / lH[:, c]) * lsr[:, c], 1.0)
-    return lambda mu: np.interp(np.log(np.clip(mu, fr.MUS[0], fr.MUS[-1])), np.log(fr.MUS), f)
+    return lambda mu: np.interp(np.log(np.clip(mu, mus[0], mus[-1])), np.log(mus), f)
 
 
-def fixed_points(combos, inputs=ROW_A, m_start=1e6, tol=1e-3, max_steps=30, N=55, A_s=None):
+def fixed_points(combos, inputs=ROW_A, m_start=1e6, tol=1e-3, max_steps=30, N=55, A_s=None, mus=None):
     """combos: list of (prescription, xi, f_A). Returns one dict per combo: m_rho, converged, path of
     [m_rho, delta0**, lam_sigma, n_s, r] per step (the state at the start of each step)."""
-    fast = fr.Fast(inputs)
+    fast = fr.Fast(inputs, mus=mus)
     n = len(combos)
     m = np.full(n, float(m_start))
     paths = [[] for _ in range(n)]
@@ -47,11 +50,11 @@ def fixed_points(combos, inputs=ROW_A, m_start=1e6, tol=1e-3, max_steps=30, N=55
                 break
             ma = m[active]
             d = fr.v2(fast, ma)
-            lH, de, lsr, on = fr.valley(fast.profiles(ma, d), ma, d)
+            lH, de, lsr, on = fr.valley(fast.profiles(ma, d), ma, d, fast.mus)
             still = []
             for c, i in enumerate(active):
                 presc, xi, fA = combos[i]
-                q = inf.model(xi, _lamfun(lH, de, lsr, on, c), presc)[N]
+                q = inf.model(xi, _lamfun(lH, de, lsr, on, c, fast.mus), presc)[N]
                 new = math.sqrt(2 * q["lam0"]) * fA
                 paths[i].append([float(m[i]), float(d[c]), q["lam0"], q["n_s"], q["r"]])
                 step = abs(math.log(new / m[i]))

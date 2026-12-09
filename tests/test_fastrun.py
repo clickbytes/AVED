@@ -113,3 +113,15 @@ def test_gate_rerun_matches_recorded_run():
     sys.path.insert(0, str(ROOT / "analysis" / "gate"))
     import rerun_fast
     assert rerun_fast.main() == 0
+
+
+def test_extended_grid_keeps_the_first_points(fast):
+    """A grid continued to 300 reduced Planck masses has MUS as its first 361 points, and gives the same bits there."""
+    mus = fr.extended_grid(300 * fr.MBAR)
+    assert len(mus) > len(fr.MUS) and np.array_equal(mus[:len(fr.MUS)], fr.MUS) and mus[-1] >= 300 * fr.MBAR
+    step = np.diff(np.log(mus))
+    assert np.allclose(step, step[0], rtol=1e-12)
+    ext = fr.Fast(ROW_A, mus=mus)
+    assert np.array_equal(ext.sm_states[:len(fr.MUS)], fast.sm_states)
+    a = ext.profiles(1e6, 0.0703)[:len(fr.MUS), :, 0]
+    assert np.array_equal(a, fast.profiles(1e6, 0.0703)[:, :, 0])
