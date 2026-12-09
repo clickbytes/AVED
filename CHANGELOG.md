@@ -6,6 +6,12 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.4.0 (2026-12-09)
+
+- [for] Iteration I-0004: the chain from V2 to (n_s, r) is a result. The forward model agrees with the numerical calculation on 198 of 198 comparable new points (0.0003 in n_s, 2.3 % in r; C-0034), also on the two-loop profile (C-0037), and its one constant follows from the one-loop beta functions at the critical scale (0.0222 derived against 0.0204 read off; C-0036).
+- [against] Two gates failed and were repaired by new plans, not by looser tolerances. The Planck test does not hold "everywhere": the surviving share is 2 to 4 % for xi up to 0.15 but up to 27 % near xi = 1, explained by the e-folds spent below the cut (C-0035; C-0029 refuted in its general form). The hyperbola is 3.1 % off on a profile at the edge of where V2 has a solution; it holds to 1.1 % for mu* below 10^16 GeV (C-0036; C-0032 refuted in its general form).
+- [against] With the inputs varied, r reaches 0.062 and 3.7 % of points exceed 0.036: the upper limit in r of the wedge holds only at the central inputs. The low edge (r at least 0.0065 where n_s is 0.9725 or more) and the limit n_s below 0.986 hold on 297 points (C-0031).
+- [neutral] The V2 solver refuses where the Standard Model is nearly stable instead of returning a spurious jump: 0.65 % of the input draws (T-0018 done; golden tests unchanged). Erratum on the names of the two scales in 34 files.
 - [for] The forward model (mu* from V2, tilt 2/L - 0.0204, closed slow roll) agrees with the numerical calculation on 59 of 59 comparable hold-out points fixed before the run, to 0.0002 in n_s and 2.1 % in r (C-0034, plan frozen at 43ea3f3). The script printed two gates as failed by counting the one point where both calculations fail; the plan's rule and the reading are in `analysis/v04/READING.md`.
 - [against] The mathematics of the hyperbola and of the closed forms is in the literature on critical Higgs inflation (S-0024); what is this project's is the zero minimum of V2 on the valley, the offset and the test. The same source leaves the choice of frame open, so the two-field potential cannot settle Q-0012, against what earlier notes said.
 - [neutral] This project's labels "prescription I/II" were the reverse of the literature's (confirmed in S-0024). T-0018: the V2 solver misbehaves where the Standard Model is nearly stable.
