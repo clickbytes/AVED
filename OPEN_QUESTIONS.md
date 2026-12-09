@@ -22,7 +22,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
 
-**Blocked by:** Q-0003, Q-0006, Q-0007, Q-0008
+**Blocked by:** Q-0003, Q-0006, Q-0007, Q-0008, Q-0009
 
 **Blocks:** Q-0005
 
@@ -32,7 +32,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0005.md)
 
-**Blocked by:** Q-0004
+**Blocked by:** Q-0004, Q-0010
 
 **What would close it.** Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements.
 
@@ -53,6 +53,22 @@ Generated from the question records in `questions/`: where the thinking forks, w
 **Blocks:** Q-0004
 
 **What would close it.** The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full text. Closed by "I", "II", or "undecided, both maps kept".
+
+## Q-0009 · Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0009.md)
+
+**Blocks:** Q-0004
+
+**What would close it.** (1) Numerical: extend the grid to 300 M̄_P and remove the clipping; if n_s and r under I at the fixed points move by more than 0.002 and 0.005, the published numbers were edge artefacts. (2) Physical: a statement, by decision, of the highest μ at which the running is trusted (e.g. M̄_P or M̄_P/√ξ); predictions whose pivot lies above it are reported as outside the model's validity, not as predictions.
+
+## Q-0010 · Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0010.md)
+
+**Blocks:** Q-0005
+
+**What would close it.** A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent, Q-0008, Q-0009); ΔN_eff from a light Goldstone (PQ, majoron); neutrino masses tied to v_σ (B−L); nothing below 10¹⁰ GeV (multiple-point principle, metastability). The question closes when the decision table of Q-0005 has a row per reading.
 
 ## Settled
 
