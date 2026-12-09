@@ -89,7 +89,7 @@ def main():
             print(f"   {p_:2s} xi {xi}: not converged"); continue
         m, d, ls, ns, rr = r["path"][-1]
         lhs = -math.sqrt(d * ls)
-        theta = lhs * V / (2 * ls * fA)
+        theta = lhs * V / (ls * fA)                      # C-0013: theta = lam_Hs v / (lam_s v_sigma)
         print(f"   {p_:2s} xi {xi:<4}: m_rho {r['m_rho']:.2e} GeV, lam_s {ls:.1e}, lam_Hs {lhs:.1e}, mixing {theta:.1e}, n_s {ns:.4f}, r {rr:.4f}")
         OUT["fixed"].append(dict(presc=p_, xi=xi, m_rho=r["m_rho"], delta=d, lam_s=ls, lam_hs=lhs, theta=theta, n_s=ns, r=rr))
     (HERE / "unknown.json").write_text(json.dumps(OUT, indent=0, default=float), encoding="utf-8")

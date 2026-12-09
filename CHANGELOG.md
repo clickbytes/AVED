@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Closure formulas: under V2, lam_Hsigma = -sqrt(delta/2) m_rho/f_A and the scalar-Higgs mixing is sqrt(2 delta) v/m_rho (C-0013, derived); in the engine delta0** = 0.0696 + 0.0110 log10(m_rho/1e6 GeV), with slopes in M_t, M_h, alpha_s, and log10 mu* = 15.38 - 0.54 log10(m_rho/1e6 GeV) (C-0014, exploratory fit).
+- [against] Exploratory scan: prescription I (mu = phi) reads the running at 24-31 M_P, at the end of the RG grid; its n_s and r jump with the inputs (Q-0009). V2 does not single out the Peccei-Quinn field: any heavy singlet with this portal meets it (Q-0010). An earlier mixing angle was too small by a factor 2.
+
 ## 0.1.0 (2026-12-09)
 
 
