@@ -8,11 +8,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 49: 6 assumed, 1 reproduced, 35 computed, 2 derived, 3 refuted, 2 withdrawn |
-| Questions | 9 open or proposed, of 17 |
+| Claims | 50: 6 assumed, 1 reproduced, 36 computed, 2 derived, 3 refuted, 2 withdrawn |
+| Questions | 8 open or proposed, of 17 |
 | Decisions | 7 in force, 0 superseded |
 | Iterations | 9: 1 planned, 8 closed |
-| Sources | 30: 5 fulltext, 4 abstract, 10 extract, 11 not read |
+| Sources | 30: 5 fulltext, 4 abstract, 11 extract, 10 not read |
 | Open tasks | 8, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 22 against, 14 for, 21 neutral |
 
@@ -70,6 +70,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0047](../claims/C-0047.md) · computation, computed · At the V2 solution for each y4 (central inputs, cut-off 300 reduced Planck masses, portal at one loop, numerical model): at the Jordan scale r falls by 4.0 %, 8.1 %, 11.0 %, 11.4 % at y4 = 0.002, 0.004, 0.006, 0.008 for xi = 0.1 and then rises, to -3.8 % at 0…
 - [C-0048](../claims/C-0048.md) · computation, computed · From the definitions with v_sigma = f_A (M_i = Y_ii f_A/sqrt 2, lambda_sigma = m_rho^2/(2 f_A^2)): sum M_i^4 = 2 pi^2 y4 m_rho^2 f_A^2. With SMASH's own y4 this gives its printed bounds M_1 < 0.3 and 0.8 lambda_sigma^(1/4) f_A (0.299 and 0.811). With V2's lim…
 - [C-0049](../claims/C-0049.md) · computation, computed · With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the numerical model othe…
+- [C-0050](../claims/C-0050.md) · computation, computed · SMASH (1610.01639 section 5, figure 5) defines its instability scale as the scale where the Standard Model quartic crosses zero, from the tree-level potential with two-loop running: the definition the engine uses in C-0011. With the engine (three loops, Butta…
 
 ## Open questions
 
@@ -83,7 +84,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
-| [Q-0017](../questions/Q-0017.md) | Is the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's 6.5e12 GeV a difference of definition (lambda = 0 against lambda_eff = 0 or the barrier of V_eff)? | proposed | data | SMASH's own definition (section 5, figure 5), and the engine's lambda = 0 and lambda_eff = 0 at SMASH's inputs, after the engine reproduces Buttazzo et al.'s printed scale at their reference point. A lambda_eff crossing… |
 
 ## Iterations under way
 

@@ -1,0 +1,20 @@
+I-0009: log10 of the instability scale in GeV (plan analysis/v09/PLAN.md)
+
+driver check: fastrun.Fast lambda = 0 at SMASH inputs: 11.171
+
+Buttazzo reference point (M_t 173.34, M_h 125.15, alpha_s 0.1184, M_W 80.384), three loops:
+  lambda = 0:      9.792   target log10(2 x 10^9.5)  = 9.801   G1 pass (-0.009, tol 0.3)
+  lambda_eff = 0:  10.519   target log10(13 x 10^9.5) = 10.614   G2 pass (-0.095, tol 0.3)
+  difference:      0.727   (Buttazzo et al.: log10(13/2) = 0.813)
+
+SMASH inputs (M_t 172.38, M_h 125.09, alpha_s 0.1185, M_W 80.385), 3 loops:
+  lambda = 0:      11.171   gap to SMASH 12.813: -1.642
+  lambda_eff = 0:  11.959   gap to SMASH: -0.854
+  definition closes 0.788 of 1.642 decades
+
+SMASH inputs (M_t 172.38, M_h 125.09, alpha_s 0.1185, M_W 80.385), 2 loops:
+  lambda = 0:      10.986   gap to SMASH 12.813: -1.826
+  lambda_eff = 0:  11.765   gap to SMASH: -1.047
+  definition closes 0.779 of 1.826 decades
+
+Buttazzo eq. (67) at SMASH inputs: log10 Lambda_V = 10.461; Lambda_lambda ~ 2 Lambda_V: 10.762; Lambda_I ~ 13 Lambda_V: 11.575
