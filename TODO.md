@@ -16,6 +16,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0007](tasks/T-0007.md) · S2: full two-field effective potential along the HHSI valley, to decide prescription I or II (Q-0008) · needs data · raised in 0.1.0
 - [T-0013](tasks/T-0013.md) · Find or derive, with a proof record, the one-loop matching of the Higgs quartic at m_rho (gate A3 of I-0002, not run) · needs data · raised in 0.2.0
 - [T-0014](tasks/T-0014.md) · After A4: redo the fits of C-0014 and the fixed points of C-0012 with the two-loop portal; source records and the 22 unfinished bibliography entries from the facts files of I-0002 · needs data · raised in 0.2.0
+- [T-0020](tasks/T-0020.md) · CI skips the analyses suite: install numpy, scipy, pytest and numba and check out the engine, so that the numerical tests run on every pull request · needs data · raised in 0.8.0
 
 ## Work that needs someone or something outside
 
