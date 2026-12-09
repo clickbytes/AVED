@@ -36,7 +36,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.11.0**, released 2026-12-09.
+**Version 0.12.0**, in progress, draft: this is not a release. The last released version is 0.11.0, on 2026-12-09.
 
 ## What is happening now
 
@@ -44,9 +44,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0019](questions/Q-0019.md) Which of AVED's two frame branches do current CMB and BAO data allow, and what are the kill lines for each?
   - Decision: The hypothesis is unchanged; no prediction or falsifier of the project changes, and the seal (`sealed/PREDICTIONS-2026-12.md`) keeps its hash.
   - Direction of its changes: neutral
+- Under way: [I-0012](iterations/I-0012.md) Do the sources confirm every number the master prompt states, and where do they differ? · running · on the branch `version/0.12`
 - Recommended next: [Q-0012](questions/Q-0012.md) Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?
   - Needs: data
-  - To be worked on the branch `version/0.12`
+  - To be worked on the branch `version/0.13`
 
 ## What has been overturned
 
