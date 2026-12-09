@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 29: 6 assumed, 1 reproduced, 19 computed, 2 derived, 1 withdrawn |
+| Claims | 30: 6 assumed, 1 reproduced, 20 computed, 2 derived, 1 withdrawn |
 | Questions | 10 open or proposed, of 13 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 3: 3 closed |
 | Sources | 23: 4 fulltext, 2 abstract, 6 extract, 11 not read |
 | Open tasks | 12, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 10 against, 5 for, 12 neutral |
+| Changes, by the way each cut | 10 against, 5 for, 13 neutral |
 
 ## What has been overturned
 
@@ -50,6 +50,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0027](../claims/C-0027.md) · computation, computed · Gialamas, Karam, Racioppi and Raidal (arXiv:2504.06002, S-0020) take the quartic of a non-minimally coupled model as λ_eff(φ) = λ(M_P)[1 + δ ln(φ/M_P)] with δ = 0.1 %, 1 % and 3 %, and find that larger δ gives larger n_s and r, towards ACT. At the central inp…
 - [C-0028](../claims/C-0028.md) · computation, computed · Ballesteros and Tamarit (S-0022) find that the threshold stabilisation needs the Standard Model instability scale Λ_I to be above the scale Λ̂_th = √(2|m_S²|/λ_SH) (their eq. 5.23, read with its symbols missing), which grows without bound as the portal vanish…
 - [C-0029](../claims/C-0029.md) · computation, computed · At the V2 fixed point (central inputs, f_A = 7 x 10^10 GeV, corrected setup of C-0020 and C-0021) the Jordan-scale reading mu = phi gives n_s = 0.9738, r = 0.0288 at xi = 0.05 and n_s = 0.9782, r = 0.0258 at xi = 0.10. With the valley quartic held constant ab…
+- [C-0030](../claims/C-0030.md) · computation, computed · With the renormalisation scale taken as mu = phi / Omega^alpha (alpha = 0 Jordan scale, alpha = 1 Einstein scale; this project's own interpolation, not the family of arXiv:2305.16208), V2 saturated, f_A = 7 x 10^10 GeV and central inputs, the fixed points ove…
 
 ## Open questions
 

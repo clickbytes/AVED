@@ -150,3 +150,14 @@ def test_freezing_the_quartic_above_the_planck_mass_removes_the_jordan_scale_shi
     assert full["n_s"] - ein["n_s"] > 0.010
     assert abs(cut["n_s"] - ein["n_s"]) < 0.001 and abs(cut["r"] / ein["r"] - 1) < 0.05
     assert full["phi_end"] > 2 and full["phi"] / ef.M > 20
+
+
+def test_alpha_family_ends_equal_the_two_scales():
+    sys.path.insert(0, str(ROOT / "analysis" / "explore"))
+    import alpha_scan as al
+    _, _, jordan = al.point((0.0, 0.1))
+    _, _, einstein = al.point((1.0, 0.1))
+    a = ef.fixed_point(_fast(), "I", 0.1, smooth=True)
+    b = ef.fixed_point(_fast(), "II", 0.1, smooth=True)
+    assert abs(jordan["n_s"] - a["n_s"]) < 5e-4 and abs(jordan["r"] / a["r"] - 1) < 0.02
+    assert abs(einstein["n_s"] - b["n_s"]) < 5e-4 and abs(einstein["r"] / b["r"] - 1) < 0.02

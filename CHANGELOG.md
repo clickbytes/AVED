@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] In the interpolating scale mu = phi / Omega^alpha the n_s of ACT with lensing fixes a curve in (alpha, xi), not a point, and r along it runs from 0.027 to 0.008; the pure Einstein scale is 2.5 to 2.8 sigma low for every xi, the pure Jordan scale is more than 2 sigma high from xi = 0.2 (C-0030).
+
 - [against] The Planck test: with the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears (0 to 2 % survives; 15 to 18 % with the cut at 10 reduced Planck masses). Inflation ends at 2.3 to 2.5 reduced Planck masses, so the prediction r = 0.027, n_s = 0.978 is made entirely by running read above the Planck mass (C-0029). It does not refute it; it makes Q-0012 the whole question.
 - [neutral] Two agent prompts of another assistant kept under `reviews/` (S-0023): their numbers agree with this project's where they can be compared; the permutation of ingredients opened as Q-0013. Scale names from here on: Jordan scale (mu = phi, formerly "prescription I") and Einstein scale (mu = phi/Omega, formerly "II").
 
