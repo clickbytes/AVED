@@ -37,6 +37,23 @@ def same(a, b):
     return np.array_equal(np.asarray(a, float), np.asarray(b, float))
 
 
+REFERENCE_PLATFORM = sys.platform == "win32"                   # the golden files were written on Windows
+RTOL = 1e-9
+
+
+def same_here(a, b, what):
+    """Bit for bit on the platform that wrote the golden values. Elsewhere to 1e-9: the Standard Model states, a profile and
+    delta0** at three masses are bit-identical on Linux too (the asserts above this one), but np.logspace and the fixed-point
+    iteration go through the system's pow, log and exp, whose last bits differ between C libraries (T-0020)."""
+    a, b = np.asarray(a, float), np.asarray(b, float)
+    if REFERENCE_PLATFORM:
+        assert np.array_equal(a, b), what + ": not bit-identical on the reference platform"
+        return
+    assert a.shape == b.shape, what + ": shapes differ"
+    worst = float(np.max(np.abs(a - b) / np.maximum(np.abs(b), 1e-300))) if a.size else 0.0
+    assert worst <= RTOL, f"{what}: largest relative difference {worst:.3e} exceeds {RTOL:g}"
+
+
 @pytest.fixture(scope="module")
 def fast():
     return fr.Fast(ROW_A)
@@ -53,21 +70,25 @@ def test_profile_matches_extended_run(fast):
 
 
 def test_golden(fast):
-    """Bit for bit: Standard Model states, Lambda_I, one profile, delta0** at 3 and 40 values of m_rho, both inputs."""
+    """Bit for bit on every platform: Standard Model states, Lambda_I, one profile, delta0** at 3 values of m_rho, both inputs.
+    delta0** at 40 values of m_rho: bit for bit on the reference platform, to 1e-9 elsewhere (see same_here)."""
     fs = fr.Fast(SMASH)
     assert same(fast.sm_states, G["sm_rowA"]) and same(fs.sm_states, G["sm_smash"])
     assert fr.lambda_I(fast.sm) == G["lambda_I_rowA"] and fr.lambda_I(fs.sm) == G["lambda_I_smash"]
     assert same(fast.profiles(1e6, 0.0703)[:, :, 0], G["profile_1e6_0p0703"])
     assert same(fr.v2(fast, [1e5, 1e6, 1e7]), G["v2_3"])
-    assert same(fr.v2(fast, np.logspace(4, 8, 40)), G["v2_scan40"])
+    same_here(fr.v2(fast, np.logspace(4, 8, 40)), G["v2_scan40"], "delta0** at 40 masses")
     assert same(fr.v2(fs, [1e6]), G["v2_smash_1e6"])
 
 
 def test_golden_fixed_points():
-    """F1 of I-0001, all 18 points, every step of every path, bit for bit (batched closure.fixed_points)."""
+    """F1 of I-0001, all 18 points, every step of every path (batched closure.fixed_points): bit for bit on the reference
+    platform, to 1e-9 elsewhere (see same_here)."""
     r = cl.fixed_points(COMBOS)
     for a, b in zip(r, G["F1"]):
-        assert a["combo"] == b["combo"] and a["m_rho"] == b["m_rho"] and a["path"] == b["path"]
+        assert a["combo"] == b["combo"]
+        same_here(a["m_rho"], b["m_rho"], f"m_rho of {a['combo']}")
+        same_here(a["path"], b["path"], f"path of {a['combo']}")
 
 
 def test_kernel_equals_numpy_path(fast):
