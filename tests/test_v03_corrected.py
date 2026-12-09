@@ -86,3 +86,15 @@ def test_two_loop_portal_barely_moves_the_cmb():
         out.append((q[1]["n_s"] - q[0]["n_s"], q[1]["r"] - q[0]["r"]))
     assert abs(out[0][0]) < 0.0005 and -0.001 < out[0][1] < -0.0002
     assert abs(out[1][0]) < 0.0002 and abs(out[1][1]) < 0.0001
+
+
+def test_valley_quartic_is_a_near_cancellation_at_inflationary_scales():
+    f = _fast()
+    m = 2.70e6
+    d = float(fr.v2(f, [m])[0])
+    lH, de, lsr, on = fr.valley(f.profiles([m], d), [m], d, f.mus)
+    def amp(x):
+        i = int(np.argmin(abs(f.mus - x * fr.MBAR)))
+        r = de[i, 0] / lH[i, 0]
+        return r / (1 - r)
+    assert 30 < amp(2.9) < 45 and 20 < amp(19.2) < 32 and amp(0.01) > 200

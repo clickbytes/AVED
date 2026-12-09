@@ -53,6 +53,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0022](../claims/C-0022.md) | Under prescription II n_s and r are those of plain non-minimal quartic inflation and do not depend on V2, the inputs or f_A; under prescription I with V2 saturated r = 0.026 with sigma 0.004 from the inputs alone, and n_s and r do not depend on f_A | computation | computed | unknown | not compared |
 | [C-0023](../claims/C-0023.md) | Under prescription I with V2 saturated the three inputs enter n_s and r through one number, and the prediction is r = 0.027 with spread 0.005 from the inputs alone, n_s = 0.978 with spread 0.001 | computation | computed | unknown | not compared |
 | [C-0024](../claims/C-0024.md) | The two-loop running of the portal that failed gate A4 moves n_s by -0.00015 and r by -0.0005 under prescription I and nothing under prescription II | computation | computed | unknown | not compared |
+| [C-0025](../claims/C-0025.md) | At the inflationary scales the valley quartic of V2 is a 96 to 98 percent cancellation between lambda_H and delta, which amplifies a relative change of lambda_H or delta by 25 to 47, so SMASH's tree-level treatment of inflation does not apply to the V2 regime | computation | computed | unknown | found in part |
 
 ## 3. What is open
 
