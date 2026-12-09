@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.9.0** · a research programme, not peer reviewed
+**Version 0.10.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 50: 6 assumed, 1 reproduced, 36 computed, 2 derived, 3 refuted, 2 withdrawn |
-| Questions | 8 open or proposed, of 17 |
-| Decisions | 7 in force, 0 superseded |
-| Iterations | 9: 9 closed |
-| Sources | 30: 5 fulltext, 4 abstract, 10 extract, 11 not read |
+| Claims | 51: 6 assumed, 1 reproduced, 37 computed, 2 derived, 3 refuted, 2 withdrawn |
+| Questions | 8 open or proposed, of 18 |
+| Decisions | 8 in force, 0 superseded |
+| Iterations | 10: 10 closed |
+| Sources | 30: 5 fulltext, 4 abstract, 11 extract, 10 not read |
 | Open tasks | 8, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 23 against, 15 for, 23 neutral |
+| Changes, by the way each cut | 24 against, 15 for, 24 neutral |
 
 ## What has been overturned
 
@@ -71,6 +71,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0048](../claims/C-0048.md) · computation, computed · From the definitions with v_sigma = f_A (M_i = Y_ii f_A/sqrt 2, lambda_sigma = m_rho^2/(2 f_A^2)): sum M_i^4 = 2 pi^2 y4 m_rho^2 f_A^2. With SMASH's own y4 this gives its printed bounds M_1 < 0.3 and 0.8 lambda_sigma^(1/4) f_A (0.299 and 0.811). With V2's lim…
 - [C-0049](../claims/C-0049.md) · computation, computed · With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the numerical model othe…
 - [C-0050](../claims/C-0050.md) · computation, computed · The forward model of C-0034 (the sky from mu* and the constant c0 of the tilt d ln f/dL = 2/L - c0) evaluated on profiles rebuilt from the recorded solutions of I-0007 and I-0008, Jordan scale, xi = 0.1 and 1. (1) With alpha_s moved by one standard error eith…
+- [C-0051](../claims/C-0051.md) · computation, computed · SMASH (1610.01639 section 5, figure 5) defines its instability scale as the scale where the Standard Model quartic crosses zero, from the tree-level potential with two-loop running: the definition the engine uses in C-0011. With the engine (three loops, Butta…
 
 ## Open questions
 
@@ -98,9 +99,7 @@ None.
 
 ## Latest released changes
 
-**0.9.0 (2026-12-09)**
+**0.10.0 (2026-12-09)**
 
-- [for] Iteration I-0009: when alpha_s or the KSVZ quark change the running, n_s and r at the Jordan scale follow mu* alone, and the forward model holds on those profiles (C-0050). This accounts for the failed prediction of 0.8: the quark lowers mu* where a larger alpha_s raises it.
-- [against] Two gates failed: along the neutrino Yukawas the forward model does not give the sky beyond y4 near 0.004, with the fixed constant or with one measured on each profile. The constant of the tilt falls and changes sign, which turns r, but the form 2/L - c0 no longer describes the profile. The forward model's range of validity is now stated in C-0034 and C-0036.
-- [neutral] Two tests of the validator named "0.9" as an example of a version the project is not at; they failed when the project reached it and now name 0.999.
-- [neutral] The pipeline runs the numerical tests for the first time (T-0020): until now every release was tested numerically on the author's machine only. Golden values are compared bit for bit on Windows and to 1e-6 elsewhere, because the compiled kernel proved not reproducible to the bit between Linux machines.
+- [against] Iteration I-0010 (Q-0018): the 1.64-decade gap between the engine's Standard Model instability scale and SMASH's is not a difference of definition. The one-loop lambda_eff = 0 moves the scale up by 0.79 decades and leaves 0.85; C-0011 stands and the gap lies in SMASH's running or matching (C-0051). It entered from a parallel branch and was renumbered from I-0009, Q-0017, C-0050, which had been taken.
+- [neutral] D-0008: the state at the close of the first series, in one record: results, what was overturned, what stays open, what waits for the author. No new computation.
