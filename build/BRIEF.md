@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 14: 6 assumed, 1 reproduced, 4 computed, 2 derived, 1 withdrawn |
-| Questions | 9 open or proposed, of 11 |
+| Claims | 18: 6 assumed, 1 reproduced, 8 computed, 2 derived, 1 withdrawn |
+| Questions | 9 open or proposed, of 12 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 2: 1 running, 1 closed |
+| Iterations | 2: 2 closed |
 | Sources | 19: 3 fulltext, 1 abstract, 4 extract, 11 not read |
-| Open tasks | 9, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 5 against, 1 for, 5 neutral |
+| Open tasks | 10, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 7 against, 2 for, 6 neutral |
 
 ## What has been overturned
 
@@ -35,6 +35,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0012](../claims/C-0012.md) · computation, computed · Under V2, with A_s = 2.1 × 10⁻⁹ at N = 55, inputs P7 row A and the self-consistency m_ρ = √(2λ_σ(m_ρ)) f_A, the iteration from m_ρ = 10⁶ GeV converges (|Δ ln m_ρ| < 10⁻³) in 4–6 steps for both prescriptions, ξ ∈ {0.05, 0.1, 1} and f_A ∈ {3, 7, 12} × 10¹⁰ GeV.…
 - [C-0013](../claims/C-0013.md) · theorem, derived · With SMASH's tree-level potential and the definitions of C-0004 (δ = λ_Hσ²/λ_σ, m_ρ = √(2λ_σ) f_A, f_A = v_σ), all at the scale m_ρ: λ_Hσ² = δ m_ρ²/(2 f_A²), so in the HHSI branch λ_Hσ = −√(δ/2) · m_ρ/f_A; and the mixing angle between ρ and the Higgs is |θ| =…
 - [C-0014](../claims/C-0014.md) · computation, computed · In the dessert engine at 4e3de7d with the one-loop portal running of C-0010, for m_ρ between 10⁴ and 10⁸ GeV at M_t = 172.57 GeV, M_h = 125.20 GeV, α_s = 0.1180: δ₀** = 0.0696 + 0.0110 · log₁₀(m_ρ/10⁶ GeV) within 0.001, and the scale where the valley quartic…
+- [C-0015](../claims/C-0015.md) · computation, computed · Gate K of I-0002. At f_A = 7 × 10¹⁰ GeV, ξ ∈ {0.05, 0.1, 0.3, 1}, N = 55, with the RG grid extended from 30 to 300 M̄_P (same step, first 361 nodes bit-identical): (a) under prescription II (μ = φ/Ω) n_s and r do not change at the central inputs (M_t 172.60,…
+- [C-0016](../claims/C-0016.md) · computation, computed · Gate A4 of I-0002, failed. With the one- and two-loop β functions of λ_Hσ and λ_σ of the SMASH appendix (arXiv:1610.01639, LaTeX l. 2466 to 2499; Yukawas of the new fermions and y_b set to zero, q = −1/3), integrated above m_ρ on the engine's Standard Model p…
+- [C-0017](../claims/C-0017.md) · computation, computed · Gate A2 of I-0002, passed. With M_t = 172.60 ± 0.27 GeV, M_h = 125.13 ± 0.11 GeV, α_s(M_Z) = 0.1180 ± 0.0009 (Gaussian, uncorrelated, 2000 draws, seed 20261210; values as read from the PDG 2026 summary tables, `analysis/facts/inputs_and_literature.md`) and M_…
+- [C-0018](../claims/C-0018.md) · computation, computed · Diagnostic G1' of I-0002 (no tolerance). At SMASH's inputs (M_t 172.38, M_h 125.09, α_s 0.1185, M_W 80.385) the engine gives Λ_I = 1.48 × 10¹¹ GeV where SMASH prints 6.5 × 10¹² GeV (C-0011). The definition is the same (the zero of the running Higgs quartic).…
 
 ## Open questions
 
@@ -46,13 +50,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0005](../questions/Q-0005.md) | Which future measurement decides which part of the map, and against what sealed prediction? | proposed | data | Each experiment's reach read in its own sources (design reports, sensitivity papers) and recorded as a source; a table of experiment × map region × sealed prediction, sealed before any of those measurements. |
 | [Q-0007](../questions/Q-0007.md) | Does the lambda_sigma that SMASH inflation allows put the resident's mass below the window DESSERT P10 scanned? | open | data | The λ_σ range of each SMASH inflation branch from S-0002 (after Q-0006), turned into an M_σ band for v_σ in the SMASH window. If any of it lies below 10⁸ GeV, the map's grid of Q-0004 extends down to it and the gate of… |
 | [Q-0008](../questions/Q-0008.md) | Which renormalisation prescription holds during SMASH inflation: mu = phi (I) or mu = phi/Omega (II)? | proposed | data | The full two-field effective potential, Coleman-Weinberg and RG-improved, along the HHSI valley (S2 of the master prompt), or a published argument for one prescription in non-minimal Higgs-portal inflation read at full… |
-| [Q-0009](../questions/Q-0009.md) | Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? | open | data | (1) Numerical: extend the grid to 300 M̄_P and remove the clipping; if n_s and r under I at the fixed points move by more than 0.002 and 0.005, the published numbers were edge artefacts. (2) Physical: a statement, by de… |
 | [Q-0010](../questions/Q-0010.md) | Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart? | open | data | A table, before any computation of it, of what each reading predicts that the others do not: haloscope signal at 50–200 μeV (PQ only); r and n_s (any reading in which the scalar is the inflaton, prescription-dependent,… |
 | [Q-0011](../questions/Q-0011.md) | Is the portal of the V2 fixed points (lambda_Hsigma of a few 1e-6) large enough for the tree-level threshold to act, in the sense of Ballesteros and Tamarit (arXiv:1505.07476)? | proposed | data | The passage of arXiv:1505.07476 read at full text and quoted, with the bound written in δ, λ_σ, m_ρ and f_A; then the 18 fixed points of C-0012 compared with it. Either all pass (answered: large enough), or some fail (t… |
+| [Q-0012](../questions/Q-0012.md) | Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale? | proposed | data | A sourced statement of the prescription SMASH itself uses and why (its §4 and the references it gives for the choice), with the size of the difference it assigns; or the two-field one-loop potential of S2 (Q-0008, T-000… |
 
 ## Iterations under way
 
-- [I-0002](../iterations/I-0002.md) · running · Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale? · on Q-0009
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -63,12 +67,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.1.0 (2026-12-09)**
+**0.2.0 (2026-12-09)**
 
-- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
-- [neutral] Step 1 of the master prompt recorded before any computation: the refutation condition (D-0002), the iteration split and the bootstrap commit (D-0003), assumptions C-0001 to C-0005, questions Q-0002 to Q-0007, sources S-0001 to S-0015 (two read as extracts, thirteen not read). Overturned in the prompt so far, pending the primary sources (Q-0002): PRL 118, 071802 is arXiv:1608.05414 per SEED E12, not 1610.01639; DESSERT P7 uses 172.60 GeV, not 172.57; the SMASH jump that gives F1 is 0.0112 to 0.0116, and P10's window starts at 10^8 GeV only because its scan does. Q-0006 asks whether the CMB fixes lambda_sigma at all without xi_sigma.
-- [against] F1 (min lambda_H = 0 for the SMASH resident, C-0001) withdrawn: the valley quartic is negative from 5.4e10 GeV to 30 M_P (reproduced, C-0010). Replaced by FOUNDATION V2 with the HHSI branch (D-0004, C-0006, C-0007), owner-approved; V2 is SMASH's own HHSI stability boundary, a tree-level flat direction (C-0008), so its novelty is a reformulation, not a new model (T-0005).
-- [for] Thermal PQ restoration in HHSI is possible: the Yukawa window is open at the V2 thresholds (C-0009), so the isocurvature kill of T-0004 is not triggered at leading order.
-- [neutral] Iteration 0.1 (I-0001, plan frozen before the run): the dessert engine reproduces the parent's V2 thresholds delta0** = 0.059/0.070/0.081 to 0.1 % and the exact inflation limits (C-0010), and the m_rho fixed point converges at all 18 points (C-0012).
-- [against] Gate G1 failed: at SMASH's inputs the engine's Standard Model instability scale is 1.5e11 GeV, 1.6 decades below SMASH's printed 6.5e12 GeV (C-0011); SMASH's scan regions are not overlaid on the engine's maps until the definition is checked. Q-0003 answered "fail on Lambda_I".
-- [against] The prescription labels of the parent are the literature's reversed, and the ultraviolet argument on record (scale invariance with a dilaton, S-0019) favours the prescription mu = phi/Omega under which n_s ~ 0.964 (Q-0008).
+- [against] Gate A4 failed: the two-loop running of the portal, neglected so far, raises the V2 threshold by 2.8 to 3.6 % and lowers log10 mu* by 0.09 to 0.11 (C-0016); the prediction that it would pass was wrong. The constants of C-0014 are good to about 5 % until the refit (T-0014) and the one-loop matching (T-0013; gate A3 not run).
+- [against] Gate K: at one corner of the input uncertainties the prescription-I fixed points of the default grid were an artefact of the grid end; corrected there, r is 0.041 to 0.056 (C-0015).
+- [for] Gate K: the prescription-II numbers do not depend on the grid at all, and the prescription-I numbers at the central inputs are not grid artefacts (C-0015); Q-0009 answered, its remainder is Q-0012. Gate A1: the mixing angle of C-0013 confirmed by diagonalisation. Gate A2: the slopes of the threshold in M_t, M_h, alpha_s confirmed within 3 % at sourced inputs; the touching scale spreads over 1.45 decades (C-0017).
+- [neutral] The 1.6 decades between the engine's Lambda_I and SMASH's are a shift of the top Yukawa by 0.43 %, or 0.69 GeV of top mass, the size of a matching-order difference (C-0018); C-0011 stays a discrepancy.
+- [neutral] Iteration 0.2 opened on Q-0009 with the prediction written first (I-0002) and the work split among agents (T-0010); facts files from the SMASH source and from the literature (`analysis/facts/`); the plan of the gates frozen before any run (`analysis/v02/PLAN.md`): A1, K, A2, A4, G1', and A3 not run for want of a sourced one-loop matching formula.
+- [against] A handoff report of another assistant integrated as a secondary source (`reviews/`): it opens the question whether the portal of the fixed points is too small for the threshold to act (Q-0011), names a published V1-type alternative with Higgs-direction inflation that was not examined (T-0011, for the author), and reports that one KSVZ quark does not unify the gauge couplings at one loop (not recorded as a claim here). Its checks of C-0013 and of the slopes of C-0014 agree with the records; the missing S0 files arrived with it (T-0003 done).
+- [neutral] Closure formulas: under V2, lam_Hsigma = -sqrt(delta/2) m_rho/f_A and the scalar-Higgs mixing is sqrt(2 delta) v/m_rho (C-0013, derived); in the engine delta0** = 0.0696 + 0.0110 log10(m_rho/1e6 GeV), with slopes in M_t, M_h, alpha_s, and log10 mu* = 15.38 - 0.54 log10(m_rho/1e6 GeV) (C-0014, exploratory fit).
+- [against] Exploratory scan: prescription I (mu = phi) reads the running at 24-31 M_P, at the end of the RG grid; its n_s and r jump with the inputs (Q-0009). V2 does not single out the Peccei-Quinn field: any heavy singlet with this portal meets it (Q-0010). An earlier mixing angle was too small by a factor 2.

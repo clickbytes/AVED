@@ -1,0 +1,90 @@
+I-0002, gates of analysis/v02/PLAN.md (frozen bb4c11e00459, with amendments c00c567a10c9); engine 4e3de7d
+
+gates: A1: pass; K, prescription II: robust; K, prescription I: robust only at the centre; A2: pass; A3: not run; A4: fail; G1': diagnostic, no tolerance
+
+=== A1 (python -m unittest tests.test_mixing) ===
+..
+----------------------------------------------------------------------
+
+OK
+
+=== robustness_output.txt ===
+PLAN.md sha256 c00c567a10c9c4073583e6c110da36d880fd96b038f16a57e1f94ecccdd95667
+central inputs (172.6, 125.13, 0.118, 80.3625), sigma (0.27, 0.11, 0.0009), kernel numba
+
+Gate A2: 2000 draws, seed 20261210, m_rho = 1e+06 GeV
+draws with no root: 0; fraction with SM stable (min lambda >= 0): 0.0000
+delta0** 16/50/84 %: 0.05823 0.07124 0.08276
+log10 mu* 16/50/84 %: 14.5511 15.2755 16.0000; width (84-16) 1.4489
+regression of delta0**: intercept 0.07076
+  slope M_t      +0.02875/GeV  vs C-0014 +0.028: relative difference +2.69%  PASS
+  slope M_h      -0.01471/GeV  vs C-0014 -0.015: relative difference -1.94%  PASS
+  slope alpha_s  -10.98864      vs C-0014 -11.000: relative difference -0.10%  PASS
+A2 overall: PASS
+regression of log10 mu* (no gate): intercept 15.2579, slopes M_t -1.7263/GeV, M_h +1.0438/GeV, alpha_s +590.12
+
+Gate K: f_A = 7e+10 GeV; tolerances |dn| <= 0.002, |dr| <= 0.005; extended grid to 300 MBAR
+point                  p    xi  m_rho def  m_rho ext  n_s def  n_s ext    r def    r ext piv/MBAR d piv/MBAR e clip d/e verdict
+centre                 II 0.05  1.304e+06  1.304e+06   0.9639   0.9639   0.0149   0.0149       4.36       4.36      0/0 PASS (dn +0.0000, dr +0.0000)
+centre                 II 0.10  2.039e+06  2.039e+06   0.9644   0.9644   0.0093   0.0093       3.11       3.11      0/0 PASS (dn +0.0000, dr +0.0000)
+centre                 II 0.30  4.635e+06  4.635e+06   0.9647   0.9647   0.0054   0.0054       1.81       1.81      0/0 PASS (dn +0.0000, dr +0.0000)
+centre                 II 1.00  1.337e+07  1.337e+07   0.9649   0.9649   0.0041   0.0041       0.99       0.99      0/0 PASS (dn +0.0000, dr +0.0000)
+centre                 I  0.05  1.532e+06  1.532e+06   0.9716   0.9716   0.0300   0.0300      23.71      23.71      0/0 PASS (dn +0.0000, dr +0.0000)
+centre                 I  0.10  2.794e+06  2.794e+06   0.9759   0.9759   0.0271   0.0271      24.43      24.43      0/0 PASS (dn +0.0000, dr +0.0000)
+centre                 I  0.30  7.917e+06  7.917e+06   0.9808   0.9808   0.0272   0.0272      23.53      23.53      0/0 PASS (dn +0.0000, dr +0.0000)
+centre                 I  1.00  2.634e+07  2.634e+07   0.9828   0.9828   0.0293   0.0293      18.08      18.08      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as+0.0009      II 0.05  1.189e+06  1.189e+06   0.9639   0.9639   0.0149   0.0149       4.36       4.36      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as+0.0009      II 0.10  1.851e+06  1.851e+06   0.9644   0.9644   0.0093   0.0093       3.11       3.11      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as+0.0009      II 0.30  4.184e+06  4.184e+06   0.9647   0.9647   0.0054   0.0054       1.81       1.81      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as+0.0009      II 1.00  1.200e+07  1.200e+07   0.9649   0.9649   0.0041   0.0041       0.99       0.99      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as+0.0009      I  0.05  1.385e+06  1.385e+06   0.9713   0.9713   0.0284   0.0284      23.21      23.21      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as+0.0009      I  0.10  2.493e+06  2.493e+06   0.9756   0.9756   0.0249   0.0249      23.62      23.62      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as+0.0009      I  0.30  7.006e+06  7.006e+06   0.9806   0.9806   0.0246   0.0246      22.24      22.24      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as+0.0009      I  1.00  2.304e+07  2.304e+07   0.9830   0.9830   0.0259   0.0259      16.77      16.77      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as-0.0009      II 0.05  9.548e+05  9.548e+05   0.9639   0.9639   0.0149   0.0149       4.36       4.36      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as-0.0009      II 0.10  1.475e+06  1.475e+06   0.9644   0.9644   0.0093   0.0093       3.11       3.11      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as-0.0009      II 0.30  3.289e+06  3.289e+06   0.9648   0.9648   0.0054   0.0054       1.81       1.81      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as-0.0009      II 1.00  9.171e+06  9.171e+06   0.9649   0.9649   0.0041   0.0041       0.99       0.99      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as-0.0009      I  0.05  1.092e+06  1.092e+06   0.9705   0.9705   0.0256   0.0256      22.33      22.33      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as-0.0009      I  0.10  1.895e+06  1.895e+06   0.9745   0.9745   0.0213   0.0213      22.15      22.15      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as-0.0009      I  0.30  5.149e+06  5.149e+06   0.9798   0.9798   0.0198   0.0198      20.01      20.01      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt+0.54,as-0.0009      I  1.00  1.659e+07  1.659e+07   0.9826   0.9826   0.0203   0.0203      14.58      14.58      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as+0.0009      II 0.05  1.846e+06  1.846e+06   0.9634   0.9634   0.0153   0.0153       4.36       4.36      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as+0.0009      II 0.10  2.968e+06  2.968e+06   0.9640   0.9640   0.0095   0.0095       3.11       3.11      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as+0.0009      II 0.30  7.172e+06  7.172e+06   0.9644   0.9644   0.0055   0.0055       1.81       1.81      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as+0.0009      II 1.00  2.194e+07  2.194e+07   0.9646   0.9646   0.0042   0.0042       0.99       0.99      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as+0.0009      I  0.05  2.260e+06  2.260e+06   0.9720   0.9720   0.0413   0.0413      26.74      26.74      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as+0.0009      I  0.10  6.782e+05  4.336e+06   0.9889   0.9758   0.0010   0.0414      30.23      29.84      1/0 FAIL (dn -0.0132, dr +0.0404)
+Mt-0.54,as+0.0009      I  0.30  8.659e+05  1.348e+07   0.9938   0.9777   0.0002   0.0488      30.47      34.05      1/0 FAIL (dn -0.0161, dr +0.0487)
+Mt-0.54,as+0.0009      I  1.00  1.016e+06  4.718e+07   0.9975   0.9770   0.0000   0.0559      30.19      30.54      1/0 FAIL (dn -0.0205, dr +0.0559)
+Mt-0.54,as-0.0009      II 0.05  1.439e+06  1.439e+06   0.9639   0.9639   0.0149   0.0149       4.36       4.36      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as-0.0009      II 0.10  2.258e+06  2.258e+06   0.9644   0.9644   0.0093   0.0093       3.11       3.11      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as-0.0009      II 0.30  5.170e+06  5.170e+06   0.9647   0.9647   0.0054   0.0054       1.81       1.81      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as-0.0009      II 1.00  1.503e+07  1.503e+07   0.9649   0.9649   0.0041   0.0041       0.99       0.99      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as-0.0009      I  0.05  1.712e+06  1.712e+06   0.9719   0.9719   0.0323   0.0323      24.34      24.34      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as-0.0009      I  0.10  3.143e+06  3.143e+06   0.9763   0.9763   0.0296   0.0296      25.46      25.46      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as-0.0009      I  0.30  9.063e+06  9.063e+06   0.9807   0.9807   0.0309   0.0309      25.22      25.22      0/0 PASS (dn +0.0000, dr +0.0000)
+Mt-0.54,as-0.0009      I  1.00  3.040e+07  3.040e+07   0.9823   0.9823   0.0336   0.0336      19.84      19.84      0/0 PASS (dn +0.0000, dr +0.0000)
+
+K verdict, prescription II: robust
+K verdict, prescription I: robust only at the centre
+
+=== twoloop_output.txt ===
+A4: two-loop running of the portal and of lambda_sigma; inputs (172.6, 125.13, 0.118, 80.3625); plan c00c567a10c9
+m_rho 1e+05: engine delta0** 0.05990, mu* node 15.855
+   lam_sigma(m_rho) 2e-10: ode-engine 0.05990 / 15.846; 1-loop 0.05990 / 15.846; 2-loop 0.06204 / 15.733; two-loop shift: delta0** +3.572%, log10 mu* -0.113; integrator check (ode-engine vs engine) +7.93e-08; neglected back-reaction on d lam_H/dln mu at the top of the grid 4.7e-13
+   lam_sigma(m_rho) 2e-08: ode-engine 0.05990 / 15.846; 1-loop 0.05988 / 15.846; 2-loop 0.06202 / 15.733; two-loop shift: delta0** +3.571%, log10 mu* -0.113; integrator check (ode-engine vs engine) +7.93e-08; neglected back-reaction on d lam_H/dln mu at the top of the grid 4.7e-11
+m_rho 1e+06: engine delta0** 0.07129, mu* node 15.276
+   lam_sigma(m_rho) 2e-10: ode-engine 0.07129 / 15.257; 1-loop 0.07129 / 15.257; 2-loop 0.07354 / 15.151; two-loop shift: delta0** +3.158%, log10 mu* -0.106; integrator check (ode-engine vs engine) -7.89e-08; neglected back-reaction on d lam_H/dln mu at the top of the grid 5.5e-13
+   lam_sigma(m_rho) 2e-08: ode-engine 0.07129 / 15.257; 1-loop 0.07127 / 15.257; 2-loop 0.07352 / 15.152; two-loop shift: delta0** +3.158%, log10 mu* -0.106; integrator check (ode-engine vs engine) -7.89e-08; neglected back-reaction on d lam_H/dln mu at the top of the grid 5.5e-11
+m_rho 1e+07: engine delta0** 0.08263, mu* node 14.696
+   lam_sigma(m_rho) 2e-10: ode-engine 0.08263 / 14.701; 1-loop 0.08263 / 14.701; 2-loop 0.08492 / 14.613; two-loop shift: delta0** +2.767%, log10 mu* -0.089; integrator check (ode-engine vs engine) -1.77e-07; neglected back-reaction on d lam_H/dln mu at the top of the grid 6.3e-13
+   lam_sigma(m_rho) 2e-08: ode-engine 0.08263 / 14.701; 1-loop 0.08260 / 14.702; 2-loop 0.08489 / 14.613; two-loop shift: delta0** +2.767%, log10 mu* -0.088; integrator check (ode-engine vs engine) -1.77e-07; neglected back-reaction on d lam_H/dln mu at the top of the grid 6.3e-11
+gate A4: largest |delta log10 mu*| = 0.113 (tolerance 0.1) -> FAIL
+
+=== lambda_i_output.txt ===
+engine at SMASH's inputs (172.38, 125.09, 0.1185, 80.385): Lambda_I = 1.483e+11 GeV; SMASH prints 6.5e+12
+couplings at M_t: y_t^2 = 0.86770 (y_t = 0.93150), lambda = 0.12595
+shift of y_t^2(M_t) that gives 6.5e12: -0.8491% (y_t: -0.4254%, delta y_t = -0.00396)
+equivalent top mass in the engine: 171.69 GeV (shift -0.69 GeV)
+or a shift of lambda(M_t) alone: +0.00266 (+2.11%)
