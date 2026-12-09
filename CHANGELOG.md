@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [for] The forward model (mu* from V2, tilt 2/L - 0.0204, closed slow roll) agrees with the numerical calculation on 59 of 59 comparable hold-out points fixed before the run, to 0.0002 in n_s and 2.1 % in r (C-0034, plan frozen at 43ea3f3). The script printed two gates as failed by counting the one point where both calculations fail; the plan's rule and the reading are in `analysis/v04/READING.md`.
+- [against] The mathematics of the hyperbola and of the closed forms is in the literature on critical Higgs inflation (S-0024); what is this project's is the zero minimum of V2 on the valley, the offset and the test. The same source leaves the choice of frame open, so the two-field potential cannot settle Q-0012, against what earlier notes said.
+- [neutral] This project's labels "prescription I/II" were the reverse of the literature's (confirmed in S-0024). T-0018: the V2 solver misbehaves where the Standard Model is nearly stable.
+
 - [for] A closed form: n_s and r of the V2 valley follow in slow roll from the tilt s, xi and N alone, to 0.0009 and 6 % over the 121 points of the scan, and the map inverts, so a measured (n_s, r) reads off s and xi (C-0033). What stays open is only which share of the hyperbola of C-0032 the inflaton feels (Q-0012).
 
 - [for] At V2 the tilt of the valley quartic is a hyperbola in the distance from the critical scale, 0.89 x 2 / ln(mu/mu*), to 3 % over 20 fixed points and a factor 400 in mu*: no coupling enters it, which is why the inputs act through one number (C-0032, explains C-0023 and C-0025).

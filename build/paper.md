@@ -62,6 +62,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0031](../claims/C-0031.md) | The V2 valley fills a wedge of the (n_s, r) plane whatever the scale: at the n_s of ACT it needs r above 0.007 and a tilt of the quartic above 0.04, and the running of n_s cannot tell the scales apart | computation | computed | unknown | not compared |
 | [C-0032](../claims/C-0032.md) | At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it | computation | computed | unknown | not compared |
 | [C-0033](../claims/C-0033.md) | n_s and r of the V2 valley are given in slow roll by the tilt s, xi and N alone, to 0.0009 and 6 % over the scan, and the map can be inverted | computation | computed | unknown | not compared |
+| [C-0034](../claims/C-0034.md) | The forward model of the V2 valley (mu* from the profile, tilt 2/L - 0.0204, slow roll in closed form) reproduces the numerical n_s and r on 59 of 59 comparable hold-out points to 0.0002 and 2.1 % | computation | computed | unknown | found in part |
 
 ## 3. What is open
 

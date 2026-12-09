@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 33: 6 assumed, 1 reproduced, 23 computed, 2 derived, 1 withdrawn |
+| Claims | 34: 6 assumed, 1 reproduced, 24 computed, 2 derived, 1 withdrawn |
 | Questions | 10 open or proposed, of 13 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 3: 3 closed |
-| Sources | 23: 4 fulltext, 2 abstract, 6 extract, 11 not read |
-| Open tasks | 12, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 11 against, 8 for, 13 neutral |
+| Sources | 24: 4 fulltext, 2 abstract, 7 extract, 11 not read |
+| Open tasks | 13, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 12 against, 9 for, 14 neutral |
 
 ## What has been overturned
 
@@ -54,6 +54,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0031](../claims/C-0031.md) · computation, computed · On the grid alpha = 0 to 1 (steps of 0.1), xi = 0.03 to 1 (11 values) of the scale mu = phi / Omega^alpha, V2 saturated, central inputs, f_A = 7 x 10^10 GeV: (a) the points fill a wedge of the (n_s, r) plane between the Einstein-scale line (n_s = 0.9647 to 0.…
 - [C-0032](../claims/C-0032.md) · computation, computed · If the valley quartic touches zero at a scale mu* (which is what V2 says) and is a parabola in ln(mu) around it, then dln(quartic)/dln(mu) = 2 / ln(mu/mu*): a hyperbola in the logarithmic distance from the critical scale, with no coupling in it. On the profil…
 - [C-0033](../claims/C-0033.md) · computation, computed · With x = xi phi^2 / Mbar^2, k = 1 + 6 xi and the tilt s = dln(quartic)/dln(phi), the slow-roll expressions along the valley are g = 4/(1+x) + s; eps = xi g^2 (1+x)^2 / (2 x (1+kx)); r = 16 eps; dN/dx = (1+kx) / (2 xi (1+x)^2 g); n_s - 1 = -2 eps + [xi (1+x)^2…
+- [C-0034](../claims/C-0034.md) · computation, computed · The forward model takes the inputs to n_s and r without a numerical inflation calculation: the engine profile at V2 gives the scale mu* at which the valley quartic touches zero; the tilt of the quartic is dln(f)/dL = 2/L - 0.0204, L = ln(mu/mu*); the scale is…
 
 ## Open questions
 
